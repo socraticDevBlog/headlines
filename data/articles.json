@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce de nouvelles réformes urbaines",
-      "content": "Lors d'une conférence de presse tenue hier à l'Hôtel de Ville, le maire Lomer Gouin a dévoilé un plan ambitieux visant à moderniser les infrastructures de la métropole. Parmi les mesures proposées, on note l'élargissement des rues principales et la création de nouveaux parcs publics pour améliorer la qualité de vie des citoyens. Ces réformes, selon M. Gouin, permettront également de stimuler l'attrait économique de la ville. Les débats à l'Hôtel de Ville s'annoncent déjà houleux.",
-      "byline": "Par Édouard Tremblay, rédacteur en chef politique",
+      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
+      "content": "Le maire de Montréal, l'honorable Lomer Gouin, a dévoilé hier un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées, on retrouve une réorganisation des services publics ainsi qu'une augmentation des budgets alloués aux infrastructures. Ces changements, selon M. Gouin, permettront d'améliorer significativement la qualité de vie des citoyens. Les opposants, cependant, critiquent déjà le coût élevé de ces réformes.",
+      "byline": "Par Édouard Lambert, notre correspondant politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des investissements dans le secteur manufacturier",
-      "content": "Les usines de la région métropolitaine connaissent un essor sans précédent, avec une augmentation de 15 % des investissements étrangers au cours du dernier trimestre. Les entrepreneurs locaux saluent cette tendance, qui devrait créer plus de 500 emplois d'ici la fin de l'année. Cependant, certains craignent que cette croissance rapide n'entraîne une pénurie de main-d'œuvre qualifiée. Les chambres de commerce appellent à une collaboration accrue avec les écoles techniques.",
-      "byline": "Par Jean-Baptiste Moreau, correspondant économique",
+      "title": "La Bourse de Montréal connaît une hausse historique",
+      "content": "Les actions des grandes entreprises industrielles ont atteint des sommets hier à la Bourse de Montréal, portées par une demande accrue en produits manufacturés. Les experts attribuent cette croissance à l'expansion des échanges commerciaux avec l'Europe. Les investisseurs, optimistes, prévoient une poursuite de cette tendance dans les mois à venir. Plusieurs nouvelles usines devraient voir le jour dans la région métropolitaine.",
+      "byline": "Par Jean-Baptiste Moreau, rédacteur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité domestique bientôt accessible à tous ?",
-      "content": "La Compagnie d'Électricité de Montréal a annoncé hier le déploiement d'un réseau électrique étendu dans les quartiers est de la ville. Grâce à de nouvelles centrales hydroélectriques, les foyers pourront bientôt bénéficier d'un éclairage et d'appareils modernes sans dépendre des lampes à pétrole. Les ingénieurs soulignent que cette avancée réduira également les risques d'incendie. Les travaux débuteront dès le printemps prochain.",
-      "byline": "Par Lucien Dubé, chroniqueur scientifique",
+      "title": "L'arrivée du téléphone automatique à Montréal",
+      "content": "La Compagnie de Téléphone Bell a annoncé l'installation des premiers centraux automatiques dans la ville de Montréal. Cette innovation technologique permettra aux abonnés de composer eux-mêmes les numéros sans l'assistance d'une opératrice. Les premiers tests, réalisés dans le quartier des affaires, se sont avérés concluants. Cette avancée marque un tournant dans l'histoire des communications au Québec.",
+      "byline": "Par Henri Delisle, spécialiste des sciences appliquées",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe les quartiers ouvriers",
-      "content": "Les hôpitaux de la métropole sont submergés par une vague de cas de grippe particulièrement virulente, touchant surtout les familles des quartiers défavorisés. Les médecins attribuent cette propagation à la promiscuité et aux mauvaises conditions sanitaires dans ces secteurs. Les autorités sanitaires appellent à une meilleure hygiène et à l'isolement des malades. Une campagne de vaccination d'urgence est à l'étude.",
-      "byline": "Par Marie-Claire Laurent, spécialiste des questions de santé",
+      "title": "Une épidémie de grippe frappe la région de Québec",
+      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe dans la capitale provinciale. Les hôpitaux sont submergés, et plusieurs écoles ont dû fermer temporairement leurs portes. Les médecins recommandent vivement à la population de prendre des précautions, notamment en évitant les rassemblements publics. Une campagne de vaccination d'urgence est actuellement à l'étude.",
+      "byline": "Par Dr. Marie-Claire Tremblay, médecin hygiéniste",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente « La Dame aux camélias »",
-      "content": "La troupe du Théâtre Royal a offert hier soir une représentation mémorable de la pièce « La Dame aux camélias », devant un parterre comble. Les critiques s'accordent à dire que l'interprétation de la comédienne Élisabeth de Montcalm a marqué les esprits par son émotion brute. Cette production, adaptée du roman d'Alexandre Dumas fils, confirmerait la renommée culturelle grandissante de notre ville. Les billets pour les prochaines représentations sont déjà en forte demande.",
-      "byline": "Par Antoine Delorme, critique dramatique",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce inédite de Félix-Gabriel Marchand",
+      "content": "La troupe du Théâtre du Nouveau-Monde a offert en première hier soir une œuvre posthume du célèbre dramaturge Félix-Gabriel Marchand. Intitulée « Les Ombres de notre histoire », cette pièce explore les thèmes de la mémoire collective et de l'identité québécoise. La critique a salué la performance des acteurs ainsi que la profondeur du texte. Les représentations se poursuivront jusqu'à la fin du mois.",
+      "byline": "Par Claire Dubois, chroniqueuse culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent le championnat de hockey",
-      "content": "Dans un match historique joué devant plus de 10 000 spectateurs, les Canadiens de Montréal ont écrasé leurs adversaires torontois par un score de 6 à 2, s'adjugeant ainsi le championnat de la Ligue nationale de hockey. Le capitaine Georges Vézina a été salué pour ses arrêts décisifs, tandis que l'attaquant Didace Pitre a marqué trois buts. Les célébrations ont duré toute la nuit dans les rues du centre-ville, où les fans ont défilé avec fierté.",
-      "byline": "Par Henri Fortin, journaliste sportif",
+      "title": "Les Canadiens de Montréal remportent le championnat de la Ligue nationale de hockey",
+      "content": "Dans un match spectaculaire disputé devant une foule en liesse, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par la marque de 4 à 2. Cette victoire leur permet de mettre la main sur la Coupe Stanley pour une troisième fois en cinq ans. Le capitaine Newsy Lalonde a été salué pour sa performance exceptionnelle, marquant deux des quatre buts de son équipe. Les célébrations se sont poursuivies tard dans la nuit dans les rues de la métropole.",
+      "byline": "Par Georges Tremblay, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Le débat sur le suffrage féminin gagne en intensité",
-      "content": "Une manifestation organisée hier par des suffragettes a rassemblé plus de 200 femmes devant le Parlement, réclamant le droit de vote pour les Québécoises. Les oratrices, dont la militante Idola Saint-Jean, ont décrié les inégalités persistantes et exigé une représentation politique équitable. Bien que certains hommes politiques se montrent favorables à cette cause, le clergé et les conservateurs s'y opposent farouchement. Le débat promet de s'intensifier dans les prochains mois.",
-      "byline": "Par Cécile Boisvert, reporter sociale",
+      "title": "Le débat sur le suffrage féminin s'intensifie à Montréal",
+      "content": "Un rassemblement organisé par la Fédération nationale Saint-Jean-Baptiste a eu lieu hier au parc La Fontaine pour réclamer le droit de vote des femmes. Plusieurs oratrices, dont la célèbre militante Idola Saint-Jean, ont pris la parole pour dénoncer les inégalités persistantes. Bien que certains politiciens commencent à se montrer favorables à cette cause, les conservateurs restent fermement opposés. Le débat promet de s'étendre dans les prochains mois.",
+      "byline": "Par Louise Beaulieu, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "lead",
-    "featured": "3",
-    "article-1": "featured",
-    "article-2": "4",
-    "article-3": "1",
-    "article-4": "5",
-    "article-5": "2"
+    "lead": "4",
+    "featured": "5",
+    "article-1": "2",
+    "article-2": "1",
+    "article-3": "3",
+    "article-4": "lead",
+    "article-5": "featured"
   },
-  "generated_at": "2026-11-27 19:20:52"
+  "generated_at": "2026-11-28 17:56:18"
 }
