@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans un discours tenu hier à l'Assemblée législative, le Premier Ministre a dévoilé les grandes lignes d'une réforme visant à moderniser le système électoral provincial. Cette initiative, qualifiée d'historique par plusieurs observateurs, prévoit notamment l'introduction du vote par correspondance pour les citoyens résidant en région éloignée. Les partisans de la réforme soulignent qu'elle rendra le processus démocratique plus accessible, tandis que l'opposition exprime des réserves quant aux coûts supplémentaires engendrés.",
-      "byline": "Par Édouard Laflamme, éditeur politique",
+      "title": "Le Maire Annonce un Nouveau Plan de Développement Urbain",
+      "content": "Le maire de la Métropole, M. Henri Lavigne, a dévoilé hier un ambitieux plan de développement urbain visant à moderniser les infrastructures de la ville. Ce projet, qui inclut la construction de nouvelles routes et l'amélioration des services publics, a été salué par plusieurs conseillers municipaux. Cependant, certains citoyens expriment des inquiétudes quant aux coûts et aux perturbations potentielles. Une consultation publique est prévue pour la semaine prochaine.",
+      "byline": "Par Édouard Tremblay, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "L'industrie du bois connaît un essor sans précédent",
-      "content": "Les scieries de la province tournent à plein régime depuis le début de l'année, grâce à une demande accrue en bois de construction provenant des États-Unis. Les experts attribuent cette croissance à la reprise économique post-guerre et à l'urbanisation rapide des grandes villes américaines. Les propriétaires de scieries locales se réjouissent, mais certains craignent déjà une pénurie de main-d'œuvre qualifiée.",
-      "byline": "Par Jean-Baptiste Morel, correspondant économique",
+      "title": "Hausse des Prix des Denrées Alimentaires en Vue",
+      "content": "Les commerçants de la Métropole s’attendent à une augmentation des prix des produits alimentaires de base en raison des perturbations dans les chaînes d’approvisionnement. Les fermiers locaux, déjà touchés par une saison des récoltes difficile, prévoient une baisse de la production. Les économistes avertissent que cette situation pourrait affecter le pouvoir d’achat des ménages. Une réunion avec les autorités est prévue pour discuter de mesures d’urgence.",
+      "byline": "Par Marie-Claire Dubois, correspondante économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "Le télégraphe sans fil fait son entrée à Montréal",
-      "content": "Une démonstration publique du télégraphe sans fil, cette merveilles des temps modernes, a eu lieu hier au parc La Fontaine, attirant une foule nombreuse. L'appareil, mis au point par l'ingénieur Marconi, permet désormais d'envoyer des messages à travers l'Atlantique en quelques secondes seulement. Plusieurs entreprises locales ont déjà manifesté leur intérêt pour cette technologie révolutionnaire.",
-      "byline": "Par Henri Duval, rédacteur scientifique",
+      "title": "L’Électricité à Domicile : Une Révolution en Marche",
+      "content": "La Compagnie Électrique de la Métropole a annoncé l’installation de lignes électriques dans plusieurs quartiers résidentiels d’ici la fin de l’année. Cette initiative permettra à des centaines de foyers d’accéder à l’éclairage électrique, une première dans la région. Les ingénieurs soulignent que cette avancée technologique transformera le quotidien des citoyens. Des démonstrations publiques seront organisées pour familiariser la population avec cette nouveauté.",
+      "byline": "Par Gaston Lefebvre, journaliste scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe la ville de Québec",
-      "content": "Les autorités sanitaires de la capitale ont confirmé une recrudescence des cas de grippe saisonnière, incitant les citoyens à redoubler de prudence. Les hôpitaux sont submergés, et les médecins recommandent vivement l'isolement des malades afin d'éviter une propagation plus large. Des campagnes de sensibilisation ont été lancées pour promouvoir l'hygiène personnelle.",
-      "byline": "Par Marie-Claire Tremblay, spécialiste des questions de santé",
+      "title": "Épidémie de Grippe : Les Autorités Sanitaires en Alerte",
+      "content": "Une vague de grippe particulièrement virulente frappe actuellement la Métropole, avec un nombre croissant de cas signalés dans les hôpitaux locaux. Les médecins recommandent vivement à la population de respecter les mesures d’hygiène et d’éviter les grands rassemblements. Les écoles de plusieurs quartiers ont été temporairement fermées pour limiter la propagation du virus. Une campagne de vaccination d’urgence est en cours d’organisation.",
+      "byline": "Par Dr. Jeanne Moreau, spécialiste en santé publique",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse",
-      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement ce week-end avec la première de sa nouvelle production, une pièce explorant les tensions sociales de l'époque. Les critiques saluent la performance des acteurs ainsi que la qualité des décors, qui transportent le public dans le Montréal des années 1900. Les représentations, qui se tiendront jusqu'à la fin du mois, sont déjà affiches complètes.",
-      "byline": "Par Lucille Beaumont, critique culturelle",
+      "title": "Le Théâtre Royal Présente une Nouvelle Pièce Acclamée",
+      "content": "Le Théâtre Royal de la Métropole a accueilli hier la première de « L’Héritage », une pièce écrite par le dramaturge local, M. Paul Laurent. La critique a salué la performance des acteurs et la profondeur du scénario, qui explore les thèmes de la famille et de la tradition. Les billets pour les prochaines représentations sont déjà en forte demande. Cette production marque un tournant pour la scène culturelle de la ville.",
+      "byline": "Par Clara Beaulieu, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent le championnat de hockey",
-      "content": "Dans un match spectaculaire disputé devant une foule en liesse, les Canadiens de Montréal ont vaincu les Wanderers de Ottawa pour remporter le championnat de la Ligue de hockey amateur. Le capitaine de l'équipe, Newsy Lalonde, a été acclamé pour sa performance exceptionnelle, marquant trois des cinq buts de son équipe. Les célébrations se sont poursuivies tard dans la nuit dans les rues de la métropole.",
-      "byline": "Par Gaston Leblanc, chroniqueur sportif",
+      "title": "Les Canadiens de la Métropole Remportent le Championnat",
+      "content": "L’équipe de hockey des Canadiens de la Métropole a remporté hier soir le championnat régional devant une foule en liesse au Stade Municipal. Le match, marqué par un jeu acharné et des moments spectaculaires, s’est terminé par un score de 4 à 2 en faveur des locaux. Les joueurs ont été portés en triomphe par les supporters, qui ont célébré la victoire jusqu’aux petites heures. Cette victoire consacre la domination de l’équipe cette saison.",
+      "byline": "Par Louis Bernard, journaliste sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Les femmes réclament le droit de vote au Québec",
-      "content": "Une manifestation pacifique a eu lieu hier devant l'Hôtel de Ville de Montréal, où des centaines de femmes ont demandé l'égalité des droits politiques. Parmi les oratrices figuraient des membres éminents de la Ligue des droits de la femme, qui ont rappelé que plusieurs provinces canadiennes avaient déjà franchi ce pas. Le débat sur le suffrage féminin prend de l'ampleur dans les cercles intellectuels et politiques.",
-      "byline": "Par Cécile Dubois, reporter sociale",
+      "title": "La Condition des Femmes Ouvrières sous la Loupe",
+      "content": "Un rapport récente met en lumière les conditions difficiles des femmes travaillant dans les usines de la Métropole, où les journées de travail peuvent dépasser douze heures. Les autrices de l’étude demandent des réformes pour améliorer leurs droits et leurs conditions de travail. Plusieurs associations féministes ont déjà commencé à organiser des manifestations pour sensibiliser l’opinion publique. Ce sujet devrait être au cœur des débats lors de la prochaine session du conseil municipal.",
+      "byline": "Par Sophie Lambert, journaliste sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "5",
-    "featured": "4",
-    "article-1": "1",
-    "article-2": "featured",
+    "lead": "4",
+    "featured": "lead",
+    "article-1": "5",
+    "article-2": "1",
     "article-3": "3",
     "article-4": "2",
-    "article-5": "lead"
+    "article-5": "featured"
   },
-  "generated_at": "2026-11-29 18:30:22"
+  "generated_at": "2026-11-30 23:06:19"
 }
