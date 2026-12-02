@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Maire Annonce un Nouveau Plan de Développement Urbain",
-      "content": "Le maire de la Métropole, M. Henri Lavigne, a dévoilé hier un ambitieux plan de développement urbain visant à moderniser les infrastructures de la ville. Ce projet, qui inclut la construction de nouvelles routes et l'amélioration des services publics, a été salué par plusieurs conseillers municipaux. Cependant, certains citoyens expriment des inquiétudes quant aux coûts et aux perturbations potentielles. Une consultation publique est prévue pour la semaine prochaine.",
-      "byline": "Par Édouard Tremblay, rédacteur en chef",
+      "title": "La Métropole se modernise : éclairage électrique pour tous les quartiers",
+      "content": "Le Conseil municipal a voté hier à l'unanimité pour approuver un vaste plan de modernisation qui apportera l'éclairage électrique public à tous les quartiers d'ici la fin de la décennie. \"C'est une nouvelle ère pour notre grande ville,\" a déclaré le maire Théodore Lavoie. Le plan comprend également l'extension du service de tramway et la construction d'un nouvel hôtel de ville sur la place centrale.",
+      "byline": "Par Henri Laurendeau, Correspondant Principal",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des Prix des Denrées Alimentaires en Vue",
-      "content": "Les commerçants de la Métropole s’attendent à une augmentation des prix des produits alimentaires de base en raison des perturbations dans les chaînes d’approvisionnement. Les fermiers locaux, déjà touchés par une saison des récoltes difficile, prévoient une baisse de la production. Les économistes avertissent que cette situation pourrait affecter le pouvoir d’achat des ménages. Une réunion avec les autorités est prévue pour discuter de mesures d’urgence.",
-      "byline": "Par Marie-Claire Dubois, correspondante économique",
+      "title": "Magnat industriel annonce une nouvelle usine en banlieue",
+      "content": "Le puissant industriel Charles Tremblay a révélé hier ses plans pour une nouvelle installation de fabrication en banlieue de Montréal. L'usine, d'une valeur de 2 millions de dollars, devrait créer plus de cinq cents nouveaux emplois et stimuler considérablement l'économie locale. Les travaux devraient commencer au printemps prochain.",
+      "byline": "Par Marguerite Leblanc, Rédactrice Économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L’Électricité à Domicile : Une Révolution en Marche",
-      "content": "La Compagnie Électrique de la Métropole a annoncé l’installation de lignes électriques dans plusieurs quartiers résidentiels d’ici la fin de l’année. Cette initiative permettra à des centaines de foyers d’accéder à l’éclairage électrique, une première dans la région. Les ingénieurs soulignent que cette avancée technologique transformera le quotidien des citoyens. Des démonstrations publiques seront organisées pour familiariser la population avec cette nouveauté.",
-      "byline": "Par Gaston Lefebvre, journaliste scientifique",
+      "title": "Le téléphonique sans fil révolutionne les communications à Montréal",
+      "content": "Une invention révolutionnaire venue d'Europe fait sensation dans notre ville : le téléphone sans fil portatif. Cette merveille de la technologie moderne permet désormais de communiquer à distance sans être attaché à un poste fixe. Les premiers appareils ont été installés à l'hôtel de ville et chez quelques industriels.",
+      "byline": "Par Georges Laplace, Correspondant Technologique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de Grippe : Les Autorités Sanitaires en Alerte",
-      "content": "Une vague de grippe particulièrement virulente frappe actuellement la Métropole, avec un nombre croissant de cas signalés dans les hôpitaux locaux. Les médecins recommandent vivement à la population de respecter les mesures d’hygiène et d’éviter les grands rassemblements. Les écoles de plusieurs quartiers ont été temporairement fermées pour limiter la propagation du virus. Une campagne de vaccination d’urgence est en cours d’organisation.",
-      "byline": "Par Dr. Jeanne Moreau, spécialiste en santé publique",
+      "title": "Merveille médicale : un nouveau traitement contre la tuberculose montre des résultats prometteurs",
+      "content": "Le Dr Éléonore Tremblay de l'Hôpital Général de la Métropole a annoncé hier le succès des essais cliniques d'un nouveau traitement contre la tuberculose qui tourmente notre population depuis des décennies. Les premiers résultats montrent une amélioration remarquable chez les patients.",
+      "byline": "Par Hélène Lapierre, Rédactrice Santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal Présente une Nouvelle Pièce Acclamée",
-      "content": "Le Théâtre Royal de la Métropole a accueilli hier la première de « L’Héritage », une pièce écrite par le dramaturge local, M. Paul Laurent. La critique a salué la performance des acteurs et la profondeur du scénario, qui explore les thèmes de la famille et de la tradition. Les billets pour les prochaines représentations sont déjà en forte demande. Cette production marque un tournant pour la scène culturelle de la ville.",
-      "byline": "Par Clara Beaulieu, critique culturelle",
+      "title": "Le grand ballet national en tournée à la Métropole",
+      "content": "La célèbre troupe du Grand Ballet National a offert hier soir une représentation exceptionnelle au théâtre Royal. Les danseurs ont interprétée une nouvelle œuvre inspirée des légendes autochtones du Québec, sous la direction du maître chorégraphe Antoine Delacroix.",
+      "byline": "Par Sophie Girard, Correspondante Culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de la Métropole Remportent le Championnat",
-      "content": "L’équipe de hockey des Canadiens de la Métropole a remporté hier soir le championnat régional devant une foule en liesse au Stade Municipal. Le match, marqué par un jeu acharné et des moments spectaculaires, s’est terminé par un score de 4 à 2 en faveur des locaux. Les joueurs ont été portés en triomphe par les supporters, qui ont célébré la victoire jusqu’aux petites heures. Cette victoire consacre la domination de l’équipe cette saison.",
-      "byline": "Par Louis Bernard, journaliste sportif",
+      "title": "Le Canadien bat le record de victoires consécutives",
+      "content": "L'équipe de hockey du Canadien de Montréal a établi un nouveau record en remportant sa 15e victoire consécutive hier soir contre les Maple Leafs de Toronto. Les partisans ont envahi la patinoire après le match historique. Le capitaine Jean Bellemare a soulevé la coupe sous les acclamations de la foule.",
+      "byline": "Par Pierre Moreau, Correspondant Sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "La Condition des Femmes Ouvrières sous la Loupe",
-      "content": "Un rapport récente met en lumière les conditions difficiles des femmes travaillant dans les usines de la Métropole, où les journées de travail peuvent dépasser douze heures. Les autrices de l’étude demandent des réformes pour améliorer leurs droits et leurs conditions de travail. Plusieurs associations féministes ont déjà commencé à organiser des manifestations pour sensibiliser l’opinion publique. Ce sujet devrait être au cœur des débats lors de la prochaine session du conseil municipal.",
-      "byline": "Par Sophie Lambert, journaliste sociale",
+      "title": "Grand bal de charité au Waldorf attire la fine fleur de la société",
+      "content": "L'événement social de la saison a eu lieu hier soir à l'hôtel Waldorf, où la fine fleur de la société s'est réunie pour le bal de charité annuel. Plus de cinq cents invités distingués ont assisté à l'événement. Les fonds recueillis serviront à construire un nouvel orphelinat.",
+      "byline": "Par Marie-Claire Dubois, Correspondante Société",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
-    "featured": "lead",
-    "article-1": "5",
-    "article-2": "1",
-    "article-3": "3",
-    "article-4": "2",
-    "article-5": "featured"
+    "lead": "featured",
+    "featured": "4",
+    "article-1": "lead",
+    "article-2": "5",
+    "article-3": "2",
+    "article-4": "1",
+    "article-5": "3"
   },
-  "generated_at": "2026-11-30 23:06:19"
+  "generated_at": "2026-12-02 07:34:02"
 }
