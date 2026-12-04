@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans un discours prononcé ce matin à l'Assemblée législative, le Premier Ministre a dévoilé son intention de moderniser le système électoral provincial. Les propositions incluent l'instauration du vote secret obligatoire ainsi que l'extension du droit de vote aux femmes, une mesure saluée par les suffragettes locales. Les débats s'annoncent houleux, plusieurs conservateurs s'opposant farouchement à ces changements. Une commission spéciale sera formée dès la semaine prochaine pour étudier ces réformes.",
-      "byline": "Par Edmond Laflamme, notre correspondant parlementaire",
+      "title": "Le maire Lemeray annonce une réforme urbaine majeure",
+      "content": "Hier, devant une assemblée bondée à l’Hôtel de Ville, le maire Honoré Lemeray a dévoilé son plan de modernisation des infrastructures montréalaises. Ce projet, estimé à plus de deux millions de dollars, prévoit notamment l’élargissement de la rue Saint-Denis et l’installation de nouveaux égouts pluviaux. Les conseillers municipaux, divisés sur la question, devront voter sur cette proposition d’ici la fin du mois. Plusieurs citoyens ont déjà exprimé leurs craintes quant aux coûts pour les contribuables.",
+      "byline": "Par Édouard Laflamme, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets inédits",
-      "content": "Les actions des compagnies minières et ferroviaires ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier à des niveaux jamais vus. Les investisseurs attribuent cette embellie à l'augmentation des exportations de nickel vers l'Europe, où la demande industrielle explose. Toutefois, certains économistes mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à la prudence.",
-      "byline": "Par Henri Mercier, rédacteur en chef économique",
+      "title": "La Bourse de Montréal en légère hausse malgré les tensions commerciales",
+      "content": "Les actions des manufactures textiles ont connu une hausse notable ce matin, portées par la demande accrue des États-Unis. Cependant, les investisseurs restent prudents en raison des Tarifs douaniers imposés par Ottawa sur les produits agricoles. Les experts prévoient une stabilité relative pour les prochains jours, à moins d’un revirement dans les négociations internationales. La Banque Provenciale a, quant à elle, maintenu ses taux d’intérêt inchangés.",
+      "byline": "Par Gustave Tremblay, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité domestique arrive enfin dans les foyers de la capitale",
-      "content": "La Compagnie d'Électricité de Montréal a commencé hier l'installation des premiers compteurs résidentiels dans le quartier Saint-Jacques. Cette innovation, déjà adoptée dans plusieurs villes américaines, promet de révolutionner la vie quotidienne avec l'éclairage électrique et les nouveaux appareils ménagers. Les abonnements coûtent cependant une fortune, limitant pour l'instant cette avancée aux familles les plus aisées. Des rumeurs circulent déjà sur l'arrivée prochaine des réfrigérateurs mécaniques.",
-      "byline": "Par Gaston Tremblay, spécialiste des sciences appliquées",
+      "title": "Le télégraphe sans fil fait son apparition à Québec",
+      "content": "Une démonstration publique du tout nouveau système de télégraphie sans fil a eu lieu hier après-midi sur les plaines d’Abraham, attirant une foule de curieux. L’inventeur local, M. Henri Duval, a réussi à transmettre un message clair sur une distance de plus de trois kilomètres, sans l’aide de câbles. Cette innovation, selon les spécialistes, pourrait révolutionner les communications à travers le pays. Plusieurs compagnies ferment déjà des partenariats pour son déploiement.",
+      "byline": "Par Marcel Beauregard, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe durement les quartiers ouvriers",
-      "content": "Les hôpitaux de la ville sont submergés par l'afflux de patients atteints d'une souche particulièrement virulente de grippe saisonnière. Les médecins recommandent vivement le port du masque en public et l'isolement des malades, mais les conditions de vie entassées dans les logements insalubres favorisent la propagation. La Ville a ouvert des soupes populaires pour distribuer des repas chauds aux familles touchées. Les pharmacies manquent cruellement de médicaments antipyrétiques.",
-      "byline": "Par Dr. Marie-Claire Dubois, chroniqueuse médicale",
+      "title": "Une épidémie de grippe frappe le quartier ouvrier de Griffintown",
+      "content": "Les autorités sanitaires ont confirmé hier une recrudescence des cas de grippe dans les zones densément peuplées de Griffintown. Le docteur Antoine Morel, de l’Hôpital Général, a recommandé aux citoyens de prendre des précautions supplémentaires, notamment en évitant les rassemblements publics. Les pharmacies locales signalent une pénurie de médicaments contre la fièvre, tandis que les hôpitaux se préparent à une affluence accrue. Une campagne de vaccination d’urgence est à l’étude.",
+      "byline": "Par Cécile Dubois, correspondante médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse sur la condition féminine",
-      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement hier soir avec la première de *Les Chaînes invisibles*, une pièce qui dénonce avec verve les inégalités subies par les femmes. Le public, partagé entre admiration et scandalisation, a réservé une ovation debout à l'actrice principale, Mlle Cécile Roy. Certains critiques conservateurs ont qualifié l'œuvre de subversive, mais les progressistes y voient un jalon important pour la culture québécoise. La pièce sera jouée jusqu'à la fin du mois.",
-      "byline": "Par Lucille Beaumont, critique dramatique",
+      "title": "Le Théâtre Royal présente « Les Belles-Sœurs » de Tremblay",
+      "content": "La première de la pièce « Les Belles-Sœurs », écrite par le jeune dramaturge Michel Tremblay, a eu lieu hier soir devant un parterre enthousiaste. Cette comédie, qui met en scène les tensions familiales dans un milieu ouvrier, a été saluée pour son réalisme et son humour mordant. La critique a particulièrement souligné la performance de l’actrice Marie-Claire D’Amours dans le rôle principal. Les représentations se poursuivront jusqu’à la fin du mois.",
+      "byline": "Par Jeanne Lefèvre, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley dans un match historique",
-      "content": "Dans une finale palpitante disputée devant plus de 10 000 spectateurs, les glorieuses couleurs du Canadien ont triomphé des Senators d'Ottawa par la marque de 6 à 5. Le but vainqueur, marqué en prolongation par le légendaire Joe Malone, a provoqué des scènes de liesse dans les rues de la métropole. Les joueurs, épuisés mais rayonnants, ont été portés en triomphe jusqu'à l'hôtel de ville. Cette victoire consacre la dynastie du club, désormais double champion en titre.",
-      "byline": "Par Arthur Lavoie, envoyée spécial au Forum",
+      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
+      "content": "Dans un match historique joué devant plus de dix mille spectateurs, les Canadiens de Montréal ont vaincu les Wanderers d’Ottawa par un score de 6 à 4, remportant ainsi la coupe Stanley. Le capitaine Newsy Lalonde a été acclamé pour ses trois buts décisifs, tandis que le gardien Georges Vézina a réalisé plusieurs arrêts spectaculaires. Les célébrations ont duré toute la nuit dans les rues de la métropole, où les supporters ont défilé avec fierté. Cette victoire marque la cinquième coupe pour l’équipe depuis sa fondation.",
+      "byline": "Par Paul Bertrand, envoyée spécial",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "La condition des enfants travailleurs sous la loupe des réformateurs sociaux",
-      "content": "Un rapport accablant publié par la Société de Protection de l'Enfance révèle que plus de 15 000 enfants de moins de 14 ans travaillent dans des conditions déplorables dans les manufactures de la province. Les auteurs du document exigent l'adoption immédiate de lois interdisant le travail des mineurs et imposant l'instruction obligatoire. Des manifestation ont eu lieu hier devant le Parlement, où des parents et des enseignants ont dénoncé l'exploitation des plus jeunes. Le gouvernement n'a pas encore réagi officiellement.",
-      "byline": "Par Jeanne Cartier, correspondante aux affaires sociales",
+      "title": "Debat houleux sur le droit de vote des femmes à l’Assemblée législative",
+      "content": "Une proposition de loi visant à accorder le droit de vote aux femmes a suscité un vif débat à l’Assemblée législative hier. Les défenseurs de la cause, menés par la suffragette Marie Lacoste-Gérin-Lajoie, ont plaidé pour l’égalité des droits, tandis que les opposants ont invoqué des arguments traditionnels sur le rôle des femmes dans la société. Le premier ministre a indiqué qu’une commission serait mise sur pied pour étudier la question. Des manifestations sont prévues dans les prochains jours devant le Parlement.",
+      "byline": "Par Louise Cartier, correspondante parlementaire",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "2",
-    "featured": "lead",
-    "article-1": "4",
-    "article-2": "5",
-    "article-3": "3",
-    "article-4": "1",
-    "article-5": "featured"
+    "lead": "3",
+    "featured": "5",
+    "article-1": "1",
+    "article-2": "featured",
+    "article-3": "4",
+    "article-4": "2",
+    "article-5": "lead"
   },
-  "generated_at": "2026-12-03 12:17:10"
+  "generated_at": "2026-12-04 18:42:18"
 }
