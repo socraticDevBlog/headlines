@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lemeray annonce une réforme urbaine majeure",
-      "content": "Hier, devant une assemblée bondée à l’Hôtel de Ville, le maire Honoré Lemeray a dévoilé son plan de modernisation des infrastructures montréalaises. Ce projet, estimé à plus de deux millions de dollars, prévoit notamment l’élargissement de la rue Saint-Denis et l’installation de nouveaux égouts pluviaux. Les conseillers municipaux, divisés sur la question, devront voter sur cette proposition d’ici la fin du mois. Plusieurs citoyens ont déjà exprimé leurs craintes quant aux coûts pour les contribuables.",
-      "byline": "Par Édouard Laflamme, rédacteur en chef",
+      "title": "Le Premier Ministre annonce une réforme électorale majeure",
+      "content": "Dans un discours prononcé hier devant l'Assemblée législative, le Premier Ministre a dévoilé un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qui inclut l'instauration du vote préférentiel, suscite déjà des débats animés parmi les partis d'opposition. Les observateurs politiques soulignent que cette mesure pourrait redéfinir l'équilibre des pouvoirs lors des prochaines élections. Les détails du projet seront présentés au cours des prochaines semaines.",
+      "byline": "Par Jean-Paul Tremblay, rédacteur en chef politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal en légère hausse malgré les tensions commerciales",
-      "content": "Les actions des manufactures textiles ont connu une hausse notable ce matin, portées par la demande accrue des États-Unis. Cependant, les investisseurs restent prudents en raison des Tarifs douaniers imposés par Ottawa sur les produits agricoles. Les experts prévoient une stabilité relative pour les prochains jours, à moins d’un revirement dans les négociations internationales. La Banque Provenciale a, quant à elle, maintenu ses taux d’intérêt inchangés.",
-      "byline": "Par Gustave Tremblay, correspondant économique",
+      "title": "Hausse des investissements étrangers dans les manufactures de Montréal",
+      "content": "Les dernières statistiques publiées par la Chambre de commerce révèlent une augmentation de 15% des capitaux étrangers investis dans les usines montréalaise depuis le début de l'année. Cette tendance s'explique notamment par la main-d'œuvre qualifiée et les incitatifs fiscaux offerts par le gouvernement provincial. Les secteurs du textile et de la métallurgie profitent particulièrement de cet afflux. Les économistes prévoient une croissance soutenue pour les mois à venir.",
+      "byline": "Par Marie-Claire Dubois, correspondante économique",
       "theme": "Économie"
     },
     {
-      "id": "2",
-      "title": "Le télégraphe sans fil fait son apparition à Québec",
-      "content": "Une démonstration publique du tout nouveau système de télégraphie sans fil a eu lieu hier après-midi sur les plaines d’Abraham, attirant une foule de curieux. L’inventeur local, M. Henri Duval, a réussi à transmettre un message clair sur une distance de plus de trois kilomètres, sans l’aide de câbles. Cette innovation, selon les spécialistes, pourrait révolutionner les communications à travers le pays. Plusieurs compagnies ferment déjà des partenariats pour son déploiement.",
-      "byline": "Par Marcel Beauregard, chroniqueur scientifique",
+      "id": "featured",
+      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
+      "content": "La compagnie Marconi a officiellement lancé hier son service de télégraphie sans fil à Québec, permettant désormais des échanges instantanés avec l'Europe. Cette innovation technologique, déjà adoptée par plusieurs navires transatlantiques, promet de transformer les échanges commerciaux et personnels. Les autorités postales étudient présentement l'intégration de cette technologie à leur réseau. Une démonstration publique est prévue la semaine prochaine à l'Hôtel de Ville.",
+      "byline": "Par Édouard Lafontaine, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
-      "id": "featured",
-      "title": "Une épidémie de grippe frappe le quartier ouvrier de Griffintown",
-      "content": "Les autorités sanitaires ont confirmé hier une recrudescence des cas de grippe dans les zones densément peuplées de Griffintown. Le docteur Antoine Morel, de l’Hôpital Général, a recommandé aux citoyens de prendre des précautions supplémentaires, notamment en évitant les rassemblements publics. Les pharmacies locales signalent une pénurie de médicaments contre la fièvre, tandis que les hôpitaux se préparent à une affluence accrue. Une campagne de vaccination d’urgence est à l’étude.",
-      "byline": "Par Cécile Dubois, correspondante médicale",
+      "id": "2",
+      "title": "Épidémie de grippe : les hôpitaux de la métropole sous pression",
+      "content": "Le nombre de cas de grippe saisonnière a atteint des sommets inédits cette semaine, submergeant les services hospitaliers de Montréal et Québec. Les médecins appellent la population à redoubler de prudence et à adopter des mesures d'hygiène strictes pour limiter la propagation. Le ministère de la Santé envisage l'ouverture de cliniques temporaires pour soulager les établissements saturés. Les écoles de plusieurs quartiers ont dû fermer leurs portes par précaution.",
+      "byline": "Par Dr. Henri Lemay, spécialiste en santé publique",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente « Les Belles-Sœurs » de Tremblay",
-      "content": "La première de la pièce « Les Belles-Sœurs », écrite par le jeune dramaturge Michel Tremblay, a eu lieu hier soir devant un parterre enthousiaste. Cette comédie, qui met en scène les tensions familiales dans un milieu ouvrier, a été saluée pour son réalisme et son humour mordant. La critique a particulièrement souligné la performance de l’actrice Marie-Claire D’Amours dans le rôle principal. Les représentations se poursuivront jusqu’à la fin du mois.",
-      "byline": "Par Jeanne Lefèvre, critique culturelle",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse de Victor Hugo",
+      "content": "La troupe du Théâtre du Nouveau-Monde a captivé le public hier soir avec une représentation remarquée des *Misérables*, adaptée pour la scène québécoise. La mise en scène innovante et les performances des acteurs, notamment celle de Jean-Baptiste Morel dans le rôle de Jean Valjean, ont été saluées par la critique. Cette production marque un tournant pour le théâtre francophone en Amérique du Nord. Les billets pour les prochaines représentations sont déjà en forte demande.",
+      "byline": "Par Claire Tremblay, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
-      "content": "Dans un match historique joué devant plus de dix mille spectateurs, les Canadiens de Montréal ont vaincu les Wanderers d’Ottawa par un score de 6 à 4, remportant ainsi la coupe Stanley. Le capitaine Newsy Lalonde a été acclamé pour ses trois buts décisifs, tandis que le gardien Georges Vézina a réalisé plusieurs arrêts spectaculaires. Les célébrations ont duré toute la nuit dans les rues de la métropole, où les supporters ont défilé avec fierté. Cette victoire marque la cinquième coupe pour l’équipe depuis sa fondation.",
-      "byline": "Par Paul Bertrand, envoyée spécial",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
+      "content": "Dans un match historique devant une foule en liesse au Forum, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par la marque de 4 à 2, s'assurant ainsi de la prestigieuse Coupe Stanley. Le gardien Georges Vézina a été acclamé pour ses arrêts décisifs, tandis que Newsy Lalonde a marqué deux buts déterminants. Cette victoire consacre la domination de l'équipe sur la ligue de hockey amateur. Une parade est prévue demain pour célébrer ce triomphe.",
+      "byline": "Par Louis Bernard, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Debat houleux sur le droit de vote des femmes à l’Assemblée législative",
-      "content": "Une proposition de loi visant à accorder le droit de vote aux femmes a suscité un vif débat à l’Assemblée législative hier. Les défenseurs de la cause, menés par la suffragette Marie Lacoste-Gérin-Lajoie, ont plaidé pour l’égalité des droits, tandis que les opposants ont invoqué des arguments traditionnels sur le rôle des femmes dans la société. Le premier ministre a indiqué qu’une commission serait mise sur pied pour étudier la question. Des manifestations sont prévues dans les prochains jours devant le Parlement.",
-      "byline": "Par Louise Cartier, correspondante parlementaire",
+      "title": "Débat public sur l'éducation des jeunes filles dans les écoles secondaires",
+      "content": "Une assemblée citoyenne tenue hier à l'Université Laval a soulevé la question de l'accès des jeunes filles à l'éducation secondaire, encore limité dans plusieurs régions. Des militantes pour les droits des femmes, dont Thérèse Casgrain, ont plaidé en faveur d'une réforme du système scolaire pour offrir les mêmes opportunités aux filles qu'aux garçons. Les opposants invoquent quant à eux les traditions et le rôle social des femmes. Le débat devrait se poursuivre lors de la prochaine session parlementaire.",
+      "byline": "Par Sophie Gagnon, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "3",
-    "featured": "5",
-    "article-1": "1",
-    "article-2": "featured",
-    "article-3": "4",
-    "article-4": "2",
-    "article-5": "lead"
+    "lead": "5",
+    "featured": "1",
+    "article-1": "3",
+    "article-2": "4",
+    "article-3": "featured",
+    "article-4": "lead",
+    "article-5": "2"
   },
-  "generated_at": "2026-12-04 18:42:18"
+  "generated_at": "2026-12-05 18:37:28"
 }
