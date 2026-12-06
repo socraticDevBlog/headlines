@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans un discours prononcé hier devant l'Assemblée législative, le Premier Ministre a dévoilé un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qui inclut l'instauration du vote préférentiel, suscite déjà des débats animés parmi les partis d'opposition. Les observateurs politiques soulignent que cette mesure pourrait redéfinir l'équilibre des pouvoirs lors des prochaines élections. Les détails du projet seront présentés au cours des prochaines semaines.",
-      "byline": "Par Jean-Paul Tremblay, rédacteur en chef politique",
+      "title": "Le maire Lomer Gouin annonce une réforme majeure des institutions municipales",
+      "content": "Dans une allocution solennelle tenue hier à l’Hôtel de Ville, le maire Lomer Gouin a dévoilé un projet de loi visant à moderniser l’administration municipale de Montréal. Cette réforme, inspirée des grands modèles européens, propose la création de conseils de quartier élargis et une meilleure répartition des budgets entre les arrondissements. Les opposants, menés par le conseiller Aldege Nault, dénoncent déjà une centralisation excessive du pouvoir. La population est invitée à participer à des consultations publiques dès la semaine prochaine.",
+      "byline": "Par Henri Duval, rédacteur en chef politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des investissements étrangers dans les manufactures de Montréal",
-      "content": "Les dernières statistiques publiées par la Chambre de commerce révèlent une augmentation de 15% des capitaux étrangers investis dans les usines montréalaise depuis le début de l'année. Cette tendance s'explique notamment par la main-d'œuvre qualifiée et les incitatifs fiscaux offerts par le gouvernement provincial. Les secteurs du textile et de la métallurgie profitent particulièrement de cet afflux. Les économistes prévoient une croissance soutenue pour les mois à venir.",
-      "byline": "Par Marie-Claire Dubois, correspondante économique",
+      "title": "L’industrie du bois en crise : les scieries de la Mauricie menacées",
+      "content": "La baisse des commandes américaines et la concurrence accrue des produits de l’Ouest canadien mettent en péril plusieurs scieries de la région de Trois-Rivières. Les propriétaires, réunis en assemblée hier, réclament des tarifs douaniers protecteurs de la part d’Ottawa. Selon le rapport du ministre du Commerce, près de 2 000 emplois pourraient disparaître d’ici la fin de l’année si aucune mesure n’est prise. Les syndicats appellent à une grève générale pour le 15 prochain.",
+      "byline": "Par Jean-Baptiste Laurent, correspondant économique",
       "theme": "Économie"
     },
     {
-      "id": "featured",
-      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
-      "content": "La compagnie Marconi a officiellement lancé hier son service de télégraphie sans fil à Québec, permettant désormais des échanges instantanés avec l'Europe. Cette innovation technologique, déjà adoptée par plusieurs navires transatlantiques, promet de transformer les échanges commerciaux et personnels. Les autorités postales étudient présentement l'intégration de cette technologie à leur réseau. Une démonstration publique est prévue la semaine prochaine à l'Hôtel de Ville.",
-      "byline": "Par Édouard Lafontaine, chroniqueur scientifique",
+      "id": "2",
+      "title": "Le télégraphe sans fil fait son entrée à Québec",
+      "content": "La compagnie Marconi a installé hier la première station de télégraphie sans fil au sommet du cap Diamant, permettant désormais des communications instantanées avec Halifax et Saint-Jean de Terre-Neuve. Cette avancée technologique, saluée par les armateurs et les autorités portuaires, réduira considérablement les risques en mer. Les journalistes présents ont pu assister à une démonstration où un message a été transmis en moins de deux minutes. Les rumeurs veulent déjà que Montréal suive l’exemple d’ici l’automne.",
+      "byline": "Par Édouard Tremblay, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
-      "id": "2",
-      "title": "Épidémie de grippe : les hôpitaux de la métropole sous pression",
-      "content": "Le nombre de cas de grippe saisonnière a atteint des sommets inédits cette semaine, submergeant les services hospitaliers de Montréal et Québec. Les médecins appellent la population à redoubler de prudence et à adopter des mesures d'hygiène strictes pour limiter la propagation. Le ministère de la Santé envisage l'ouverture de cliniques temporaires pour soulager les établissements saturés. Les écoles de plusieurs quartiers ont dû fermer leurs portes par précaution.",
-      "byline": "Par Dr. Henri Lemay, spécialiste en santé publique",
+      "id": "featured",
+      "title": "Épidémie de fièvre typhoïde : la ville de Sherbrooke en alerte",
+      "content": "Une vague de fièvre typhoïde frappe depuis trois semaines la ville de Sherbrooke, où plus de 200 cas ont été recensés. Les autorités sanitaires attribuent cette flambée à la contamination de l’eau potable dans certains quartiers ouvriers. Le docteur Arthur Viau, de l’Hôpital Saint-Vincent-de-Paul, recommande l’ébullition systématique de l’eau et l’isolement des malades. Une campagne de vaccination d’urgence a été lancée ce matin dans les écoles et les usines.",
+      "byline": "Par Marie-Anne Leblanc, spécialiste des questions de santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse de Victor Hugo",
-      "content": "La troupe du Théâtre du Nouveau-Monde a captivé le public hier soir avec une représentation remarquée des *Misérables*, adaptée pour la scène québécoise. La mise en scène innovante et les performances des acteurs, notamment celle de Jean-Baptiste Morel dans le rôle de Jean Valjean, ont été saluées par la critique. Cette production marque un tournant pour le théâtre francophone en Amérique du Nord. Les billets pour les prochaines représentations sont déjà en forte demande.",
-      "byline": "Par Claire Tremblay, critique culturelle",
+      "title": "Le Théâtre du Nouveau-Monde présente « Les Faux Brillants » de Louis Fréchette",
+      "content": "La troupe du Théâtre du Nouveau-Monde a offert hier soir une représentation mémorable de la dernière pièce de Louis Fréchette, « Les Faux Brillants », devant une salle comble au Monument-National. Cette satire des mœurs bourgeoises, jouée avec brio par Paul Cazeneuve dans le rôle principal, a suscité des éclats de rire mais aussi des murmures indignés parmi certains spectateurs conservateurs. La critique est unanime : cette œuvre marque un tournant dans le théâtre québécois. Une deuxième représentation est prévue le 22 courant.",
+      "byline": "Par Claire Delorme, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique devant une foule en liesse au Forum, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par la marque de 4 à 2, s'assurant ainsi de la prestigieuse Coupe Stanley. Le gardien Georges Vézina a été acclamé pour ses arrêts décisifs, tandis que Newsy Lalonde a marqué deux buts déterminants. Cette victoire consacre la domination de l'équipe sur la ligue de hockey amateur. Une parade est prévue demain pour célébrer ce triomphe.",
-      "byline": "Par Louis Bernard, reporter sportif",
+      "title": "Les Canadien de Montréal triomphent des Ottawa Senators en prolongations",
+      "content": "Dans un match des plus palpitants hier au Jardin des Glaciers, les Canadien de Montréal ont vaincu les Ottawa Senators par la marque de 4 à 3 en période de prolongations. Le but victorieux a été marqué par le jeune ailier droit Aurèle Joliat, déjà comparé à les plus grands du hockey. Le gardien Georges Vézina, malgré une blessure à la main, a réalisé pas moins de 35 arrêts, sous les ovations d’une foule en délire. Cette victoire propulse l’équipe en tête du classement de l’Association nationale de hockey.",
+      "byline": "Par Gaston Morin, chroniqueur sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat public sur l'éducation des jeunes filles dans les écoles secondaires",
-      "content": "Une assemblée citoyenne tenue hier à l'Université Laval a soulevé la question de l'accès des jeunes filles à l'éducation secondaire, encore limité dans plusieurs régions. Des militantes pour les droits des femmes, dont Thérèse Casgrain, ont plaidé en faveur d'une réforme du système scolaire pour offrir les mêmes opportunités aux filles qu'aux garçons. Les opposants invoquent quant à eux les traditions et le rôle social des femmes. Le débat devrait se poursuivre lors de la prochaine session parlementaire.",
-      "byline": "Par Sophie Gagnon, correspondante sociale",
+      "title": "Les femmes de Montréal réclament le droit de vote aux élections municipales",
+      "content": "Un groupe de suffragettes, mené par la militante Marie Lacoste-Gérin-Lajoie, a organisé hier une marche pacifique sur la place Jacques-Cartier pour exiger l’extension du droit de vote aux femmes lors des prochaines élections municipales. « Nous payons des taxes comme les hommes, nous devons avoir notre mot à dire », a déclaré Mme Lacoste-Gérin-Lajoie devant une assemblée de plus de 500 personnes. Le maire Gouin, interrogé à ce sujet, a répondu prudemment qu’il « étudierait la question avec attention ». Plusieurs hommes d’affaires ont déjà exprimé leur opposition.",
+      "byline": "Par Cécile Boisvert, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "5",
-    "featured": "1",
-    "article-1": "3",
-    "article-2": "4",
-    "article-3": "featured",
-    "article-4": "lead",
-    "article-5": "2"
+    "lead": "1",
+    "featured": "2",
+    "article-1": "5",
+    "article-2": "featured",
+    "article-3": "lead",
+    "article-4": "4",
+    "article-5": "3"
   },
-  "generated_at": "2026-12-05 18:37:28"
+  "generated_at": "2026-12-06 18:30:42"
 }
