@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans un discours tenu ce matin à l'Assemblée législative, le Premier Ministre a dévoilé un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qui inclurait le vote par correspondance et une révision des circonscriptions, suscite déjà des débats houleux parmi les partis d'opposition. Les observateurs politiques soulignent que cette initiative pourrait redéfinir l'équilibre des pouvoirs lors des prochaines élections. Les consultations publiques débuteront dès la semaine prochaine.",
-      "byline": "Par Jean-Baptiste Tremblay, rédacteur en chef politique",
+      "title": "Le Premier Ministre annonce de nouvelles réformes fiscales",
+      "content": "Hier, à l'Assemblée législative, le Premier Ministre a dévoilé un plan audacieux visant à réformer le système fiscal provincial. Les nouvelles mesures, qui entreront en vigueur dès le printemps prochain, promettent de réduire le fardeau des classes moyennes tout en augmentant les investissements dans les infrastructures publiques. Les opposants, cependant, critiquent déjà ces propositions, les qualifiant de trop timides. Les débats s'annoncent houleux dans les prochaines semaines.",
+      "byline": "Par Édouard Tremblay",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des prix du blé : les agriculteurs en alerte",
-      "content": "Les cultivateurs de la région de la Montérégie tirent la sonnette d'alarme face à l'augmentation fulgurante du coût du blé, essentielle à leur subsistance. Cette flambée, attribuée à des récoltes décevantes en Europe, menace de faire grimper le prix du pain dans les prochains mois. Les coopératives agricoles réclament des subventions d'urgence pour éviter une crise alimentaire. Le ministère de l'Agriculture a promis une réponse sous peu.",
-      "byline": "Par Marie-Claire Dubois, correspondante économique",
+      "title": "La Bourse de Montréal atteint des sommets historiques",
+      "content": "Pour la première fois depuis sa fondation, la Bourse de Montréal a franchi la barre symbolique des 10 000 points, portée par une vague d'optimisme dans les secteurs manufacturier et bancaire. Les analystes attribuent cette performance exceptionnelle à l'afflux de capitaux étrangers et à la stabilité récente des marchés européens. Les petits investisseurs sont invités à la prudence, toutefois, car cette hausse pourrait être suivie d'une correction.",
+      "byline": "Par Marie-Claire Dubois",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'arrivée du télégraphe sans fil à Montréal",
-      "content": "La compagnie Marconi a officiellement installé sa première station de télégraphie sans fil dans le port de Montréal, marquant une révolution dans les communications transatlantiques. Désormais, les messages pourront être transmis en temps réel entre l'Amérique et l'Europe, réduisant les délais de plusieurs jours à quelques heures. Les autorités portuaires espèrent que cette innovation stimulera le commerce international. Une démonstration publique est prévue la semaine prochaine.",
-      "byline": "Par Édouard Lalonde, spécialiste des sciences",
+      "title": "L'électricité arrive dans les campagnes recées",
+      "content": "Grâce à un projet pilote du gouvernement, plusieurs villages éloignés de la province pourront enfin bénéficier de l'électricité d'ici la fin de l'année. Cette initiative, rendue possible par l'installation de nouvelles lignes à haute tension, marque un tournant pour les communautés rurales, où la vie quotidienne était jusqu'ici rythmée par les lampes à pétrole. Les autorités espèrent que cette modernisation stimulera l'économie locale.",
+      "byline": "Par Jean-Baptiste Lefebvre",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe : les hôpitaux saturés",
-      "content": "La ville de Québec est frappée par une vague de grippe particulièrement virulente, forçant les hôpitaux à refuser de nouveaux patients par manque de lits. Les médecins recommandent vivement à la population de porter des masques en public et d'éviter les rassemblements. Le département de Santé publique a mis en place des cliniques mobiles pour vacciner les plus vulnérables. La situation reste sous haute surveillance.",
-      "byline": "Par Dr. Henri Beaulieu, médecin-conseil",
+      "title": "Une épidémie de grippe frappe la ville",
+      "content": "Les hôpitaux de la métropole sont submergés par une vague sans précédent de cas de grippe, forçant les autorités sanitaires à prendre des mesures d'urgence. Les écoles et les églises ont été fermées temporairement afin de limiter la propagation de la maladie, qui a déjà fait plusieurs victimes parmi les personnes âgées. Les médecins recommandent vivement aux citoyens de respecter les règles d'hygiène les plus strictes.",
+      "byline": "Par Dr. Amélie Laurent",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Exposition des peintres impressionnistes au Musée des Beaux-Arts",
-      "content": "Le Musée des Beaux-Arts de Montréal accueille jusqu'à la fin du mois une exposition exceptionnelle de tableaux des grands maîtres impressionnistes français. parmi les œuvres présentées figurent des toiles de Monet, Renoir et Degas, prêtées par des collections privées européennes. Les amateurs d'art affluient déjà en grand nombre pour admirer ces chefs-d'œuvre, rarement visibles en Amérique. Des visites guidées seront organisées chaque dimanche.",
-      "byline": "Par Cécile Moreau, critique d'art",
+      "title": "Le Théâtre National présente une pièce révolutionnaire",
+      "content": "Ce soir, le rideau se lève sur la nouvelle création du Théâtre National, une pièce audacieuse qui explore les tensions sociales de notre époque à travers le destin tragique d'une famille ouvrière. Le metteur en scène, connu pour ses prises de position progressistes, a suscitée la controverse en intégrant des scènes jugées trop explicites par certains critiques. Le public est invité à se forger sa propre opinion.",
+      "byline": "Par Sophie Mercier",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique tenu hier soir au Forum, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par un score de 4 à 1, s'emparant ainsi de la prestigieuse Coupe Stanley. Des milliers de partisans ont déferlé dans les rues pour célébrer cette victoire, la première de l'équipe depuis cinq ans. Le capitaine Georges Vézina a été salué comme héros de la partie, réalisant plusieurs arrêts décisifs. La ville est en liesse.",
-      "byline": "Par Louis-Philippe Gagnon, journaliste sportif",
+      "title": "Les Canadiens triomphent lors du match de hockey contre les Bostoniens",
+      "content": "Dans une partie mémorable tenue hier soir au Forum, l'équipe locale des Canadiens a infligé une cuisante défaite à leurs rivaux de Boston par un score de 6 à 2. Le jeune attaquant Joseph Vezina, auteur de trois buts, a été acclamé par les milliers de spectateurs présents. Cette victoire renforce la position des Canadiens en tête du classement de la ligue, alors que la saison touche à sa fin.",
+      "byline": "Par Gustave Morel",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Le débat sur le suffrage féminin s'intensifie",
-      "content": "Une manifestation pacifique a eu lieu hier devant l'Hôtel de Ville de Montréal pour réclamer le droit de vote aux femmes, une cause qui gagne de plus en plus d'adeptes. Les organisatrices, menées par la suffragette Thérèse Casgrain, ont présenté une pétition signée par plus de 10 000 citoyennes. Les opposants invoquent encore des arguments traditionnels, mais l'opinion publique semble évoluer. Le gouvernement provincial n'a pas encore pris position.",
-      "byline": "Par Anne-Sophie Roy, correspondante sociale",
+      "title": "Une vague de solidarité envahi les quartiers défavorisés",
+      "content": "Face à la précarité croissante dans certains quartiers de la ville, des citoyens se sont organisés pour venir en aide aux familles les plus démunies. Des soupes populaires et des distributions de vêtements ont été mises sur pied grâce à l'engagement de bénévoles et à la générosité de plusieurs commerçants locaux. Cette initiative, bien que modeste, témoigne d'une volonté collective de lutte contre la pauvreté.",
+      "byline": "Par Claire Bertrand",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "3",
-    "featured": "2",
-    "article-1": "4",
-    "article-2": "1",
-    "article-3": "5",
-    "article-4": "featured",
+    "lead": "4",
+    "featured": "1",
+    "article-1": "2",
+    "article-2": "featured",
+    "article-3": "3",
+    "article-4": "5",
     "article-5": "lead"
   },
-  "generated_at": "2026-12-07 23:34:26"
+  "generated_at": "2026-12-08 21:43:52"
 }
