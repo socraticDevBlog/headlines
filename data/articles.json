@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce de nouvelles réformes fiscales",
-      "content": "Hier, à l'Assemblée législative, le Premier Ministre a dévoilé un plan audacieux visant à réformer le système fiscal provincial. Les nouvelles mesures, qui entreront en vigueur dès le printemps prochain, promettent de réduire le fardeau des classes moyennes tout en augmentant les investissements dans les infrastructures publiques. Les opposants, cependant, critiquent déjà ces propositions, les qualifiant de trop timides. Les débats s'annoncent houleux dans les prochaines semaines.",
-      "byline": "Par Édouard Tremblay",
+      "title": "Le Premier Ministre annonce de nouvelles réformes électorales",
+      "content": "Montréal, 12 octobre 1923 — Le Premier Ministre du Québec a dévoilé hier un projet de loi visant à moderniser le système électoral provincial. Parmi les propositions figurent l'instauration du vote secret obligatoire dans toutes les circonscriptions et la création d'un registre électoral permanent. Les partisans de la réforme affirment qu'elle renforcera la démocratie, tandis que l'opposition critique son coût estimé. Les débats parlementaires devraient commencer dès la semaine prochaine.",
+      "byline": "par Henri Dubois, correspondant politique",
       "theme": "Politique"
     },
     {
       "id": "1",
       "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Pour la première fois depuis sa fondation, la Bourse de Montréal a franchi la barre symbolique des 10 000 points, portée par une vague d'optimisme dans les secteurs manufacturier et bancaire. Les analystes attribuent cette performance exceptionnelle à l'afflux de capitaux étrangers et à la stabilité récente des marchés européens. Les petits investisseurs sont invités à la prudence, toutefois, car cette hausse pourrait être suivie d'une correction.",
-      "byline": "Par Marie-Claire Dubois",
+      "content": "Les actions des manufactures de textile et des compagnies ferroviaires ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier à un niveau inédit. Les analystes attribuent cette embellie à l'augmentation des exportations vers les États-Unis et à la confiance retrouvée des investisseurs locaux. Plusieurs nouvelles usines devraient ouvrir leurs portes d'ici la fin de l'année, créant des centaines d'emplois. Les experts prévoient cependant une possible correction à moyen terme.",
+      "byline": "par Jean-Paul Tremblay, rédacteur économique",
       "theme": "Économie"
     },
     {
-      "id": "2",
-      "title": "L'électricité arrive dans les campagnes recées",
-      "content": "Grâce à un projet pilote du gouvernement, plusieurs villages éloignés de la province pourront enfin bénéficier de l'électricité d'ici la fin de l'année. Cette initiative, rendue possible par l'installation de nouvelles lignes à haute tension, marque un tournant pour les communautés rurales, où la vie quotidienne était jusqu'ici rythmée par les lampes à pétrole. Les autorités espèrent que cette modernisation stimulera l'économie locale.",
-      "byline": "Par Jean-Baptiste Lefebvre",
+      "id": "featured",
+      "title": "L'électricité domestique gagne du terrain dans les foyers québécois",
+      "content": "De plus en plus de ménages de la région métropolitaine adoptent l'éclairage électrique, grâce à l'expansion du réseau de la Montreal Light, Heat and Power. Les compagnies promettent une réduction des coûts dans les prochains mois, rendant cette technologie accessible aux classes moyennes. Les lampes à huile, encore majoritaires dans les campagnes, pourraient bientôt devenir un vestige du passé. Les ingénieurs travaillent également sur des appareils ménagers fonctionnant à l'électricité.",
+      "byline": "par Marcel Lefebvre, chroniqueur technologique",
       "theme": "Technologie"
     },
     {
-      "id": "featured",
-      "title": "Une épidémie de grippe frappe la ville",
-      "content": "Les hôpitaux de la métropole sont submergés par une vague sans précédent de cas de grippe, forçant les autorités sanitaires à prendre des mesures d'urgence. Les écoles et les églises ont été fermées temporairement afin de limiter la propagation de la maladie, qui a déjà fait plusieurs victimes parmi les personnes âgées. Les médecins recommandent vivement aux citoyens de respecter les règles d'hygiène les plus strictes.",
-      "byline": "Par Dr. Amélie Laurent",
+      "id": "2",
+      "title": "Épidémie de grippe espagnole : les hôpitaux de Montréal saturés",
+      "content": "Une nouvelle vague de grippe espagnole frappe la province, provoquant une hausse alarmante des hospitalisations. Les autorités sanitaires appellent la population à respecter strictement les mesures d'hygiène, notamment le port du masque dans les lieux publics. Les écoles de plusieurs quartiers ont été temporairement fermées pour limiter la propagation du virus. Les médecins recommandent le repos absolu et l'isolement des malades.",
+      "byline": "par Dr. Marie-Claire Beaumont, spécialiste en santé publique",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre National présente une pièce révolutionnaire",
-      "content": "Ce soir, le rideau se lève sur la nouvelle création du Théâtre National, une pièce audacieuse qui explore les tensions sociales de notre époque à travers le destin tragique d'une famille ouvrière. Le metteur en scène, connu pour ses prises de position progressistes, a suscitée la controverse en intégrant des scènes jugées trop explicites par certains critiques. Le public est invité à se forger sa propre opinion.",
-      "byline": "Par Sophie Mercier",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse",
+      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement hier soir avec la première de *Les Déracinés*, une pièce explorant les défis de l'immigration au Québec. Le public, composé surtout de membres de l'élite intellectuelle, a salué la performance des acteurs et la profondeur du texte. Certains critiques conservateurs ont cependant exprimé leur désapprobation face aux thèmes abordés, jugés trop subversifs. La pièce sera jouée jusqu'à la fin du mois.",
+      "byline": "par Élise Laurent, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens triomphent lors du match de hockey contre les Bostoniens",
-      "content": "Dans une partie mémorable tenue hier soir au Forum, l'équipe locale des Canadiens a infligé une cuisante défaite à leurs rivaux de Boston par un score de 6 à 2. Le jeune attaquant Joseph Vezina, auteur de trois buts, a été acclamé par les milliers de spectateurs présents. Cette victoire renforce la position des Canadiens en tête du classement de la ligue, alors que la saison touche à sa fin.",
-      "byline": "Par Gustave Morel",
+      "title": "Les Canadiens de Montréal triomphent lors du match contre Ottawa",
+      "content": "Les amateurs de hockey étaient en liesse hier soir au Forum de Montréal, où les Canadiens ont écrasé les Sénateurs d'Ottawa par un score de 6 à 2. Le jeune aurige Howie Morenz a encore une fois brillé, marquant trois buts et offrant deux passes décisives. La foule a scandé son nom à plusieurs reprises, confirmant son statut de nouvelle idole locale. La saison s'annonce prometteuse pour l'équipe, qui vise un autre championnat de la NHA.",
+      "byline": "par Pierre Gagnon, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Une vague de solidarité envahi les quartiers défavorisés",
-      "content": "Face à la précarité croissante dans certains quartiers de la ville, des citoyens se sont organisés pour venir en aide aux familles les plus démunies. Des soupes populaires et des distributions de vêtements ont été mises sur pied grâce à l'engagement de bénévoles et à la générosité de plusieurs commerçants locaux. Cette initiative, bien que modeste, témoigne d'une volonté collective de lutte contre la pauvreté.",
-      "byline": "Par Claire Bertrand",
+      "title": "Débat houleux sur le rôle des femmes dans la société moderne",
+      "content": "Une conférence organisée par la Ligue des droits de la femme a attiré une foule nombreuse hier à l'Université Laval. Les oratrices ont plaidé en faveur de l'accès des femmes aux études supérieures et à des professions traditionnellement masculines, comme le droit ou la médecine. Plusieurs hommes présents dans l'assistance ont vivement contesté ces idées, provoquant des échanges animés. Le débat reflète les tensions croissantes autour de l'émancipation féminine au Québec.",
+      "byline": "par Claire Martin, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
-    "featured": "1",
+    "lead": "3",
+    "featured": "4",
     "article-1": "2",
-    "article-2": "featured",
-    "article-3": "3",
+    "article-2": "1",
+    "article-3": "lead",
     "article-4": "5",
-    "article-5": "lead"
+    "article-5": "featured"
   },
-  "generated_at": "2026-12-08 21:43:52"
+  "generated_at": "2026-12-10 00:35:29"
 }
