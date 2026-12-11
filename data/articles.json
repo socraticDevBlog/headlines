@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce de nouvelles réformes électorales",
-      "content": "Montréal, 12 octobre 1923 — Le Premier Ministre du Québec a dévoilé hier un projet de loi visant à moderniser le système électoral provincial. Parmi les propositions figurent l'instauration du vote secret obligatoire dans toutes les circonscriptions et la création d'un registre électoral permanent. Les partisans de la réforme affirment qu'elle renforcera la démocratie, tandis que l'opposition critique son coût estimé. Les débats parlementaires devraient commencer dès la semaine prochaine.",
-      "byline": "par Henri Dubois, correspondant politique",
+      "title": "Le Premier Ministre annonce une réforme électorale majeure",
+      "content": "Dans une allocution solennelle hier à l'Assemblée législative, le Premier Ministre a dévoilé un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qualifiée d'historique, propose l'instauration du vote secret universel ainsi que la création de nouvelles circonscriptions pour mieux représenter les régions éloignées. Les partis d'opposition ont déjà exprimé des réserves, craignant que ces changements ne favorisent indûment le parti au pouvoir. Un débat houleux est attendu lors de la prochaine session parlementaire.",
+      "byline": "Par Édouard Laurent, notre correspondant parlementaire",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Les actions des manufactures de textile et des compagnies ferroviaires ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier à un niveau inédit. Les analystes attribuent cette embellie à l'augmentation des exportations vers les États-Unis et à la confiance retrouvée des investisseurs locaux. Plusieurs nouvelles usines devraient ouvrir leurs portes d'ici la fin de l'année, créant des centaines d'emplois. Les experts prévoient cependant une possible correction à moyen terme.",
-      "byline": "par Jean-Paul Tremblay, rédacteur économique",
+      "title": "L'industrie du bois en crise : les scieries ferment leurs portes",
+      "content": "La baisse des commandes américaines et la concurrence accrue des produits européens ont forcé la fermeture de trois grandes scieries dans la région de Québec. Plus de 500 ouvriers se retrouvent sans emploi, une situation qui inquiète grandement les syndicalistes. Les propriétaires des usines invoquent des coûts de production trop élevés et une taxation jugée excessive. Le ministre du Commerce a promis une rencontre urgente avec les principaux acteurs du secteur.",
+      "byline": "Par Jean-Baptiste Moreau, spécialiste des affaires économiques",
       "theme": "Économie"
     },
     {
-      "id": "featured",
-      "title": "L'électricité domestique gagne du terrain dans les foyers québécois",
-      "content": "De plus en plus de ménages de la région métropolitaine adoptent l'éclairage électrique, grâce à l'expansion du réseau de la Montreal Light, Heat and Power. Les compagnies promettent une réduction des coûts dans les prochains mois, rendant cette technologie accessible aux classes moyennes. Les lampes à huile, encore majoritaires dans les campagnes, pourraient bientôt devenir un vestige du passé. Les ingénieurs travaillent également sur des appareils ménagers fonctionnant à l'électricité.",
-      "byline": "par Marcel Lefebvre, chroniqueur technologique",
+      "id": "2",
+      "title": "Le télégraphe sans fil révolutionne les communications à Montréal",
+      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au bureau de poste central, attirant une foule de curieux. Cette technologie, développée par un ingénieur local, permet d'envoyer des messages à plus de 50 milles de distance sans l'usage de câbles. Les autorités postales étudient déjà son adoption pour relier les villages les plus isolés de la province. Plusieurs experts prédisent que cette innovation marquera le début d'une nouvelle ère.",
+      "byline": "Par Henri Delage, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
-      "id": "2",
-      "title": "Épidémie de grippe espagnole : les hôpitaux de Montréal saturés",
-      "content": "Une nouvelle vague de grippe espagnole frappe la province, provoquant une hausse alarmante des hospitalisations. Les autorités sanitaires appellent la population à respecter strictement les mesures d'hygiène, notamment le port du masque dans les lieux publics. Les écoles de plusieurs quartiers ont été temporairement fermées pour limiter la propagation du virus. Les médecins recommandent le repos absolu et l'isolement des malades.",
-      "byline": "par Dr. Marie-Claire Beaumont, spécialiste en santé publique",
+      "id": "featured",
+      "title": "Une épidémie de grippe frappe la ville de Sherbrooke",
+      "content": "Les hôpitaux de Sherbrooke sont submergés par l'afflux de patients atteints d'une souche particulièrement virulente de la grippe. Les médecins recommandent vivement à la population de limiter les rassemblements et de porter un masque en public. Le maire a ordonné la fermeture temporaire des écoles et des églises pour endiguer la propagation. Les pharmacies manquent cruellement de médicaments, et des renforts sont attendus de Montréal.",
+      "byline": "Par Marie-Thérèse Dubois, rédactrice en chef adjointe",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse",
-      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement hier soir avec la première de *Les Déracinés*, une pièce explorant les défis de l'immigration au Québec. Le public, composé surtout de membres de l'élite intellectuelle, a salué la performance des acteurs et la profondeur du texte. Certains critiques conservateurs ont cependant exprimé leur désapprobation face aux thèmes abordés, jugés trop subversifs. La pièce sera jouée jusqu'à la fin du mois.",
-      "byline": "par Élise Laurent, critique culturelle",
+      "title": "Le Théâtre National présente une pièce audacieuse sur la condition féminine",
+      "content": "La nouvelle production du Théâtre National, intitulée « Les Ombres du Devoir », aborde avec franchise les défis auxquels font face les femmes de la société québécoise. Écrit par une auteure anonymement, le texte a suscité des réactions passionnées, certains y voyant une œuvre révolutionnaire, d'autres une provocation inutile. La pièce, mise en scène par le renommé Antoine Lavoie, a reçu une standing ovation lors de sa première. Les billets pour les prochaines représentations sont déjà épuisés.",
+      "byline": "Par Claire Montminy, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal triomphent lors du match contre Ottawa",
-      "content": "Les amateurs de hockey étaient en liesse hier soir au Forum de Montréal, où les Canadiens ont écrasé les Sénateurs d'Ottawa par un score de 6 à 2. Le jeune aurige Howie Morenz a encore une fois brillé, marquant trois buts et offrant deux passes décisives. La foule a scandé son nom à plusieurs reprises, confirmant son statut de nouvelle idole locale. La saison s'annonce prometteuse pour l'équipe, qui vise un autre championnat de la NHA.",
-      "byline": "par Pierre Gagnon, reporter sportif",
+      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
+      "content": "Dans un match historique tenu hier soir au Jardin Victoria, les Canadiens de Montréal ont vaincu les Wanderers d'Ottawa par un score de 5 à 2, s'adjugeant ainsi la prestigieuse coupe Stanley. Le capitaine Newsy Lalonde a marqué trois des cinq buts, sous les acclamations de près de 10 000 partisans en liesse. Cette victoire marque la première fois qu'une équipe francophone remporte le trophée le plus convoité du hockey. Les célébrations se sont poursuivies tard dans la nuit dans les rues de la métropole.",
+      "byline": "Par Georges Tremblay, correspondant sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat houleux sur le rôle des femmes dans la société moderne",
-      "content": "Une conférence organisée par la Ligue des droits de la femme a attiré une foule nombreuse hier à l'Université Laval. Les oratrices ont plaidé en faveur de l'accès des femmes aux études supérieures et à des professions traditionnellement masculines, comme le droit ou la médecine. Plusieurs hommes présents dans l'assistance ont vivement contesté ces idées, provoquant des échanges animés. Le débat reflète les tensions croissantes autour de l'émancipation féminine au Québec.",
-      "byline": "par Claire Martin, correspondante sociale",
+      "title": "Les suffragettes organisent une grande marche pour le droit de vote",
+      "content": "Plus de 2 000 femmes ont défilé hier dans les rues de Montréal pour réclamer l'égalité des droits, notamment l'accès au suffrage universel. Portant des banderoles aux slogans percutants, les manifestantes ont été rejointes par plusieurs hommes sympathisants à leur cause. La police, présente en grand nombre, a maintenu l'ordre sans incident majeur. Les organisatrices ont annoncé que cette marche ne serait que la première d'une série d'actions pour faire entendre leurs revendications.",
+      "byline": "Par Cécile Beauchesne, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "3",
-    "featured": "4",
-    "article-1": "2",
+    "lead": "2",
+    "featured": "5",
+    "article-1": "4",
     "article-2": "1",
-    "article-3": "lead",
-    "article-4": "5",
-    "article-5": "featured"
+    "article-3": "featured",
+    "article-4": "3",
+    "article-5": "lead"
   },
-  "generated_at": "2026-12-10 00:35:29"
+  "generated_at": "2026-12-11 03:00:43"
 }
