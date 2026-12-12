@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans une allocution solennelle hier à l'Assemblée législative, le Premier Ministre a dévoilé un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qualifiée d'historique, propose l'instauration du vote secret universel ainsi que la création de nouvelles circonscriptions pour mieux représenter les régions éloignées. Les partis d'opposition ont déjà exprimé des réserves, craignant que ces changements ne favorisent indûment le parti au pouvoir. Un débat houleux est attendu lors de la prochaine session parlementaire.",
-      "byline": "Par Édouard Laurent, notre correspondant parlementaire",
+      "title": "Le Maire Annonce des Réformes Audacieuses pour Moderniser l'Administration Municipale",
+      "content": "Hier, lors d'une conférence de presse tenue à l'Hôtel de Ville, le maire Honoré Tremblay a dévoilé un plan ambitieux visant à réformer les structures administratives de la métropole. Parmi les mesures proposées, on note la création d'un bureau dédié à la transparence des dépenses publiques ainsi qu'une révision complète des processus d'octroi des permis de construction. Ces changements, selon M. Tremblay, permettront de réduire la bureaucratie et d'accélérer les projets d'urbanisme. Les opposants, cependant, craignent que ces réformes ne favorisent indûment certains promoteurs immobiliers.",
+      "byline": "Par Édouard Laurent, notre correspondant politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "L'industrie du bois en crise : les scieries ferment leurs portes",
-      "content": "La baisse des commandes américaines et la concurrence accrue des produits européens ont forcé la fermeture de trois grandes scieries dans la région de Québec. Plus de 500 ouvriers se retrouvent sans emploi, une situation qui inquiète grandement les syndicalistes. Les propriétaires des usines invoquent des coûts de production trop élevés et une taxation jugée excessive. Le ministre du Commerce a promis une rencontre urgente avec les principaux acteurs du secteur.",
-      "byline": "Par Jean-Baptiste Moreau, spécialiste des affaires économiques",
+      "title": "Hausse des Prix du Blé : les Agriculteurs de la Région en Alerte",
+      "content": "Les cultivateurs de la province font face à une situation critique alors que le prix du blé a augmenté de près de 15 % depuis le début de l'année. Cette flambée des coûts, attribuée à une mauvaise récolte l'automne dernier et à une demande accrue des marchés européens, menace la rentabilité des petites exploitations. Plusieurs fermiers ont déjà commencé à réduire leurs semailles, ce qui pourrait aggraver la pénurie l'an prochain. Le ministère de l'Agriculture a promis des subventions d'urgence, mais les détails restent flous.",
+      "byline": "Par Jean-Baptiste Morel, chroniqueur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "Le télégraphe sans fil révolutionne les communications à Montréal",
-      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au bureau de poste central, attirant une foule de curieux. Cette technologie, développée par un ingénieur local, permet d'envoyer des messages à plus de 50 milles de distance sans l'usage de câbles. Les autorités postales étudient déjà son adoption pour relier les villages les plus isolés de la province. Plusieurs experts prédisent que cette innovation marquera le début d'une nouvelle ère.",
-      "byline": "Par Henri Delage, chroniqueur scientifique",
+      "title": "L'Arrivée du Télégraphe Sans Fil à la Gare Centrale : une Révolution en Marche",
+      "content": "Un pas de géant pour les communications a été franchi ce matin avec l'installation du premier poste de télégraphie sans fil à la gare centrale de la métropole. Grâce à cette innovation, les voyageurs pourront désormais recevoir des dépêches en temps réel, même en attente de leur train. Les autorités ferroviaires espèrent que cette technologie réduira les retards en permettant une coordination plus efficace entre les stations. Les citoyens sont invités à venir observer cette merveille technique lors d'une démonstration publique prévue samedi prochain.",
+      "byline": "Par Gaston Lefèvre, spécialiste des inventions modernes",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe la ville de Sherbrooke",
-      "content": "Les hôpitaux de Sherbrooke sont submergés par l'afflux de patients atteints d'une souche particulièrement virulente de la grippe. Les médecins recommandent vivement à la population de limiter les rassemblements et de porter un masque en public. Le maire a ordonné la fermeture temporaire des écoles et des églises pour endiguer la propagation. Les pharmacies manquent cruellement de médicaments, et des renforts sont attendus de Montréal.",
-      "byline": "Par Marie-Thérèse Dubois, rédactrice en chef adjointe",
+      "title": "Épidémie de Grippe : les Hôpitaux Débordés, les Médecins Appellent à la Prudence",
+      "content": "La vague de grippe qui frappe la métropole depuis trois semaines montre peu de signes de rémission, et les hôpitaux peinent à accueillir l'afflux de patients. Le Dr. Marie-Claire Dubois, chef du service des maladies infectieuses à l'Hôpital Saint-Joseph, a exhorté la population à éviter les rassemblements inutiles et à se laver les mains fréquemment. Les pharmacies rapportent une rupture de stock des médicaments contre la fièvre, et les autorités sanitaires envisagent des mesures exceptionnelles pour enrayer la propagation. Plusieurs écoles ont déjà fermées leurs portes par précaution.",
+      "byline": "Par Cécile Lambert, rédactrice en chef de la section santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre National présente une pièce audacieuse sur la condition féminine",
-      "content": "La nouvelle production du Théâtre National, intitulée « Les Ombres du Devoir », aborde avec franchise les défis auxquels font face les femmes de la société québécoise. Écrit par une auteure anonymement, le texte a suscité des réactions passionnées, certains y voyant une œuvre révolutionnaire, d'autres une provocation inutile. La pièce, mise en scène par le renommé Antoine Lavoie, a reçu une standing ovation lors de sa première. Les billets pour les prochaines représentations sont déjà épuisés.",
-      "byline": "Par Claire Montminy, critique dramatique",
+      "title": "Première du Nouveau Spectacle de l'Opéra : un Triomphe pour la Troupe Locale",
+      "content": "Samedi soir, le Grand Théâtre de la métropole a vibré sous les acclamations du public lors de la première de *L'Amour et la Gloire*, la nouvelle production de la troupe de l'Opéra municipal. Dirigée par le maître Henri Delacroix, cette œuvre originale, mêlant air lyrique et mélodies populaires, a su captiver l'assistance pendant près de trois heures. Les critiques s'entendent déjà pour dire que ce spectacle marque un tournant dans l'histoire culturelle de la ville. Les billets pour les prochaines représentations s'arrachent comme des petits pains.",
+      "byline": "Par Antoinette Roy, critique théâtrale",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
-      "content": "Dans un match historique tenu hier soir au Jardin Victoria, les Canadiens de Montréal ont vaincu les Wanderers d'Ottawa par un score de 5 à 2, s'adjugeant ainsi la prestigieuse coupe Stanley. Le capitaine Newsy Lalonde a marqué trois des cinq buts, sous les acclamations de près de 10 000 partisans en liesse. Cette victoire marque la première fois qu'une équipe francophone remporte le trophée le plus convoité du hockey. Les célébrations se sont poursuivies tard dans la nuit dans les rues de la métropole.",
-      "byline": "Par Georges Tremblay, correspondant sportif",
+      "title": "Victoire Éclatante des Royaux de Montréal en Série Finale",
+      "content": "Les amateurs de hockey ont vécu un moment historique hier alors que les Royaux de Montréal ont remporté la série finale contre les Tigres de Québec par un score de 4 à 1. Le gardien de but, Joseph Lavoie, a été acclamé pour ses arrêts spectaculaires, tandis que le capitaine, Pierre Mercier, a marqué deux des quatre buts de son équipe. La foule en liesse a défilé dans les rues du centre-ville jusqu'aux petites heures du matin, brandissant drapeaux et fanions. Cette victoire consacre les Royaux comme champions de la ligue pour une troisième année consécutive.",
+      "byline": "Par Luc Bisson, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Les suffragettes organisent une grande marche pour le droit de vote",
-      "content": "Plus de 2 000 femmes ont défilé hier dans les rues de Montréal pour réclamer l'égalité des droits, notamment l'accès au suffrage universel. Portant des banderoles aux slogans percutants, les manifestantes ont été rejointes par plusieurs hommes sympathisants à leur cause. La police, présente en grand nombre, a maintenu l'ordre sans incident majeur. Les organisatrices ont annoncé que cette marche ne serait que la première d'une série d'actions pour faire entendre leurs revendications.",
-      "byline": "Par Cécile Beauchesne, correspondante sociale",
+      "title": "Débat Houleux à la Chambre de Commerce : l'Avenir des Travailleuses dans les Usines",
+      "content": "Une assemblée mouvementée s'est tenue hier à la Chambre de commerce pour discuter du rôle croissant des femmes dans les manufactures de la métropole. Plusieurs patrons ont exprimé leurs réticences, arguant que la présence féminine perturberait la discipline au travail. À l'inverse, des représentantes des syndicats ont souligné que les travailleuses, souvent payées moitié moins que leurs collègues masculins, étaient tout aussi compétentes et méritaient des salaires équitables. Le débat a mis en lumière les tensions sociales grandissantes autour de cette question.",
+      "byline": "Par Sophie Tremblay, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "2",
-    "featured": "5",
-    "article-1": "4",
+    "lead": "5",
+    "featured": "3",
+    "article-1": "2",
     "article-2": "1",
-    "article-3": "featured",
-    "article-4": "3",
+    "article-3": "4",
+    "article-4": "featured",
     "article-5": "lead"
   },
-  "generated_at": "2026-12-11 03:00:43"
+  "generated_at": "2026-12-12 03:00:46"
 }
