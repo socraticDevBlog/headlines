@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Maire Annonce des Réformes Audacieuses pour Moderniser l'Administration Municipale",
-      "content": "Hier, lors d'une conférence de presse tenue à l'Hôtel de Ville, le maire Honoré Tremblay a dévoilé un plan ambitieux visant à réformer les structures administratives de la métropole. Parmi les mesures proposées, on note la création d'un bureau dédié à la transparence des dépenses publiques ainsi qu'une révision complète des processus d'octroi des permis de construction. Ces changements, selon M. Tremblay, permettront de réduire la bureaucratie et d'accélérer les projets d'urbanisme. Les opposants, cependant, craignent que ces réformes ne favorisent indûment certains promoteurs immobiliers.",
-      "byline": "Par Édouard Laurent, notre correspondant politique",
+      "title": "Le Premier ministre annonce une réforme électorale majeure",
+      "content": "Hier, le Premier ministre a dévoilé un projet de loi visant à moderniser le système électoral du pays. Cette réforme inclut l'introduction du vote par correspondance pour les citoyens résidant à l'extérieur des grands centres. Les partis d'opposition ont déjà exprimé des réserves, craignant des irrégularités. Le débat promet d'être animé à l'Assemblée législative.",
+      "byline": "Par Jean-Baptiste Moreau, notre correspondant parlementaire",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des Prix du Blé : les Agriculteurs de la Région en Alerte",
-      "content": "Les cultivateurs de la province font face à une situation critique alors que le prix du blé a augmenté de près de 15 % depuis le début de l'année. Cette flambée des coûts, attribuée à une mauvaise récolte l'automne dernier et à une demande accrue des marchés européens, menace la rentabilité des petites exploitations. Plusieurs fermiers ont déjà commencé à réduire leurs semailles, ce qui pourrait aggraver la pénurie l'an prochain. Le ministère de l'Agriculture a promis des subventions d'urgence, mais les détails restent flous.",
-      "byline": "Par Jean-Baptiste Morel, chroniqueur économique",
+      "title": "La Bourse de Montréal atteint des sommets historiques",
+      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine, propulsant la Bourse de Montréal à des niveaux inédits. Les analystes attribuent cette croissance à l'essor des exportations vers l'Europe. Cependant, certains économistes mettent en garde contre une possible bulle spéculative. Les investisseurs sont invités à la prudence.",
+      "byline": "Par Émile Tremblay, rédacteur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'Arrivée du Télégraphe Sans Fil à la Gare Centrale : une Révolution en Marche",
-      "content": "Un pas de géant pour les communications a été franchi ce matin avec l'installation du premier poste de télégraphie sans fil à la gare centrale de la métropole. Grâce à cette innovation, les voyageurs pourront désormais recevoir des dépêches en temps réel, même en attente de leur train. Les autorités ferroviaires espèrent que cette technologie réduira les retards en permettant une coordination plus efficace entre les stations. Les citoyens sont invités à venir observer cette merveille technique lors d'une démonstration publique prévue samedi prochain.",
-      "byline": "Par Gaston Lefèvre, spécialiste des inventions modernes",
+      "title": "L'électricité arrive dans les campagnes reculées",
+      "content": "Grâce à un nouveau réseau de lignes haute tension, plusieurs villages éloignés de la province pourront enfin bénéficier de l'électricité. Cette avancée technologique est saluée comme une révolution pour les agriculteurs et les petites entreprises locales. Les travaux, menés par la Compagnie d'Électricité de Montréal, devraient s'achever d'ici l'automne prochain.",
+      "byline": "Par Luc Dumont, spécialiste des innovations",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de Grippe : les Hôpitaux Débordés, les Médecins Appellent à la Prudence",
-      "content": "La vague de grippe qui frappe la métropole depuis trois semaines montre peu de signes de rémission, et les hôpitaux peinent à accueillir l'afflux de patients. Le Dr. Marie-Claire Dubois, chef du service des maladies infectieuses à l'Hôpital Saint-Joseph, a exhorté la population à éviter les rassemblements inutiles et à se laver les mains fréquemment. Les pharmacies rapportent une rupture de stock des médicaments contre la fièvre, et les autorités sanitaires envisagent des mesures exceptionnelles pour enrayer la propagation. Plusieurs écoles ont déjà fermées leurs portes par précaution.",
-      "byline": "Par Cécile Lambert, rédactrice en chef de la section santé",
+      "title": "Une épidémie de grippe frappe la métropole",
+      "content": "Les hôpitaux de la ville sont submergés par une vague de cas de grippe particulièrement virulente. Les autorités sanitaires appellent la population à respecter les mesures d'hygiène et à éviter les grands rassemblements. Plusieurs écoles ont dû fermer leurs portes temporairement. Les médecins recommandent le repos et l'isolement des malades.",
+      "byline": "Par Marie-Claire Dubois, correspondante santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Première du Nouveau Spectacle de l'Opéra : un Triomphe pour la Troupe Locale",
-      "content": "Samedi soir, le Grand Théâtre de la métropole a vibré sous les acclamations du public lors de la première de *L'Amour et la Gloire*, la nouvelle production de la troupe de l'Opéra municipal. Dirigée par le maître Henri Delacroix, cette œuvre originale, mêlant air lyrique et mélodies populaires, a su captiver l'assistance pendant près de trois heures. Les critiques s'entendent déjà pour dire que ce spectacle marque un tournant dans l'histoire culturelle de la ville. Les billets pour les prochaines représentations s'arrachent comme des petits pains.",
-      "byline": "Par Antoinette Roy, critique théâtrale",
+      "title": "Le Théâtre Royal présente une nouvelle pièce acclamée",
+      "content": "La troupe du Théâtre Royal a captivé le public avec sa dernière production, une pièce inspirée des grands romantiques français. Les critiques louent la performance des acteurs et la qualité des décors, signés par un artiste local. Les représentations affiche complet jusqu'à la fin du mois. Une véritable réussite culturelle pour la saison.",
+      "byline": "Par Sophie Laurent, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Victoire Éclatante des Royaux de Montréal en Série Finale",
-      "content": "Les amateurs de hockey ont vécu un moment historique hier alors que les Royaux de Montréal ont remporté la série finale contre les Tigres de Québec par un score de 4 à 1. Le gardien de but, Joseph Lavoie, a été acclamé pour ses arrêts spectaculaires, tandis que le capitaine, Pierre Mercier, a marqué deux des quatre buts de son équipe. La foule en liesse a défilé dans les rues du centre-ville jusqu'aux petites heures du matin, brandissant drapeaux et fanions. Cette victoire consacre les Royaux comme champions de la ligue pour une troisième année consécutive.",
-      "byline": "Par Luc Bisson, reporter sportif",
+      "title": "Les Canadiens remportent la Coupe Stanley",
+      "content": "Dans un match historique, l'équipe des Canadiens de Montréal a triomphé face à ses adversaires torontois, remportant ainsi la prestigieuse Coupe Stanley. Les joueurs ont été accueillis en héros à leur retour en ville, où une foule en liesse les attendaient. Cette victoire marque la troisième consécration de l'équipe en cinq ans. Les amateurs de hockey sont aux anges.",
+      "byline": "Par Paul Lefèvre, envoyée spécial sport",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat Houleux à la Chambre de Commerce : l'Avenir des Travailleuses dans les Usines",
-      "content": "Une assemblée mouvementée s'est tenue hier à la Chambre de commerce pour discuter du rôle croissant des femmes dans les manufactures de la métropole. Plusieurs patrons ont exprimé leurs réticences, arguant que la présence féminine perturberait la discipline au travail. À l'inverse, des représentantes des syndicats ont souligné que les travailleuses, souvent payées moitié moins que leurs collègues masculins, étaient tout aussi compétentes et méritaient des salaires équitables. Le débat a mis en lumière les tensions sociales grandissantes autour de cette question.",
-      "byline": "Par Sophie Tremblay, correspondante sociale",
+      "title": "Le mouvement féministe gagne du terrain",
+      "content": "Une marche pacifique organisée par des suffragettes a rassemblé plus de mille personnes dans les rues de la métropole. Les participantes réclamaient le droit de vote pour les femmes et une meilleure représentation dans les institutions publiques. Plusieurs personnalités politiques ont exprimé leur soutien à la cause. Le débat sur l'égalité des sexes s'intensifie.",
+      "byline": "Par Anne Bertrand, journaliste sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "5",
-    "featured": "3",
-    "article-1": "2",
-    "article-2": "1",
-    "article-3": "4",
-    "article-4": "featured",
-    "article-5": "lead"
+    "lead": "featured",
+    "featured": "2",
+    "article-1": "lead",
+    "article-2": "5",
+    "article-3": "3",
+    "article-4": "1",
+    "article-5": "4"
   },
-  "generated_at": "2026-12-12 03:00:46"
+  "generated_at": "2026-12-13 01:48:05"
 }
