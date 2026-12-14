@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier ministre annonce une réforme électorale majeure",
-      "content": "Hier, le Premier ministre a dévoilé un projet de loi visant à moderniser le système électoral du pays. Cette réforme inclut l'introduction du vote par correspondance pour les citoyens résidant à l'extérieur des grands centres. Les partis d'opposition ont déjà exprimé des réserves, craignant des irrégularités. Le débat promet d'être animé à l'Assemblée législative.",
-      "byline": "Par Jean-Baptiste Moreau, notre correspondant parlementaire",
+      "title": "Le gouvernement annonce une réforme électorale majeure",
+      "content": "Hier, le Premier ministre a dévoilé un projet de loi visant à moderniser le système électoral du Québec. Cette réforme propose l'introduction du vote par correspondance pour les citoyens résidant à l'extérieur de leur circonscription. Les partis d'opposition ont déjà exprimé des réserves, craignant des fraudes potentielles. Le débat s'annonce houleux à l'Assemblée législative.",
+      "byline": "Par Édouard Lambert, notre correspondant parlementaire",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine, propulsant la Bourse de Montréal à des niveaux inédits. Les analystes attribuent cette croissance à l'essor des exportations vers l'Europe. Cependant, certains économistes mettent en garde contre une possible bulle spéculative. Les investisseurs sont invités à la prudence.",
-      "byline": "Par Émile Tremblay, rédacteur économique",
+      "title": "La Bourse de Montréal atteint un sommet historique",
+      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier à un niveau inédit depuis sa création. Les analystes attribuent cette performance à l'augmentation des exportations vers l'Europe. Cependant, certains économistes mettent en garde contre une possible bulle spéculative. Les investisseurs sont invités à la prudence.",
+      "byline": "Par Henri Duval, chroniqueur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité arrive dans les campagnes reculées",
-      "content": "Grâce à un nouveau réseau de lignes haute tension, plusieurs villages éloignés de la province pourront enfin bénéficier de l'électricité. Cette avancée technologique est saluée comme une révolution pour les agriculteurs et les petites entreprises locales. Les travaux, menés par la Compagnie d'Électricité de Montréal, devraient s'achever d'ici l'automne prochain.",
-      "byline": "Par Luc Dumont, spécialiste des innovations",
+      "title": "L'électricité arrive dans les campagnes grâce au réseau hydroélectrique",
+      "content": "La Compagnie hydroélectrique de Québec a annoncé l'extension de ses lignes vers plusieurs villages ruraux, permettant à des centaines de foyers d'accéder enfin à l'électricité. Cette avancée technologique promet de transformer la vie quotidienne des habitants, avec l'arrivée de l'éclairage électrique et de nouveaux appareils ménagers. Les travaux devraient s'achever d'ici la fin de l'année.",
+      "byline": "Par Gaston Moreau, journaliste scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe la métropole",
-      "content": "Les hôpitaux de la ville sont submergés par une vague de cas de grippe particulièrement virulente. Les autorités sanitaires appellent la population à respecter les mesures d'hygiène et à éviter les grands rassemblements. Plusieurs écoles ont dû fermer leurs portes temporairement. Les médecins recommandent le repos et l'isolement des malades.",
-      "byline": "Par Marie-Claire Dubois, correspondante santé",
+      "title": "Une épidémie de grippe frappe la ville de Montréal",
+      "content": "Les hôpitaux de la métropole sont submergés par l'afflux de patients atteints de grippe saisonnière, plus virulente cette année. Les autorités sanitaires recommandent vivement à la population de se laver les mains régulièrement et d'éviter les lieux bondés. Plusieurs écoles ont dû fermer temporairement leurs portes pour limiter la propagation du virus.",
+      "byline": "Par Dr. Marie-Claire Tremblay, médecin hygiéniste",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente une nouvelle pièce acclamée",
-      "content": "La troupe du Théâtre Royal a captivé le public avec sa dernière production, une pièce inspirée des grands romantiques français. Les critiques louent la performance des acteurs et la qualité des décors, signés par un artiste local. Les représentations affiche complet jusqu'à la fin du mois. Une véritable réussite culturelle pour la saison.",
-      "byline": "Par Sophie Laurent, critique dramatique",
+      "title": "Le théâtre du Nouveau-Monde présente une pièce audacieuse",
+      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement avec sa dernière production, une pièce inspirée des œuvres de l'écrivain français Émile Zola. Les critiques saluent la performance des acteurs et la mise en scène novatrice, bien que certains spectateurs aient été choqués par le réalisme cru de certaines scènes. La pièce affiche déjà complet pour les prochaines semaines.",
+      "byline": "Par Jeanne Lefebvre, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens remportent la Coupe Stanley",
-      "content": "Dans un match historique, l'équipe des Canadiens de Montréal a triomphé face à ses adversaires torontois, remportant ainsi la prestigieuse Coupe Stanley. Les joueurs ont été accueillis en héros à leur retour en ville, où une foule en liesse les attendaient. Cette victoire marque la troisième consécration de l'équipe en cinq ans. Les amateurs de hockey sont aux anges.",
-      "byline": "Par Paul Lefèvre, envoyée spécial sport",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
+      "content": "Dans une finale palpitante, l'équipe locale a vaincu les champions en titre par un score de 4 à 3, s'emparant ainsi de la prestigieuse Coupe Stanley. Les rues de Montréal se sont remplies de fans en liesse, célébrant cette victoire historique. Le capitaine de l'équipe a souligné l'importance du travail d'équipe et de la persévérance.",
+      "byline": "Par Paul Bertrand, envoyée spécial au Forum",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Le mouvement féministe gagne du terrain",
-      "content": "Une marche pacifique organisée par des suffragettes a rassemblé plus de mille personnes dans les rues de la métropole. Les participantes réclamaient le droit de vote pour les femmes et une meilleure représentation dans les institutions publiques. Plusieurs personnalités politiques ont exprimé leur soutien à la cause. Le débat sur l'égalité des sexes s'intensifie.",
-      "byline": "Par Anne Bertrand, journaliste sociale",
+      "title": "Le mouvement des suffragettes gagne du terrain au Québec",
+      "content": "Une marche pacifique a rassemblé plus de mille femmes hier à Montréal pour réclamer le droit de vote. Les organisatrices ont souligné que le Québec accusait un retard par rapport à d'autres provinces canadiennes en matière d'égalité des droits. Plusieurs personnalités publiques ont exprimé leur appui à la cause, mais les opposants restent nombreux.",
+      "byline": "Par Clara Dubois, journaliste sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "featured",
-    "featured": "2",
+    "lead": "4",
+    "featured": "5",
     "article-1": "lead",
-    "article-2": "5",
-    "article-3": "3",
+    "article-2": "3",
+    "article-3": "featured",
     "article-4": "1",
-    "article-5": "4"
+    "article-5": "2"
   },
-  "generated_at": "2026-12-13 01:48:05"
+  "generated_at": "2026-12-14 01:33:51"
 }
