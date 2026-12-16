@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le gouvernement annonce une réforme majeure des institutions provinciales",
-      "content": "Dans une allocution solennelle à l'Assemblée législative, le premier ministre a dévoilé hier un projet de loi visant à moderniser l'administration publique. Cette réforme, qualifiée d'historique par les observateurs, prévoirait notamment la création de nouveaux ministères dédiés aux affaires rurales et à l'innovation industrielle. Les partis d'opposition ont déjà exprimé des réserves, craignant une centralisation excessive du pouvoir. Les débats parlementaires s'annoncent houleux dans les prochaines semaines.",
-      "byline": "Par Édouard Laurent, notre correspondant parlementaire",
+      "title": "Le maire Lomer Gouin annonce un nouveau projet de loi municipal",
+      "content": "Hier, lors d'une séance extraordinaire du conseil municipal, le maire Lomer Gouin a dévoilé un projet de loi visant à moderniser les infrastructures urbaines de la métropole. Ce dernier inclut notamment l'élargissement des rues principales et l'installation d'un système d'éclairage public plus efficace. Les citoyens sont invités à participer aux consultations publiques prévues dès la semaine prochaine. Ce projet suscite déjà un vif débat parmi les conseillers.",
+      "byline": "Par Édouard Lapierre, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets grâce au secteur manufacturier",
-      "content": "Les actions des grandes usines de la métropole ont connu une hausse spectaculaire cette semaine, portées par une demande accrue en produits textiles et métallurgiques. Les experts attribuent cette embellie à l'exportation vers les États-Unis, où la relance économique bat son plein. Cependant, certains économistes mettent en garde contre une possible bulle spéculative, rappelant les excès de 1907. Les petits investisseurs sont invités à la prudence.",
-      "byline": "Par Jean-Baptiste Morel, rédacteur économique",
+      "title": "Hausse des prix du blé : les boulangers en alerte",
+      "content": "Les boulangeries de la région métropolisaine subissent de plein fouet l'augmentation des coûts du blé, importé en grande partie des Prairies. Plusieurs artisans ont déjà annoncé une hausse de 10 à 15 % sur le pain de ménage, staple alimentaire des familles ouvrières. Les grossistes attribuent cette flambée aux coûts de transport et aux mauvaises récoltes de l'été dernier. Une réunion d'urgence est prévue entre les meuniers et les commerçants.",
+      "byline": "Par Jean-Baptiste Morel, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "Le télégraphe sans fil révolutionne les communications à Québec",
-      "content": "Une démonstration publique du nouveau système Marconi a eu lieu hier au Château Frontenac, devant un parterre de notables émerveillés. Cette technologie, permettant d'envoyer des messages à des centaines de milles sans câble, pourrait bientôt relier Montréal à Halifax en temps réel. Les postes de radio amateur se multiplient déjà dans les salons des familles aisées. Les autorités postales étudient quant à elles l'impact sur le service des télégrammes traditionnels.",
-      "byline": "Par Henri Duval, spécialiste des avancées techniques",
+      "title": "Le télégraphe sans fil fait son entrée à l'Hôtel de Ville",
+      "content": "Une innovation technologique majeure vient d'être installée à l'Hôtel de Ville : un système de télégraphe sans fil, permetant désormais des communications instantanées avec les bureaux régionaux. Ce dispositif, importé d'Europe, réduit considérablement les délais pour les dépêches urgentes. Les fonctionnaires municipaux ont déjà commencé leur formation pour maîtriser cet outil révolutionnaire. Son coût, bien que élevé, est jugé justifié par les gains en efficacité.",
+      "byline": "Par Henri Duval, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe espagnole : les hôpitaux de la ville saturés",
-      "content": "Le nombre de cas de grippe ne cesse d'augmenter dans les quartiers ouvriers, où les conditions de vie favorisent la propagation du virus. Les médecins de l'Hôpital Général sonnent l'alarme, manquant cruellement de lits et de personnel soignant. La ville a décidé d'ouvrir en urgence une infirmerie temporaire dans l'ancien couvent des Sœurs Grises. Les autorités sanitaires recommandent vivement le port du masque en public et l'isolement des malades.",
-      "byline": "Par Dr. Marie-Claire Tremblay, médecin hygiéniste",
+      "title": "Épidémie de grippe : les hôpitaux saturés",
+      "content": "La grippe saisonnière frappe avec une virulence particulière cet hiver, submergeant les hôpitaux de la métropole. Les médecins appellent à la prudence et recommandent l'isolement des malades pour limiter la propagation. Les pharmacies peinent à répondre à la demande croissante en médicaments antipyrétiques. Les autorités sanitaires envisagent des mesures exceptionnelles, comme la fermeture temporaire des écoles.",
+      "byline": "Par Marie-Claire Tremblay, spécialiste des questions de santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente « Les Belles-Sœurs » de Tremblay",
-      "content": "La première de cette pièce en un acte, écrite par un jeune auteur de Montréal-Nord, a suscité l'enthousiasme du public et des critiques. L'œuvre, jouée en joual, dépeint avec justesse et humour les tensions familiales dans un milieu modeste. Plusieurs spectateurs ont salué le courage de la troupe de monter une production entièrement en langue populaire. Les représentations sont déjà complètes pour les trois prochaines semaines.",
-      "byline": "Par Gabrielle Roy, chroniqueuse culturelle",
+      "title": "Le Théâtre Royal présente « Les Misérables » de Victor Hugo",
+      "content": "La troupe du Théâtre Royal offre en première une adaptation audacieuse des *Misérables*, avec des décors somptueux et une distribution locale acclamée. La critique salue particulièrement la performance de l'acteur principal, qui incarne Jean Valjean avec une profondeur émouvante. Les représentations auront lieu chaque soir jusqu'à la fin du mois, et les billets se vendent à un rythme effréné. Un événement culturel à ne pas manquer pour les amateurs de littérature et de théâtre.",
+      "byline": "Par Élise Laurent, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique contre les Wanderers de Winnipeg, l'équipe locale a scellé sa victoire par un but en prolongation, devant une foule en liesse au Jardin Victoria. Le gardien Georges Vézina a été acclamé pour ses arrêts décisifs, tandis que l'ailier droit Newsy Lalonde a marqué deux des trois buts de son équipe. Cette consécration marque la première Coupe Stanley pour le club depuis sa fondation en 1909. Les célébrations ont duré toute la nuit dans les rues du centre-ville.",
-      "byline": "Par Pierre Lambert, envoyée spécial",
+      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
+      "content": "Dans un match historique, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par un score de 6 à 2, s'adjugeant ainsi la prestigieuse coupe Stanley. Les partisans, massés devant l'aréna, ont acclamé leurs héros, notamment le gardien de but Georges Vézina, auteur de plusieurs arrêts spectaculaires. Cette victoire marque la troisième conquête du trophée pour le club, consolidant sa réputation de dynamique du hockey amateur. Une parade est prévue demain en l'honneur des champions.",
+      "byline": "Par Pierre Lambert, chroniqueur sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Afflux massif d'immigrants : la métropole face à un défi social sans précédent",
-      "content": "Plus de dix mille nouveaux arrivants, majoritairement en provenance d'Europe de l'Est, ont débarqué au port de Montréal depuis le début de l'année. Les logements insalubres du quartier Saint-Roch ne suffisent plus à les loger, et les soupes populaires peinent à répondre à la demande. Des voix s'élèvent pour réclamer des mesures d'intégration, tandis que d'autres craignent une adresse de la main-d'œuvre locale. Le maire a promis une commission d'étude sous peu.",
-      "byline": "Par Sophie Gagnon, journaliste sociale",
+      "title": "La condition des femmes ouvrières : un débat qui s'intensifie",
+      "content": "Un rapport récent révèle les conditions de travail difficiles des femmes dans les manufactures de la métropole, où les journées de 12 heures et les salaires de misère sont monnaie courante. Des associations féministes réclament désormais des réformes urgentes, notamment l'instauration d'un salaire minimum et la limitation des heures de labeur. Plusieurs meetings publics ont été organisés pour sensibiliser l'opinion, attirant une foule nombreuse et déterminée. Les industriels, eux, invoquent la compétitivité économique.",
+      "byline": "Par Sophie Mercier, journaliste sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "2",
-    "featured": "5",
-    "article-1": "4",
-    "article-2": "1",
-    "article-3": "lead",
-    "article-4": "3",
-    "article-5": "featured"
+    "lead": "featured",
+    "featured": "1",
+    "article-1": "2",
+    "article-2": "5",
+    "article-3": "3",
+    "article-4": "lead",
+    "article-5": "4"
   },
-  "generated_at": "2026-12-15 07:19:06"
+  "generated_at": "2026-12-16 04:38:57"
 }
