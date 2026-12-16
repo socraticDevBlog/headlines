@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce un nouveau projet de loi municipal",
-      "content": "Hier, lors d'une séance extraordinaire du conseil municipal, le maire Lomer Gouin a dévoilé un projet de loi visant à moderniser les infrastructures urbaines de la métropole. Ce dernier inclut notamment l'élargissement des rues principales et l'installation d'un système d'éclairage public plus efficace. Les citoyens sont invités à participer aux consultations publiques prévues dès la semaine prochaine. Ce projet suscite déjà un vif débat parmi les conseillers.",
-      "byline": "Par Édouard Lapierre, rédacteur en chef",
+      "title": "Le maire Lomer Gouin annonce de grands travaux pour moderniser la ville",
+      "content": "Le maire de la Métropole, M. Lomer Gouin, a dévoilé hier un plan ambitieux visant à moderniser les infrastructures urbaines. Parmi les projets phares figurent l'élargissement de la rue Saint-Jean et la construction d'un nouveau pont reliant les quartiers est et ouest. Ces initiatives, financées en partie par des subventions provinciales, devraient créer plus de 500 emplois dans les prochains mois. Les citoyens sont invités à participer à des consultations publiques dès la semaine prochaine.",
+      "byline": "Par Édouard Tremblay, éditeur politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des prix du blé : les boulangers en alerte",
-      "content": "Les boulangeries de la région métropolisaine subissent de plein fouet l'augmentation des coûts du blé, importé en grande partie des Prairies. Plusieurs artisans ont déjà annoncé une hausse de 10 à 15 % sur le pain de ménage, staple alimentaire des familles ouvrières. Les grossistes attribuent cette flambée aux coûts de transport et aux mauvaises récoltes de l'été dernier. Une réunion d'urgence est prévue entre les meuniers et les commerçants.",
-      "byline": "Par Jean-Baptiste Morel, correspondant économique",
+      "title": "Hausse des prix du blé : les agriculteurs de la région s'inquiètent",
+      "content": "Les cultivateurs de la Métropole font face à une hausse inattendue des prix du blé, attribuable à une mauvaise récolte dans l'Ouest canadien. Plusieurs fermiers locaux ont exprimé leurs craintes quant à la rentabilité de leurs exploitations, alors que les coûts de transport augmentent également. Les coopératives agricoles appellent à une réunion d'urgence pour discuter de mesures d'aide. Cette situation risque d'affecter le prix du pain dans les prochains mois.",
+      "byline": "Par Marie-Claire Lachance, correspondante économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "Le télégraphe sans fil fait son entrée à l'Hôtel de Ville",
-      "content": "Une innovation technologique majeure vient d'être installée à l'Hôtel de Ville : un système de télégraphe sans fil, permetant désormais des communications instantanées avec les bureaux régionaux. Ce dispositif, importé d'Europe, réduit considérablement les délais pour les dépêches urgentes. Les fonctionnaires municipaux ont déjà commencé leur formation pour maîtriser cet outil révolutionnaire. Son coût, bien que élevé, est jugé justifié par les gains en efficacité.",
-      "byline": "Par Henri Duval, chroniqueur scientifique",
+      "title": "L'arrivée du téléphone dans les foyers de la Métropole",
+      "content": "La Compagnie de Téléphone de la Métropole a annoncé hier le déploiement de nouvelles lignes téléphoniques dans les quartiers résidentiels. Désormais, plus de 200 foyers pourront bénéficier de ce service révolutionnaire, permettant des communications instantanées à travers la ville. Les abonnements sont offerts à un tarif de 3 $ par mois, une somme jugée abordable par plusieurs citoyens. Cette innovation marque un tournant dans la vie quotidienne des Métropolitains.",
+      "byline": "Par Henri Duval, chroniqueur technologique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe : les hôpitaux saturés",
-      "content": "La grippe saisonnière frappe avec une virulence particulière cet hiver, submergeant les hôpitaux de la métropole. Les médecins appellent à la prudence et recommandent l'isolement des malades pour limiter la propagation. Les pharmacies peinent à répondre à la demande croissante en médicaments antipyrétiques. Les autorités sanitaires envisagent des mesures exceptionnelles, comme la fermeture temporaire des écoles.",
-      "byline": "Par Marie-Claire Tremblay, spécialiste des questions de santé",
+      "title": "Une épidémie de grippe frappe la ville : les hôpitaux en alerte",
+      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe dans la Métropole, avec plus de 300 personnes affectées depuis le début du mois. Les hôpitaux Saint-Joseph et Hôtel-Dieu ont mis en place des mesures d'urgence pour accueillir les patients, tandis que les médecins recommandent aux citoyens de rester chez eux en cas de symptômes. Une campagne de vaccination est envisagée pour contrer la propagation de la maladie. La situation reste sous surveillance étroite.",
+      "byline": "Par Dr. Amélie Pelletier, spécialiste en santé publique",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente « Les Misérables » de Victor Hugo",
-      "content": "La troupe du Théâtre Royal offre en première une adaptation audacieuse des *Misérables*, avec des décors somptueux et une distribution locale acclamée. La critique salue particulièrement la performance de l'acteur principal, qui incarne Jean Valjean avec une profondeur émouvante. Les représentations auront lieu chaque soir jusqu'à la fin du mois, et les billets se vendent à un rythme effréné. Un événement culturel à ne pas manquer pour les amateurs de littérature et de théâtre.",
-      "byline": "Par Élise Laurent, critique dramatique",
+      "title": "Le Théâtre Royal présente une nouvelle pièce de Gratien Gélinas",
+      "content": "Le Théâtre Royal de la Métropole accueillera en première mondiale la nouvelle création de l'illustre dramaturge Gratien Gélinas, intitulée « Les Voisins ». Cette comédie satirique, qui met en scène les travers de la société québécoise, promet de captiver le public avec son humour mordant et ses personnages hauts en couleur. Les représentations débuteront le 15 du mois, et les billets sont déjà en vente à la billetterie du théâtre. Une occasion unique de découvrir le talent d'un des plus grands auteurs de notre époque.",
+      "byline": "Par Jeanne Moreau, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
-      "content": "Dans un match historique, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par un score de 6 à 2, s'adjugeant ainsi la prestigieuse coupe Stanley. Les partisans, massés devant l'aréna, ont acclamé leurs héros, notamment le gardien de but Georges Vézina, auteur de plusieurs arrêts spectaculaires. Cette victoire marque la troisième conquête du trophée pour le club, consolidant sa réputation de dynamique du hockey amateur. Une parade est prévue demain en l'honneur des champions.",
-      "byline": "Par Pierre Lambert, chroniqueur sportif",
+      "title": "Le club de hockey Les Aigles remporte le championnat régional",
+      "content": "Dans un match spectaculaire joué hier soir devant plus de 500 spectateurs, l'équipe des Aigles de la Métropole a remporté le championnat régional de hockey avec une victoire de 4 à 2 contre les rivaux de Saint-Hyacinthe. Le capitaine, Joseph Lavoie, a marqué deux des quatre buts, confirmant son statut de meilleur joueur de la saison. Les joueurs ont été accueillis en héros à leur retour en ville, et une réception officielle est prévue ce samedi à l'Hôtel de Ville. Une fierté pour toute la communauté.",
+      "byline": "Par Pierre Bertrand, journaliste sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "La condition des femmes ouvrières : un débat qui s'intensifie",
-      "content": "Un rapport récent révèle les conditions de travail difficiles des femmes dans les manufactures de la métropole, où les journées de 12 heures et les salaires de misère sont monnaie courante. Des associations féministes réclament désormais des réformes urgentes, notamment l'instauration d'un salaire minimum et la limitation des heures de labeur. Plusieurs meetings publics ont été organisés pour sensibiliser l'opinion, attirant une foule nombreuse et déterminée. Les industriels, eux, invoquent la compétitivité économique.",
-      "byline": "Par Sophie Mercier, journaliste sociale",
+      "title": "La condition des femmes ouvrières fait l'objet d'un débat public",
+      "content": "Une assemblée organisée par la Ligue des Droits des Femmes a mis en lumière les difficiles conditions de travail des ouvrières dans les manufactures de la Métropole. Plusieurs témoignages ont révélé des journées de travail de 12 heures, des salaires de misère et des conditions sanitaires déplorables. Les organisatrices appellent à une réforme des lois du travail pour protéger ces travailleuses, souvent mères de famille. Ce débat s'inscrit dans un mouvement plus large pour l'amélioration des droits des femmes.",
+      "byline": "Par Claire Martin, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "featured",
-    "featured": "1",
-    "article-1": "2",
-    "article-2": "5",
-    "article-3": "3",
-    "article-4": "lead",
-    "article-5": "4"
+    "lead": "1",
+    "featured": "4",
+    "article-1": "3",
+    "article-2": "lead",
+    "article-3": "featured",
+    "article-4": "5",
+    "article-5": "2"
   },
-  "generated_at": "2026-12-16 04:38:57"
+  "generated_at": "2026-12-16 19:46:18"
 }
