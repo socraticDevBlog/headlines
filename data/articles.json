@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce de grands travaux pour moderniser la ville",
-      "content": "Le maire de la Métropole, M. Lomer Gouin, a dévoilé hier un plan ambitieux visant à moderniser les infrastructures urbaines. Parmi les projets phares figurent l'élargissement de la rue Saint-Jean et la construction d'un nouveau pont reliant les quartiers est et ouest. Ces initiatives, financées en partie par des subventions provinciales, devraient créer plus de 500 emplois dans les prochains mois. Les citoyens sont invités à participer à des consultations publiques dès la semaine prochaine.",
-      "byline": "Par Édouard Tremblay, éditeur politique",
+      "title": "Le maire Lacerte annonce un nouveau projet de loi sur l'urbanisme",
+      "content": "Hier, lors d'une conférence de presse tenue à l'Hôtel de Ville, le maire Honoré Lacerte a dévoilé les grandes lignes d'un projet de loi visant à moderniser les infrastructures urbaines de la métropole. Ce dernier propose notamment l'élargissement des rues Saint-Denis et Saint-Laurent afin de faciliter la circulation des nouveaux tramways électriques. Les commerçants locaux ont accueilli cette annonce avec enthousiasme, espérant un afflux accru de clients. Des consultations publiques auront lieu dès la semaine prochaine.",
+      "byline": "Par Édouard Tremblay, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des prix du blé : les agriculteurs de la région s'inquiètent",
-      "content": "Les cultivateurs de la Métropole font face à une hausse inattendue des prix du blé, attribuable à une mauvaise récolte dans l'Ouest canadien. Plusieurs fermiers locaux ont exprimé leurs craintes quant à la rentabilité de leurs exploitations, alors que les coûts de transport augmentent également. Les coopératives agricoles appellent à une réunion d'urgence pour discuter de mesures d'aide. Cette situation risque d'affecter le prix du pain dans les prochains mois.",
-      "byline": "Par Marie-Claire Lachance, correspondante économique",
+      "title": "La Bourse de Montréal atteint des sommets historiques",
+      "content": "Les actions des manufactures textiles et des scieries ont connu une hausse fulgurante cette semaine, propulsant l'indice boursier à des niveaux inédits depuis 1905. Les analystes attribuent cette croissance à l'augmentation des exportations vers les États-Unis et à l'arrivée de capitaux européens. Les petits investisseurs sont encouragés à se tourner vers les obligations municipales, jugées plus stables. Une prudence accrue reste cependant de mise, selon les experts.",
+      "byline": "Par Jean-Baptiste Moreau, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'arrivée du téléphone dans les foyers de la Métropole",
-      "content": "La Compagnie de Téléphone de la Métropole a annoncé hier le déploiement de nouvelles lignes téléphoniques dans les quartiers résidentiels. Désormais, plus de 200 foyers pourront bénéficier de ce service révolutionnaire, permettant des communications instantanées à travers la ville. Les abonnements sont offerts à un tarif de 3 $ par mois, une somme jugée abordable par plusieurs citoyens. Cette innovation marque un tournant dans la vie quotidienne des Métropolitains.",
-      "byline": "Par Henri Duval, chroniqueur technologique",
+      "title": "L'électricité domestique garsonne : une révolution en marche",
+      "content": "La Compagnie d'Électricité de Montréal a lancé hier un service pionnier permettant à certaines résidences de la haute-ville de bénéficier de l'éclairage électrique en soirée. Cette innovation, jusqu'ici réservée aux usines et aux grands magasins, marque un tournant dans le confort des foyers. Les abonnés devront cependant s'acquitter d'une redevance mensuelle de 2$ pour ce privilège. Les rumeurs évoquent déjà une extension du service à l'ensemble de la ville d'ici 1912.",
+      "byline": "Par Gustave Laurent, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe la ville : les hôpitaux en alerte",
-      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe dans la Métropole, avec plus de 300 personnes affectées depuis le début du mois. Les hôpitaux Saint-Joseph et Hôtel-Dieu ont mis en place des mesures d'urgence pour accueillir les patients, tandis que les médecins recommandent aux citoyens de rester chez eux en cas de symptômes. Une campagne de vaccination est envisagée pour contrer la propagation de la maladie. La situation reste sous surveillance étroite.",
-      "byline": "Par Dr. Amélie Pelletier, spécialiste en santé publique",
+      "title": "L'épidémie de grippe espagnole gagne du terrain",
+      "content": "Les autorités sanitaires ont confirmé hier trois nouveaux cas de grippe espagnole dans le quartier ouvrier de Griffintown, portant à dix le nombre de personnes atteintes depuis le début du mois. Le docteur Henri Labonté, de l'Hôpital Notre-Dame, recommande vivement aux citoyens de porter un masque en public et d'éviter les rassemblements. Les écoles de la commission scolaire catholique ont été fermées par précaution jusqu'à nouvel ordre.",
+      "byline": "Par Marie-Claire Dubois, journaliste médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente une nouvelle pièce de Gratien Gélinas",
-      "content": "Le Théâtre Royal de la Métropole accueillera en première mondiale la nouvelle création de l'illustre dramaturge Gratien Gélinas, intitulée « Les Voisins ». Cette comédie satirique, qui met en scène les travers de la société québécoise, promet de captiver le public avec son humour mordant et ses personnages hauts en couleur. Les représentations débuteront le 15 du mois, et les billets sont déjà en vente à la billetterie du théâtre. Une occasion unique de découvrir le talent d'un des plus grands auteurs de notre époque.",
-      "byline": "Par Jeanne Moreau, critique culturelle",
+      "title": "Le Théâtre Royal présente 'Les Misérables' en version québécoise",
+      "content": "La troupe du Théâtre Royal a offert hier soir une représentation mémorable des *Misérables* de Victor Hugo, adaptée au contexte local par le dramaturge Louis Philippe Hébert. Le public a été particulièrement ému par l'interprétation de Jean Valjean par l'acteur Paul Lemay, un ancien forçat de la prison de Bordeaux. La critique salue cette initiative qui rend les grands classiques accessibles au peuple. Les billets pour les prochaines représentations sont déjà en vente à la billetterie du théâtre.",
+      "byline": "Par Claire Saint-Amour, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Le club de hockey Les Aigles remporte le championnat régional",
-      "content": "Dans un match spectaculaire joué hier soir devant plus de 500 spectateurs, l'équipe des Aigles de la Métropole a remporté le championnat régional de hockey avec une victoire de 4 à 2 contre les rivaux de Saint-Hyacinthe. Le capitaine, Joseph Lavoie, a marqué deux des quatre buts, confirmant son statut de meilleur joueur de la saison. Les joueurs ont été accueillis en héros à leur retour en ville, et une réception officielle est prévue ce samedi à l'Hôtel de Ville. Une fierté pour toute la communauté.",
-      "byline": "Par Pierre Bertrand, journaliste sportif",
+      "title": "Les Canadiens de Montréal triomphent lors du match d'ouverture",
+      "content": "Le Club de Hockey Canadien a inauguré sa saison hier soir en écrasant les Bulldogs de Québec par un score de 6 à 2 devant une foule en liesse à l'Aréna Mont-Royal. Le jeune attaquant Didace Poudrier a marqué trois buts, confirmant ainsi les espoirs placés en lui par les amateurs. Le capitaine Newsy Lalonde a salué la performance de son équipe, tout en rappelant que la saison sera longue et semée d'embûches. Le prochain match aura lieu samedi prochain contre les Wanderers.",
+      "byline": "Par Georges Robillard, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "La condition des femmes ouvrières fait l'objet d'un débat public",
-      "content": "Une assemblée organisée par la Ligue des Droits des Femmes a mis en lumière les difficiles conditions de travail des ouvrières dans les manufactures de la Métropole. Plusieurs témoignages ont révélé des journées de travail de 12 heures, des salaires de misère et des conditions sanitaires déplorables. Les organisatrices appellent à une réforme des lois du travail pour protéger ces travailleuses, souvent mères de famille. Ce débat s'inscrit dans un mouvement plus large pour l'amélioration des droits des femmes.",
-      "byline": "Par Claire Martin, correspondante sociale",
+      "title": "Les femmes réclament le droit de vote lors d'une manifestation pacifique",
+      "content": "Plus de deux cents femmes, menées par la suffragiste Idola Saint-Jean, ont défilé hier devant le Parlement de Québec pour exiger l'égalité des droits politiques. Portant des banderoles sur lesquelles on pouvait lire « Le vote ou la rébellion », les manifestantes ont été applaudies par plusieurs passants, bien que certains hommes aient hué le cortège. La police a maintenu l'ordre sans incident majeur. Mme Saint-Jean a promis que la lutte se poursuivrait jusqu'à l'obtention de la victoire.",
+      "byline": "Par Alice Charbonneau, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "1",
-    "featured": "4",
-    "article-1": "3",
-    "article-2": "lead",
-    "article-3": "featured",
-    "article-4": "5",
+    "lead": "5",
+    "featured": "lead",
+    "article-1": "featured",
+    "article-2": "1",
+    "article-3": "4",
+    "article-4": "3",
     "article-5": "2"
   },
-  "generated_at": "2026-12-16 19:46:18"
+  "generated_at": "2026-12-17 16:16:39"
 }
