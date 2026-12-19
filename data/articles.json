@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Dans une allocution solennelle à l'Assemblée législative, le Premier Ministre a dévoilé hier un projet de loi visant à moderniser le système électoral provincial. Cette réforme, qualifiée d'historique par les observateurs, propose l'instauration du vote proportionnel mixte afin de mieux représenter les voix des citoyens. Les partis d'opposition, bien que prudents, ont salué l'initiative tout en exigeant des consultations publiques approfondies. La population est invitée à se prononcer lors de débats régionaux organisés dès le mois prochain.",
-      "byline": "Par Édouard Lachance, notre correspondant parlementaire à Québec",
+      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
+      "content": "Le maire de Montréal, M. Lomer Gouin, a dévoilé hier un ambitieux plan de réformes visant à moderniser l'administration municipale. Parmi les mesures proposées figurent la création d'un bureau des plaintes citoyens et l'augmentation des budgets alloués à l'entretien des routes. Ces initiatives, selon M. Gouin, devraient améliorer la qualité des services publics. Les opposants, cependant, critiquent déjà le manque de consultations préalables.",
+      "byline": "Par Édouard Laurent, notre correspondant à l'Hôtel de Ville",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets sans précédent",
-      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier à un niveau jamais vu depuis sa création. Les analystes attribuent cette progression à l'afflux de capitaux étrangers et à la confiance retrouvée des investisseurs locaux. Cependant, certains économistes mettent en garde contre une possible bulle spéculative, rappelant les crises passées. Les petits épargnants sont encouragés à diversifier leurs placements pour limiter les risques.",
-      "byline": "Par Georges Mercier, chroniqueur économique",
+      "title": "La Bourse de Montréal connaît une hausse historique",
+      "content": "Les actions des grandes entreprises industrielles ont atteint des sommets inégalés cette semaine à la Bourse de Montréal. Les investisseurs, encouragés par les rapports positifs des manufactures locales, se ruent vers les titres de la Canadian Pacific Railway et de la Dominion Textile. Les experts prévoient une stabilité durable si les exportations vers l'Europe continuent de croître. Cette embellie économique redonne espoir aux petits épargnants.",
+      "byline": "Par Jean-Baptiste Morel, rédacteur financier",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "Le télégraphe sans fil révolutionne les communications à Montréal",
-      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au square Dominion, attirant une foule nombreuse et enthousiaste. Cette technologie, développée par des ingénieurs locaux en collaboration avec des experts européens, permet désormais d'envoyer des messages à plus de cent milles de distance sans l'usage de câbles. Les autorités postales étudient déjà l'intégration de ce dispositif pour accélérer la transmission des dépêches officielles. Les journeaux de la métropole devraient bientôt en bénéficier pour leurs correspondances interurbaines.",
-      "byline": "Par Henri Duval, rédacteur en chef adjoint",
+      "title": "L'électricité domestique gagne du terrain à Québec",
+      "content": "La Compagnie d'Électricité de Québec a annoncé l'installation de nouveaux réseaux électriques dans les quartiers ouvriers de la Basse-Ville. Cette initiative permettra à des centaines de foyers d'accéder enfin à l'éclairage moderne et aux appareils ménagers. Les techniciens soulignent cependant les défis liés à la maintenance des infrastructures dans les zones densément peuplées. Les citoyens se disent impatients de dire adieu aux lampes à pétrole.",
+      "byline": "Par Henri Duval, spécialiste des innovations",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe les quartiers ouvriers",
-      "content": "Les hôpitaux de la ville sont submergés par l'afflux de patients atteints d'une souche particulièrement virulente de grippe saisonnière. Les médecins, débordés, appellent à des mesures sanitaires renforcées, notamment la désinfection systématique des lieux publics et l'isolement des malades. Les autorités municipales ont commencé à distribuer des masques et des médicaments aux familles les plus démunies, mais les stocks s'épuisent rapidement. La population est invitée à éviter les rassemblements et à adopter des gestes d'hygiène rigoureux.",
-      "byline": "Par Dr. Marie-Claire Tremblay, médecin hygiéniste",
+      "title": "Une épidémie de grippe frappe le plateau Mont-Royal",
+      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe saisonnière dans les quartiers est de Montréal. Les hôpitaux Notre-Dame et Saint-Joseph sont débordés, et les médecins demandent à la population de respecter les mesures d'hygiène les plus strictes. Une campagne de vaccination d'urgence est envisagée pour les personnes âgées et les enfants. Les pharmacies rapportent une pénurie de médicaments contre la fièvre.",
+      "byline": "Par Dr. Marie-Claire Tremblay, chroniqueuse médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente une pièce audacieuse sur la condition féminine",
-      "content": "La première de *Les Chaînes invisibles*, une œuvre originale de l'auteure montréalaise Cécile Beauchemin, a suscité hier soir un vif débat parmi les spectateurs. Cette pièce, qui met en scène le combat de trois femmes pour leur émancipation, a été saluée pour son audace par la critique, mais certains conservateurs y voient une attaque contre les valeurs traditionnelles. La représentation a été suivie d'une discussion animée entre l'auteure et le public, marquant un tournant dans la vie culturelle de la métropole.",
-      "byline": "Par Jeanne Lefèvre, critique théâtrale",
+      "title": "Le Théâtre du Nouveau-Monde présente 'Les Belles-Sœurs' de Tremblay",
+      "content": "La première de la pièce 'Les Belles-Sœurs', écrite par le jeune dramaturge Michel Tremblay, a provoqué un émoi certain parmi les amateurs de théâtre montrealais. Cette comédie, jouée en joual, dépeint avec humour et justesse la vie des femmes de la classe ouvrière. La critique est unanime : il s'agit d'une œuvre audacieuse qui marque un tournant dans le paysage culturel québécois. Les représentations sont déjà complètes pour les trois prochaines semaines.",
+      "byline": "Par Claire Dubois, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent le championnat provincial de hockey",
-      "content": "Dans un match spectaculaire et riche en rebondissements, les Canadiens ont dominé les Victorias de Québec par un score de 6 à 3, s'adjugeant ainsi le trophée le plus prestigieux du hockey amateur. Le joueur étoile, Joseph Olivier, a marqué trois buts décisifs, sous les acclamations d'une foule en liesse. Les célébrations se sont prolongées tard dans la nuit dans les rues du centre-ville, où les supporters ont défilé aux cris de « Glorieuse équipe ! ». Cette victoire consacre la suprématie montréalaise dans ce sport en plein essor.",
-      "byline": "Par Pierre Lambert, envoyée spécial aux sports",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
+      "content": "Dans un match historique au Forum de Montréal, les Canadiens ont écrasé les Sénateurs d'Ottawa par un score de 6 à 1, s'adjugant ainsi la Coupe Stanley pour la sixième fois de leur histoire. Le gardien Georges Vézina a été acclamé pour ses arrêts spectaculaires, tandis que Joe Malone a marqué trois buts en une seule période. Les célébrations ont duré toute la nuit dans les rues de la métropole, où les supporters ont défilé avec fierté.",
+      "byline": "Par Louis-Philippe Beaudoin, correspondant sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Des enfants des rues trouvent refuge dans une nouvelle soupe populaire",
-      "content": "Une initiative citoyenne, portée par des dames de charité et des commerçants locaux, a permis l'ouverture d'une soupe populaire dans le quartier Saint-Roch, l'un des plus défavorisés de la ville. Chaque jour, une centaine d'enfants et de familles y reçoivent un repas chaud et des vêtements d'hiver. Ce projet, financé par des dons privés, cherche à lutter contre la mendicité juvénile, un fléau en constante augmentation depuis le début de l'année. Les organisateurs espèrent étendre cette œuvre à d'autres secteurs nécessiteux.",
-      "byline": "Par Sophie Bernard, correspondante sociale",
+      "title": "Les femmes réclament le droit de vote au Québec",
+      "content": "Un groupe de suffragettes, dirigé par Mme Idola Saint-Jean, a tenu une manifestation hier devant le Parlement de Québec pour exige le droit de vote pour les femmes. Les oratrices ont souligné que les Québécoises, tout comme leurs consœurs ontariennes, méritent de participer pleinement à la vie démocratique. Le premier ministre Taschereau a indiqué qu'il étudierait la question, sans s'engager. Le débat fait rage dans les salons comme dans les journaux.",
+      "byline": "Par Cécile Lépine, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
     "lead": "4",
-    "featured": "lead",
-    "article-1": "3",
-    "article-2": "5",
-    "article-3": "2",
-    "article-4": "featured",
-    "article-5": "1"
+    "featured": "3",
+    "article-1": "5",
+    "article-2": "1",
+    "article-3": "lead",
+    "article-4": "2",
+    "article-5": "featured"
   },
-  "generated_at": "2026-12-18 16:03:18"
+  "generated_at": "2026-12-19 15:21:25"
 }
