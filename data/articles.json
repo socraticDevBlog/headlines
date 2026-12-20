@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
-      "content": "Le maire de Montréal, M. Lomer Gouin, a dévoilé hier un ambitieux plan de réformes visant à moderniser l'administration municipale. Parmi les mesures proposées figurent la création d'un bureau des plaintes citoyens et l'augmentation des budgets alloués à l'entretien des routes. Ces initiatives, selon M. Gouin, devraient améliorer la qualité des services publics. Les opposants, cependant, critiquent déjà le manque de consultations préalables.",
-      "byline": "Par Édouard Laurent, notre correspondant à l'Hôtel de Ville",
+      "title": "Le Premier Ministre annonce une réforme audacieuse du système électoral",
+      "content": "Dans un discours prononcé ce matin à l'Assemblée nationale, le Premier Ministre a dévoilé un projet de loi visant à moderniser le mode de scrutin provincial. Cette réforme, si adoptée, introduirait un système de représentation proportionnelle, une première au Canada. Les partis d'opposition ont déjà exprimé leurs réserves, craignant une dilution de leur influence. Les débats promettent d'être animés lors de la prochaine session parlementaire.",
+      "byline": "Par Henri Duval, correspondante parlementaire",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal connaît une hausse historique",
-      "content": "Les actions des grandes entreprises industrielles ont atteint des sommets inégalés cette semaine à la Bourse de Montréal. Les investisseurs, encouragés par les rapports positifs des manufactures locales, se ruent vers les titres de la Canadian Pacific Railway et de la Dominion Textile. Les experts prévoient une stabilité durable si les exportations vers l'Europe continuent de croître. Cette embellie économique redonne espoir aux petits épargnants.",
-      "byline": "Par Jean-Baptiste Morel, rédacteur financier",
+      "title": "Hausse des prix du blé : les agriculteurs en aléa",
+      "content": "Les cultivateurs de la région des Cantons-de-l'Est subissent de plein fouet l'augmentation des coûts des céréales, due à des récoltes décevantes l'an dernier. Plusieurs fermes familiales menacent de fermer leurs portes si les subventions gouvernementales ne sont pas majorées. Les coopératives agricoles appellent à uneunion des producteurs pour négocier de meilleurs tarifs avec les meuniers.",
+      "byline": "Par Joseph Tremblay, chroniqueur économique",
       "theme": "Économie"
     },
     {
-      "id": "2",
-      "title": "L'électricité domestique gagne du terrain à Québec",
-      "content": "La Compagnie d'Électricité de Québec a annoncé l'installation de nouveaux réseaux électriques dans les quartiers ouvriers de la Basse-Ville. Cette initiative permettra à des centaines de foyers d'accéder enfin à l'éclairage moderne et aux appareils ménagers. Les techniciens soulignent cependant les défis liés à la maintenance des infrastructures dans les zones densément peuplées. Les citoyens se disent impatients de dire adieu aux lampes à pétrole.",
-      "byline": "Par Henri Duval, spécialiste des innovations",
+      "id": "featured",
+      "title": "L'arrivée du télégraphe sans fil à Montréal : une révolution",
+      "content": "La ville de Montréal a accueilli hier la première station de télégraphie sans fil du pays, permettants des communications instantanées avec l'Europe. Cette avancée technologique, développée par Marconi, devrait transformer le commerce et les échanges internationaux. Les autorités locales prévoient déjà étendre ce réseau aux principales villes du Québec.",
+      "byline": "Par Louise Champagne, rédactrice scientifique",
       "theme": "Technologie"
     },
     {
-      "id": "featured",
-      "title": "Une épidémie de grippe frappe le plateau Mont-Royal",
-      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe saisonnière dans les quartiers est de Montréal. Les hôpitaux Notre-Dame et Saint-Joseph sont débordés, et les médecins demandent à la population de respecter les mesures d'hygiène les plus strictes. Une campagne de vaccination d'urgence est envisagée pour les personnes âgées et les enfants. Les pharmacies rapportent une pénurie de médicaments contre la fièvre.",
-      "byline": "Par Dr. Marie-Claire Tremblay, chroniqueuse médicale",
+      "id": "2",
+      "title": "Épidémie de grippe : les hôpitaux saturés",
+      "content": "Une vague de grippe sévère frappe la métropole, forçant plusieurs établissements hospitaliers à refuser de nouveaux patients. Les médecins recommandent vivement à la population de rester chez elle et d'éviter les lieux publics. Le maire a ordonné la désinfection des écoles et des églises pour limiter la propagation du virus.",
+      "byline": "Par Dr. Émile Laurent, médecin et journaliste",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente 'Les Belles-Sœurs' de Tremblay",
-      "content": "La première de la pièce 'Les Belles-Sœurs', écrite par le jeune dramaturge Michel Tremblay, a provoqué un émoi certain parmi les amateurs de théâtre montrealais. Cette comédie, jouée en joual, dépeint avec humour et justesse la vie des femmes de la classe ouvrière. La critique est unanime : il s'agit d'une œuvre audacieuse qui marque un tournant dans le paysage culturel québécois. Les représentations sont déjà complètes pour les trois prochaines semaines.",
-      "byline": "Par Claire Dubois, critique dramatique",
+      "title": "Exposition des Beaux-Arts : un succès retissant",
+      "content": "L'Exposition annuelle des Beaux-Arts, tenue à la Galerie du Parc, a attiré un nombre record de visiteurs cette année. Les œuvres de jeunes artistes québécois, inspirées par les paysages locaux, ont particulièrement séduit le public. La critique salue cette nouvelle génération qui allie tradition et modernité.",
+      "byline": "Par Claire Morel, critique d'art",
       "theme": "Culture"
     },
     {
       "id": "4",
       "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique au Forum de Montréal, les Canadiens ont écrasé les Sénateurs d'Ottawa par un score de 6 à 1, s'adjugant ainsi la Coupe Stanley pour la sixième fois de leur histoire. Le gardien Georges Vézina a été acclamé pour ses arrêts spectaculaires, tandis que Joe Malone a marqué trois buts en une seule période. Les célébrations ont duré toute la nuit dans les rues de la métropole, où les supporters ont défilé avec fierté.",
-      "byline": "Par Louis-Philippe Beaudoin, correspondant sportif",
+      "content": "Dans un match historique, les Canadiens de Montréal ont vaincu les Ottawa Senators par un score de 6 à 1, s'assurant ainsi la prestigieuse Coupe Stanley. Les partisans ont envahi les rues du centre-ville pour célébrer cette victoire tant attendue. Le capitaine de l'équipe a souligné l'importance de ce triomphe pour le hockey québécois.",
+      "byline": "Par Georges Lefebvre, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Les femmes réclament le droit de vote au Québec",
-      "content": "Un groupe de suffragettes, dirigé par Mme Idola Saint-Jean, a tenu une manifestation hier devant le Parlement de Québec pour exige le droit de vote pour les femmes. Les oratrices ont souligné que les Québécoises, tout comme leurs consœurs ontariennes, méritent de participer pleinement à la vie démocratique. Le premier ministre Taschereau a indiqué qu'il étudierait la question, sans s'engager. Le débat fait rage dans les salons comme dans les journaux.",
-      "byline": "Par Cécile Lépine, correspondante sociale",
+      "title": "Mouvement pour le suffrage féminin : une marche historique",
+      "content": "Plus de cinq cents femmes ont défilé hier dans les rues de Montréal pour réclamer le droit de vote. Portant des bannières et scandant des slogans égalitaires, elles ont été accueillies par des applaudissements, mais aussi par quelques huées. Les organisatrices promettent de poursuivre leur lutte jusqu'à l'obtention de leurs droits civiques.",
+      "byline": "Par Marie-Anne Beaudoin, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
-    "featured": "3",
-    "article-1": "5",
-    "article-2": "1",
+    "lead": "1",
+    "featured": "2",
+    "article-1": "4",
+    "article-2": "3",
     "article-3": "lead",
-    "article-4": "2",
+    "article-4": "5",
     "article-5": "featured"
   },
-  "generated_at": "2026-12-19 15:21:25"
+  "generated_at": "2026-12-20 15:33:14"
 }
