@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme audacieuse du système électoral",
-      "content": "Dans un discours prononcé ce matin à l'Assemblée nationale, le Premier Ministre a dévoilé un projet de loi visant à moderniser le mode de scrutin provincial. Cette réforme, si adoptée, introduirait un système de représentation proportionnelle, une première au Canada. Les partis d'opposition ont déjà exprimé leurs réserves, craignant une dilution de leur influence. Les débats promettent d'être animés lors de la prochaine session parlementaire.",
-      "byline": "Par Henri Duval, correspondante parlementaire",
+      "title": "Le maire Taché annonce un nouveau projet de loi pour moderniser l'administration municipale",
+      "content": "Hier, lors d'une séance extraordinaire du conseil municipal, le maire Honoré Taché a dévoilé un ambitieux projet de loi visant à simplifier les procédures administratives. Ce dernier affirme que ces changements réduiront les délais pour les citoyens souhaitant obtenir des permis de construction. Les opposants, menés par le conseiller Larochelle, critiquent toutefois le manque de consultations publiques. Une commission spéciale sera formée pour étudier la proposition.",
+      "byline": "Par Édouard Tremblay, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des prix du blé : les agriculteurs en aléa",
-      "content": "Les cultivateurs de la région des Cantons-de-l'Est subissent de plein fouet l'augmentation des coûts des céréales, due à des récoltes décevantes l'an dernier. Plusieurs fermes familiales menacent de fermer leurs portes si les subventions gouvernementales ne sont pas majorées. Les coopératives agricoles appellent à uneunion des producteurs pour négocier de meilleurs tarifs avec les meuniers.",
-      "byline": "Par Joseph Tremblay, chroniqueur économique",
+      "title": "Hausse des exportations de bois vers l'Europe : un souffle pour l'économie locale",
+      "content": "Les scieries de la région de Québec connaissent une année exceptionnelle grâce à une demande accrue de bois franc en Europe. Les chiffres publiés par la Chambre de commerce révèlent une augmentation de 15 % des expéditions depuis janvier. Les propriétaires forestiers se réjouissent, mais certains craignent une pénurie à long terme. Les autorités envisagent d'hausser les quotas de coupe pour répondre à la demande.",
+      "byline": "Par Jean-Baptiste Lefebvre, correspondant économique",
       "theme": "Économie"
     },
     {
-      "id": "featured",
-      "title": "L'arrivée du télégraphe sans fil à Montréal : une révolution",
-      "content": "La ville de Montréal a accueilli hier la première station de télégraphie sans fil du pays, permettants des communications instantanées avec l'Europe. Cette avancée technologique, développée par Marconi, devrait transformer le commerce et les échanges internationaux. Les autorités locales prévoient déjà étendre ce réseau aux principales villes du Québec.",
-      "byline": "Par Louise Champagne, rédactrice scientifique",
+      "id": "2",
+      "title": "L'arrivée du télégraphe sans fil à Montréal : une révolution pour les communications",
+      "content": "La compagnie Marconi a officiellement inauguré hier la première station de télégraphie sans fil à Montréal, permettant des échanges instantanés avec Halifax et New York. Cette avancée technologique promet de transformer les affaires et les relations familiales à travers le continent. Les sceptiques, cependant, doutent de la fiabilité du système par mauvais temps. Des démonstrations publiques auront lieu la semaine prochaine.",
+      "byline": "Par Henri Duplessis, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
-      "id": "2",
-      "title": "Épidémie de grippe : les hôpitaux saturés",
-      "content": "Une vague de grippe sévère frappe la métropole, forçant plusieurs établissements hospitaliers à refuser de nouveaux patients. Les médecins recommandent vivement à la population de rester chez elle et d'éviter les lieux publics. Le maire a ordonné la désinfection des écoles et des églises pour limiter la propagation du virus.",
-      "byline": "Par Dr. Émile Laurent, médecin et journaliste",
+      "id": "featured",
+      "title": "Épidémie de grippe : les autorités sanitaires appellent à la prudence",
+      "content": "Une vague de grippe particulièrement virulente frappe la province, avec plus de deux cents cas rapportés à Québec seulement. Le directeur de la santé publique, le Dr. Beauchemin, recommande l'isolement des malades et le port de masques dans les lieux bondés. Les hôpitaux sont submergés, et des infirmières supplémentaires ont été recrutées en urgence. Les écoles de la ville pourraient fermer temporairement.",
+      "byline": "Par Marie-Anne Gagnon, spécialiste des questions médicales",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Exposition des Beaux-Arts : un succès retissant",
-      "content": "L'Exposition annuelle des Beaux-Arts, tenue à la Galerie du Parc, a attiré un nombre record de visiteurs cette année. Les œuvres de jeunes artistes québécois, inspirées par les paysages locaux, ont particulièrement séduit le public. La critique salue cette nouvelle génération qui allie tradition et modernité.",
-      "byline": "Par Claire Morel, critique d'art",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse sur la condition ouvrière",
+      "content": "La troupe du Théâtre du Nouveau-Monde a suscité l'émoi en présentant *Les Ombres de l'atelier*, une pièce dénonce les conditions de travail dans les manufactures textiles. Le public, composé en majorité de bourgeois, a réagi avec indignation, tandis que les travailleurs ont salué le courage des artistes. La critique du *Journal de la Métropole* a qualifié l'œuvre de « nécessaire, bien que dérangeante ». Une deuxième représentation est prévue samedi prochain.",
+      "byline": "Par Claire Saint-Denis, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique, les Canadiens de Montréal ont vaincu les Ottawa Senators par un score de 6 à 1, s'assurant ainsi la prestigieuse Coupe Stanley. Les partisans ont envahi les rues du centre-ville pour célébrer cette victoire tant attendue. Le capitaine de l'équipe a souligné l'importance de ce triomphe pour le hockey québécois.",
-      "byline": "Par Georges Lefebvre, reporter sportif",
+      "title": "Les Canadiens de Montréal remportent le championnat provincial de hockey",
+      "content": "Dans un match spectaculaire devant plus de trois mille spectateurs, les Canadiens de Montréal ont vaincu les Bulldogs de Québec par un score de 6 à 4. Le gardien Georges Vézina a réalisé plusieurs arrêts décisifs, tandis que l'attaquant Didier Pitre a marqué trois buts. La foule en liesse a porté les joueurs en triomphe après la victoire. Ce titre consacre la domination de l'équipe sur la ligue depuis deux saisons.",
+      "byline": "Par Louis-Philippe Moreault, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Mouvement pour le suffrage féminin : une marche historique",
-      "content": "Plus de cinq cents femmes ont défilé hier dans les rues de Montréal pour réclamer le droit de vote. Portant des bannières et scandant des slogans égalitaires, elles ont été accueillies par des applaudissements, mais aussi par quelques huées. Les organisatrices promettent de poursuivre leur lutte jusqu'à l'obtention de leurs droits civiques.",
-      "byline": "Par Marie-Anne Beaudoin, correspondante sociale",
+      "title": "Débat animé sur le rôle des femmes dans la société moderne",
+      "content": "Une conférence organisée par la Ligue des femmes de Montréal a donné lieu à des échanges houleux sur l'accès des femmes à l'éducation supérieure. Plusieurs oratrices, dont la suffragette Idola Saint-Jean, ont plaidé pour l'égalité des droits, tandis que des conservateurs ont défendu le modèle traditionnel. Le public, majoritairement féminin, a applaudi les interventions progressistes. Ce débat reflète les tensions croissantes autour de la place des femmes dans la cité.",
+      "byline": "Par Jeanne D'Auteuil, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
     "lead": "1",
-    "featured": "2",
-    "article-1": "4",
-    "article-2": "3",
-    "article-3": "lead",
-    "article-4": "5",
-    "article-5": "featured"
+    "featured": "lead",
+    "article-1": "3",
+    "article-2": "2",
+    "article-3": "4",
+    "article-4": "featured",
+    "article-5": "5"
   },
-  "generated_at": "2026-12-20 15:33:14"
+  "generated_at": "2026-12-21 19:39:50"
 }
