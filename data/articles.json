@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Taché annonce un nouveau projet de loi pour moderniser l'administration municipale",
-      "content": "Hier, lors d'une séance extraordinaire du conseil municipal, le maire Honoré Taché a dévoilé un ambitieux projet de loi visant à simplifier les procédures administratives. Ce dernier affirme que ces changements réduiront les délais pour les citoyens souhaitant obtenir des permis de construction. Les opposants, menés par le conseiller Larochelle, critiquent toutefois le manque de consultations publiques. Une commission spéciale sera formée pour étudier la proposition.",
-      "byline": "Par Édouard Tremblay, rédacteur en chef",
+      "title": "Le Premier Ministre annonçera de nouvelles réformes électorales",
+      "content": "Le Premier Ministre a convoqué une conférence de presse exceptionnelle pour demain afin de dévoiler un projet de loi visant à moderniser le système électoral canadien. Les rumeurs évoquent l'introduction du vote proportionnel ainsi que des mesures pour renforcer la transparence des campagnes. Les partis d'opposition ont déjà exprimé des réserves, craignant un avantage pour le parti au pouvoir. Les citoyens sont invités à suivre les débats de près.",
+      "byline": "Par Édouard Laurent, notre correspondant parlementaire à Ottawa",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse des exportations de bois vers l'Europe : un souffle pour l'économie locale",
-      "content": "Les scieries de la région de Québec connaissent une année exceptionnelle grâce à une demande accrue de bois franc en Europe. Les chiffres publiés par la Chambre de commerce révèlent une augmentation de 15 % des expéditions depuis janvier. Les propriétaires forestiers se réjouissent, mais certains craignent une pénurie à long terme. Les autorités envisagent d'hausser les quotas de coupe pour répondre à la demande.",
-      "byline": "Par Jean-Baptiste Lefebvre, correspondant économique",
+      "title": "Hausse record des exportations de bois vers l'Europe",
+      "content": "Les chiffres publiés hier par le ministère du Commerce révèlent une augmentation de 23 % des exportations de bois québécois vers les marchés européens au cours du dernier trimestre. Cette croissance est attribuée à la demande accrue pour des matériaux durables dans le secteur de la construction. Les scieries de la région de la Mauricie et du Saguenay–Lac-Saint-Jean tournent à plein régime pour répondre à la demande. Les experts prévoient que cette tendance se maintiendra jusqu'à la fin de l'année.",
+      "byline": "Par Marie-Claire Tremblay, spécialiste en économie",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'arrivée du télégraphe sans fil à Montréal : une révolution pour les communications",
-      "content": "La compagnie Marconi a officiellement inauguré hier la première station de télégraphie sans fil à Montréal, permettant des échanges instantanés avec Halifax et New York. Cette avancée technologique promet de transformer les affaires et les relations familiales à travers le continent. Les sceptiques, cependant, doutent de la fiabilité du système par mauvais temps. Des démonstrations publiques auront lieu la semaine prochaine.",
-      "byline": "Par Henri Duplessis, chroniqueur scientifique",
+      "title": "L'électricité sans fil : une révolution en marche à Montréal",
+      "content": "Une entreprise montréalaise vient de breveter une technologie permettant la transmission d'électricité sans fil sur de courtes distances, une première au Canada. Les démonstrations initiales montrent que des appareils ménagers pourraient bientôt fonctionner sans câbles ni batteries. Les universitaires de l'École Polytechnique collaborent déjà avec les inventeurs pour perfectionner le système. Cette avancée pourrait transformer l'industrie manufacturière locale.",
+      "byline": "Par Jean-Paul Moreau, rédacteur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe : les autorités sanitaires appellent à la prudence",
-      "content": "Une vague de grippe particulièrement virulente frappe la province, avec plus de deux cents cas rapportés à Québec seulement. Le directeur de la santé publique, le Dr. Beauchemin, recommande l'isolement des malades et le port de masques dans les lieux bondés. Les hôpitaux sont submergés, et des infirmières supplémentaires ont été recrutées en urgence. Les écoles de la ville pourraient fermer temporairement.",
-      "byline": "Par Marie-Anne Gagnon, spécialiste des questions médicales",
+      "title": "Épidémie de grippe : les hôpitaux de Québec saturent",
+      "content": "Les autorités sanitaires tirent la sonnette d'alarme alors que les cas de grippe saisonnière ont dépassé tous les records des dix dernières années. Les hôpitaux de la capitale sont débordés, et plusieurs écoles ont dû fermer leurs portes pour limiter la propagation. Le ministère de la Santé a ordonné l'envoi de renforts médicaux en urgence et appelle la population à la vaccination. Les pharmacies rapportent une pénurie de médicaments antipyrétiques.",
+      "byline": "Par Dr. Amélie Fortin, correspondante médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse sur la condition ouvrière",
-      "content": "La troupe du Théâtre du Nouveau-Monde a suscité l'émoi en présentant *Les Ombres de l'atelier*, une pièce dénonce les conditions de travail dans les manufactures textiles. Le public, composé en majorité de bourgeois, a réagi avec indignation, tandis que les travailleurs ont salué le courage des artistes. La critique du *Journal de la Métropole* a qualifié l'œuvre de « nécessaire, bien que dérangeante ». Une deuxième représentation est prévue samedi prochain.",
-      "byline": "Par Claire Saint-Denis, critique culturelle",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse sur l'immigration",
+      "content": "La nouvelle production du Théâtre du Nouveau-Monde, intitulée *Les Racines du Vent*, explore avec brio les défis des familles immigrantes au tournant du siècle. La pièce, écrite par un auteur d'origine polonaise, a reçu des éloges pour son réalisme et son émotion brute. Les représentations, qui débutent ce week-end, sont déjà affiches complètes pour les trois premières semaines. La critique montréalaise salue cet effort comme un moment marquant pour le théâtre francophone.",
+      "byline": "Par Claudette Bergeron, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent le championnat provincial de hockey",
-      "content": "Dans un match spectaculaire devant plus de trois mille spectateurs, les Canadiens de Montréal ont vaincu les Bulldogs de Québec par un score de 6 à 4. Le gardien Georges Vézina a réalisé plusieurs arrêts décisifs, tandis que l'attaquant Didier Pitre a marqué trois buts. La foule en liesse a porté les joueurs en triomphe après la victoire. Ce titre consacre la domination de l'équipe sur la ligue depuis deux saisons.",
-      "byline": "Par Louis-Philippe Moreault, reporter sportif",
+      "title": "Les Canadiens de Montréal remportent une victoire historique contre les Sénateurs",
+      "content": "Dans un match qui restera gravé dans les mémoires, les Canadiens de Montréal ont écrasé les Sénateurs d'Ottawa par un score de 7 à 2 hier soir au Forum. Le capitaine Newsy Lalonde a marqué un tour du chapeau, tandis que le gardien Georges Vézina a réalisé 32 arrêts spectaculaires. Les partisans, en liesse, ont envahi la patinoire après le coup de sifflet final. Cette victoire place l'équipe en tête du classement de la Ligue nationale de hockey.",
+      "byline": "Par Lucien Dubuc, chroniqueur sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat animé sur le rôle des femmes dans la société moderne",
-      "content": "Une conférence organisée par la Ligue des femmes de Montréal a donné lieu à des échanges houleux sur l'accès des femmes à l'éducation supérieure. Plusieurs oratrices, dont la suffragette Idola Saint-Jean, ont plaidé pour l'égalité des droits, tandis que des conservateurs ont défendu le modèle traditionnel. Le public, majoritairement féminin, a applaudi les interventions progressistes. Ce débat reflète les tensions croissantes autour de la place des femmes dans la cité.",
-      "byline": "Par Jeanne D'Auteuil, correspondante sociale",
+      "title": "Débat houleux à l'Hôtel de Ville sur l'éducation des filles",
+      "content": "La séance du conseil municipal de Montréal a été marquée hier par un vif échange entre les élus au sujet de l'accès des jeunes filles aux études secondaires. Plusieurs conseillers ont plaidé pour l'ouverture de nouvelles écoles réservées aux filles, arguant que cela favoriserait leur émancipation. D'autres ont exprimé des craintes quant aux coûts et à la pertinence d'une telle mesure. Le débat a été ajourné, mais la question devrait revenir à l'ordre du jour sous peu.",
+      "byline": "Par Germaine Lefebvre, journaliste municipale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "1",
-    "featured": "lead",
-    "article-1": "3",
-    "article-2": "2",
-    "article-3": "4",
-    "article-4": "featured",
-    "article-5": "5"
+    "lead": "3",
+    "featured": "featured",
+    "article-1": "lead",
+    "article-2": "5",
+    "article-3": "2",
+    "article-4": "1",
+    "article-5": "4"
   },
-  "generated_at": "2026-12-21 19:39:50"
+  "generated_at": "2026-12-22 17:23:08"
 }
