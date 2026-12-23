@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonçera de nouvelles réformes électorales",
-      "content": "Le Premier Ministre a convoqué une conférence de presse exceptionnelle pour demain afin de dévoiler un projet de loi visant à moderniser le système électoral canadien. Les rumeurs évoquent l'introduction du vote proportionnel ainsi que des mesures pour renforcer la transparence des campagnes. Les partis d'opposition ont déjà exprimé des réserves, craignant un avantage pour le parti au pouvoir. Les citoyens sont invités à suivre les débats de près.",
-      "byline": "Par Édouard Laurent, notre correspondant parlementaire à Ottawa",
+      "title": "Le maire Lomer Gouin annonce de grandes réformes municipales",
+      "content": "Le maire de la Métropole, M. Lomer Gouin, a dévoilé hier un plan ambitieux visant à moderniser les infrastructures urbaines, notamment par l'élargissement des rues principales et l'installation d'un système d'éclairage public plus efficace. Ces mesures, selon lui, devraient améliorer la qualité de vie des citoyens et attirer de nouveaux investisseurs. Les opposants, cependant, critiquent le coût exorbitant de ces projets, estimé à plusieurs millions de dollars. Une consultation publique est prévue la semaine prochaine.",
+      "byline": "Par Édouard Tremblay, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "Hausse record des exportations de bois vers l'Europe",
-      "content": "Les chiffres publiés hier par le ministère du Commerce révèlent une augmentation de 23 % des exportations de bois québécois vers les marchés européens au cours du dernier trimestre. Cette croissance est attribuée à la demande accrue pour des matériaux durables dans le secteur de la construction. Les scieries de la région de la Mauricie et du Saguenay–Lac-Saint-Jean tournent à plein régime pour répondre à la demande. Les experts prévoient que cette tendance se maintiendra jusqu'à la fin de l'année.",
-      "byline": "Par Marie-Claire Tremblay, spécialiste en économie",
+      "title": "Hausse des exportations de bois vers l'Europe",
+      "content": "Les scieries de la région métropolisaine connaissent une année record, avec une augmentation de 25 % des exportations de bois vers les marchés européens. Cette croissance est attribuée à la demande accrue pour le bois québécois, réputé pour sa qualité supérieure. Les experts prévoient que cette tendance se maintiendra, au grand soulagement des travailleurs du secteur forestier. Plusieurs usines prévoient déjà embaucher des dizaines d'ouvriers supplémentaires.",
+      "byline": "Par Jean-Baptiste Leblanc, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité sans fil : une révolution en marche à Montréal",
-      "content": "Une entreprise montréalaise vient de breveter une technologie permettant la transmission d'électricité sans fil sur de courtes distances, une première au Canada. Les démonstrations initiales montrent que des appareils ménagers pourraient bientôt fonctionner sans câbles ni batteries. Les universitaires de l'École Polytechnique collaborent déjà avec les inventeurs pour perfectionner le système. Cette avancée pourrait transformer l'industrie manufacturière locale.",
-      "byline": "Par Jean-Paul Moreau, rédacteur scientifique",
+      "title": "L'électricité arrive dans les foyers de la basse-ville",
+      "content": "La Compagnie d'Électricité de la Métropole a enfin achevé l'installation des premières lignes électriques dans le quartier de la basse-ville, permettant à des centaines de familles d’abandonner les lampes à pétrole. Ce progrès technologique, longtemps attendu, marque un tournant dans la modernisation de la cité. Les autorités assurent que les autres quartiers seront desservis d’ici la fin de l’année. Des démonstrations de l’ampoule électrique auront lieu ce samedi à la place Royale.",
+      "byline": "Par Henri Duval, journaliste scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe : les hôpitaux de Québec saturent",
-      "content": "Les autorités sanitaires tirent la sonnette d'alarme alors que les cas de grippe saisonnière ont dépassé tous les records des dix dernières années. Les hôpitaux de la capitale sont débordés, et plusieurs écoles ont dû fermer leurs portes pour limiter la propagation. Le ministère de la Santé a ordonné l'envoi de renforts médicaux en urgence et appelle la population à la vaccination. Les pharmacies rapportent une pénurie de médicaments antipyrétiques.",
-      "byline": "Par Dr. Amélie Fortin, correspondante médicale",
+      "title": "Épidémie de grippe : les hôpitaux débordés",
+      "content": "Une vague de grippe sans précédent frappe la Métropole, remplissant les hôpitaux au-delà de leur capacité. Les médecins recommandent aux citoyens de rester chez eux et d’éviter les grands rassemblements pour limiter la propagation du virus. Les pharmacies manquent de médicaments, et les autorités sanitaires appellent à la prudence. Plusieurs écoles ont dû fermer temporairement leurs portes.",
+      "byline": "Par Marie-Claire Laurent, spécialiste des questions de santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse sur l'immigration",
-      "content": "La nouvelle production du Théâtre du Nouveau-Monde, intitulée *Les Racines du Vent*, explore avec brio les défis des familles immigrantes au tournant du siècle. La pièce, écrite par un auteur d'origine polonaise, a reçu des éloges pour son réalisme et son émotion brute. Les représentations, qui débutent ce week-end, sont déjà affiches complètes pour les trois premières semaines. La critique montréalaise salue cet effort comme un moment marquant pour le théâtre francophone.",
-      "byline": "Par Claudette Bergeron, critique culturelle",
+      "title": "Le Théâtre National présente « Les Belles-Sœurs » de Tremblay",
+      "content": "La troupe du Théâtre National a offert hier soir une représentation mémorable de la pièce « Les Belles-Sœurs », écrite par le jeune dramaturge Michel Tremblay. Le public, conquis par le talent des comédiens et la finesse du texte, a réservé une ovation debout aux artistes. Cette œuvre, qui dépeint avec humour et réalisme la vie des familles ouvrières, marque un tournant dans le paysage culturel métropolisain. Les billets pour les prochaines représentations s’arrachent déjà.",
+      "byline": "Par Cécile Moreau, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent une victoire historique contre les Sénateurs",
-      "content": "Dans un match qui restera gravé dans les mémoires, les Canadiens de Montréal ont écrasé les Sénateurs d'Ottawa par un score de 7 à 2 hier soir au Forum. Le capitaine Newsy Lalonde a marqué un tour du chapeau, tandis que le gardien Georges Vézina a réalisé 32 arrêts spectaculaires. Les partisans, en liesse, ont envahi la patinoire après le coup de sifflet final. Cette victoire place l'équipe en tête du classement de la Ligue nationale de hockey.",
-      "byline": "Par Lucien Dubuc, chroniqueur sportif",
+      "title": "Les Royaux de la Métropole remportent la coupe province",
+      "content": "Dans un match spectaculaire disputé devant plus de 5 000 spectateurs, l’équipe des Royaux de la Métropole a vaincu les Tigres de Québec par la marque de 4 à 2, remettant ainsi la coupe de la province. Le capitaine, Joseph Laramée, a marqué deux buts décisifs, assurant la victoire de son équipe. Les joueurs ont été accueillis en héros à leur retour en ville, et une parade est prévue demain sur l’avenue du Port. Cette victoire est la troisième en cinq ans pour les Royaux.",
+      "byline": "Par Gaston Bergeron, chroniqueur sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat houleux à l'Hôtel de Ville sur l'éducation des filles",
-      "content": "La séance du conseil municipal de Montréal a été marquée hier par un vif échange entre les élus au sujet de l'accès des jeunes filles aux études secondaires. Plusieurs conseillers ont plaidé pour l'ouverture de nouvelles écoles réservées aux filles, arguant que cela favoriserait leur émancipation. D'autres ont exprimé des craintes quant aux coûts et à la pertinence d'une telle mesure. Le débat a été ajourné, mais la question devrait revenir à l'ordre du jour sous peu.",
-      "byline": "Par Germaine Lefebvre, journaliste municipale",
+      "title": "Débat sur le droit de vote des femmes s'intensifie",
+      "content": "Le mouvement pour le suffrage féminin prend de l’ampleur dans la Métropole, avec une manifestation pacifique organisée hier par des centaines de femmes devant l’hôtel de ville. Les organisatrices réclament que les femmes soient enfin autorisées à voter lors des prochaines élections municipales. Bien que certains politiques se montrent favorables à cette idée, d’autres affirment que la société n’est pas encore prête pour un tel changement. Le débat promet de s’étendre dans les prochains mois.",
+      "byline": "Par Agnès Dubois, journaliste sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "3",
-    "featured": "featured",
-    "article-1": "lead",
+    "lead": "lead",
+    "featured": "4",
+    "article-1": "1",
     "article-2": "5",
     "article-3": "2",
-    "article-4": "1",
-    "article-5": "4"
+    "article-4": "3",
+    "article-5": "featured"
   },
-  "generated_at": "2026-12-22 17:23:08"
+  "generated_at": "2026-12-23 17:00:19"
 }
