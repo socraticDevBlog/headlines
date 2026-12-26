@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le Premier Ministre annonce une réforme électorale majeure",
-      "content": "Montréal, 12 octobre 1912 — Le Premier Ministre du Québec a dévoilé hier un projet de loi visant à moderniser le système électoral provincial. Cette réforme, longtemps attendue, propose l'instauration du vote secret et l'élargissement du droit de suffrage à toutes les classes sociales. Les débats parlementaires s'annoncent houleux, plusieurs députés conservateurs s'y opposant farouchement. La population, elle, semble divisée sur la question.",
-      "byline": "Par Édouard Lafontaine, rédacteur en chef politique",
+      "title": "Le maire Lomer Gouin annonce un nouveau projet de loi sur l'urbanisme",
+      "content": "Hier, à l'hôtel de ville de Montréal, le maire Lomer Gouin a dévoilé un ambitieux projet de loi visant à moderniser l'urbanisme dans la métropole. Ce texte propose notamment l'élargissement des rues principales et la création de nouveaux parcs publics pour améliorer la qualité de vie des citoyens. Les opposants, menés par le conseiller Henri Bourassa, dénoncent déjà des coûts trop élevés pour les contribuables. Une commission spéciale sera formée pour étudier la faisabilité du projet.",
+      "byline": "Par Edmond Marchand, notre envoyée spécial à l'hôtel de ville",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "L'industrie textile de Montréal en pleine expansion",
-      "content": "Les usines de textile de la métropole connaissent une croissance sans précédent, grâce à l'afflux de main-d'œuvre européenne et à la demande accrue en produits manufacturés. Les exportations vers les États-Unis ont augmenté de 30 % cette année, selon les dernières statistiques du Bureau du commerce. Cependant, les conditions de travail dans ces manufactures restent précaires, suscitant des inquiétudes parmi les syndicalistes.",
-      "byline": "Par Jean-Baptiste Mercier, correspondante économique",
+      "title": "La Bourse de Montréal atteint des sommets inédits",
+      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine à la Bourse de Montréal, portées par la demande croissante en ressources naturelles. Les investisseurs se tournent vers les sociétés minières et forestières, qui affichent des profits records. Cependant, les experts mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à la prudence.",
+      "byline": "Par Jean-Baptiste Lavigne, chroniqueur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité illumine désormais les rues de Québec",
-      "content": "La ville de Québec a officiellement inauguré son réseau d'éclairage électrique public, marquant une étape historique dans la modernisation de la capitale. Les lampes à arc, importées de Toronto, remplacent progressivement les réverbères à gaz, au grand plaisir des citoyens. Les autorités municipales prévoient étendre ce service à l'ensemble des quartiers d'ici la fin de l'année.",
-      "byline": "Par Louis Tremblay, chroniqueur scientifique",
+      "title": "L'électricité domestique arrive dans les foyers de Québec",
+      "content": "La Compagnie de lumière et de force motrice de Québec a commencé hier l'installation de lignes électriques dans plusieurs quartiers résidentiels de la capitale. Cette innovation, déjà présente à Montréal depuis quelques années, promet de révolutionner le quotidien des ménages avec l'éclairage électrique et les premiers appareils ménagers. Les abonnements sont cependant réservés pour l'instant aux familles les plus aisées.",
+      "byline": "Par Lucien Tremblay, correspondent technologique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe : les hôpitaux de Montréal débordés",
-      "content": "Une vague de grippe saisonnière frappe durement la région montréalaise, mettant à rude épreuve les établissements hospitaliers. Les médecins appellent la population à prendre des précautions, notamment en évitant les grands rassemblements. Les pharmacies rapportent une pénurie de médicaments contre la fièvre, en raison de la demande exceptionnelle.",
-      "byline": "Par Marie-Claire Dubois, spécialiste des questions de santé",
+      "title": "Une épidémie de grippe frappe la région de Sherbrooke",
+      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe espagnole dans les Cantons-de-l'Est, particulièrement à Sherbrooke. Plusieurs écoles ont été fermées par précaution, et les hôpitaux peinent à accueillir tous les malades. Le docteur Arthur Labrie recommande aux citoyens de respecter les mesures d'hygiène les plus strictes. Une campagne de vaccination d'urgence est à l'étude.",
+      "byline": "Par Marie-Ange Dupont, rédactrice en chef adjointe",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente 'Les Faux Brillants'",
-      "content": "La troupe du Théâtre du Nouveau-Monde a captivé le public hier soir avec sa nouvelle pièce, 'Les Faux Brillants', une satire mordante de la haute société montréalaise. Écrit par l'auteur local Henri Beaudry, ce spectacle met en lumière les travers des élites avec un humour acéré. Les critiques sont unanimes : il s'agit là d'une des meilleures productions de la saison.",
-      "byline": "Par Antoinette Lavoie, critique culturelle",
+      "title": "Le théâtre du Nouveau-Monde présente 'Les Faux Brillants' de Louis-Honoré Fréchette",
+      "content": "La troupe du Théâtre du Nouveau-Monde a offert hier soir une représentation mémorable des 'Faux Brillants', pièce phare de notre littérature nationale. Sous la direction de Georges Gouin, les comédiens ont captivé un public enthousiaste par leur interprétation des classiques personnages fréchettiens. La critique est unanime : cette production marque un tournant dans l'art dramatique québécois. Une deuxième série de représentations est déjà prévue.",
+      "byline": "Par Claire D'Amours, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
       "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique tenu au Jardin Victoria, les Canadiens de Montréal ont vaincu les Bulldogs de Québec par un score de 6 à 3, s'adjugeant ainsi la prestigieuse Coupe Stanley. Les joueurs, acclamés par une foule en liesse, ont été portés en triomphe dans les rues de la ville. Cette victoire marque le début d'une nouvelle ère pour le hockey professionnel au Québec.",
-      "byline": "Par Pierre Gagnon, journaliste sportif",
+      "content": "Dans un match historique au Jardin Victoria, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par un score de 6 à 1, s'adjugeant ainsi la prestigieuse Coupe Stanley. Les joueurs émérites, menés par leur capitaine Newsy Lalonde, ont offert une performance remarquable devant une foule en liesse. Cette victoire consacre la domination du club montrealais dans le monde du hockey sur glace. Une parade est prévue demain pour célébrer les champions.",
+      "byline": "Par Paul Émond, notre reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat sur l'immigration : la société québécoise en mutation",
-      "content": "L'afflux croissant d'immigrants européens et asiatiques soulève des questions sur l'intégration et l'identité culturelle au Québec. Certains citoyens expriment des craintes quant à la préservation de la langue française, tandis que d'autres voient dans cette diversité une richesse pour la province. Les autorités envisagent de mettre en place des programmes d'accueil pour faciliter l'adaptation des nouveaux arrivants.",
-      "byline": "Par Claire Martin, chroniqueuse sociale",
+      "title": "Débat houleux sur le rôle des femmes dans la société québécoise",
+      "content": "Lors d'une assemblée publique tenue hier à l'Université Laval, des militantes suffragettes ont vivement défendu le droit des femmes à voter et à accéder à l'enseignement supérieur. Leurs opposants, majoritairement des membres du clergé, ont invoqué les valeurs traditionnelles pour s'y opposer. Le débat a duré plusieurs heures, sans qu'aucun consensus ne soit trouvé. Ce sujet divise de plus en plus l'opinion publique.",
+      "byline": "Par Thérèse Leduc, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
-    "featured": "featured",
+    "lead": "5",
+    "featured": "4",
     "article-1": "lead",
-    "article-2": "2",
-    "article-3": "1",
-    "article-4": "5",
+    "article-2": "featured",
+    "article-3": "2",
+    "article-4": "1",
     "article-5": "3"
   },
-  "generated_at": "2026-12-25 17:02:55"
+  "generated_at": "2026-12-26 16:00:23"
 }
