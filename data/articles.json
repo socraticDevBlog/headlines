@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce un nouveau projet de loi sur l'urbanisme",
-      "content": "Hier, à l'hôtel de ville de Montréal, le maire Lomer Gouin a dévoilé un ambitieux projet de loi visant à moderniser l'urbanisme dans la métropole. Ce texte propose notamment l'élargissement des rues principales et la création de nouveaux parcs publics pour améliorer la qualité de vie des citoyens. Les opposants, menés par le conseiller Henri Bourassa, dénoncent déjà des coûts trop élevés pour les contribuables. Une commission spéciale sera formée pour étudier la faisabilité du projet.",
-      "byline": "Par Edmond Marchand, notre envoyée spécial à l'hôtel de ville",
+      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
+      "content": "Dans une allocution hier à l'Hôtel de ville, le maire Lomer Gouin a dévoilé un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées, on note la création d'un bureau des plaignants pour faciliter les démarches des citoyens. Les oppositionnels, cependant, critiquent déjà le manque de transparence entourant le financement de ces réformes. Les débats s'annoncent houleux lors de la prochaine séance du conseil.",
+      "byline": "Par Édouard Tremblay, notre correspondant politique",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets inédits",
-      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine à la Bourse de Montréal, portées par la demande croissante en ressources naturelles. Les investisseurs se tournent vers les sociétés minières et forestières, qui affichent des profits records. Cependant, les experts mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à la prudence.",
-      "byline": "Par Jean-Baptiste Lavigne, chroniqueur économique",
+      "title": "La Bourse de Montréal connaît une hausse historique",
+      "content": "Les actions des grandes entreprises industrielles ont grimpé de près de 12 % cette semaine, une performance inédite depuis le krach de 1907. Les investisseurs attribuent cette embellie à l'augmentation des exportations de bois vers l'Europe. Les analystes, toutefois, mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à la prudence.",
+      "byline": "Par Jean-Baptiste Lavigne, rédacteur économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité domestique arrive dans les foyers de Québec",
-      "content": "La Compagnie de lumière et de force motrice de Québec a commencé hier l'installation de lignes électriques dans plusieurs quartiers résidentiels de la capitale. Cette innovation, déjà présente à Montréal depuis quelques années, promet de révolutionner le quotidien des ménages avec l'éclairage électrique et les premiers appareils ménagers. Les abonnements sont cependant réservés pour l'instant aux familles les plus aisées.",
-      "byline": "Par Lucien Tremblay, correspondent technologique",
+      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
+      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au parc La Fontaine, attirant une foule de curieux. Cette technologie, développée par les frères Marconi, permettrait d'envoyer des messages à plus de 100 milles sans fil. Les autorités envisagent déjà son déploiement pour les services de police et de pompiers. Certains craignent cependant des interférences avec les lignes téléphoniques existantes.",
+      "byline": "Par Henri Duquet, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe la région de Sherbrooke",
-      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe espagnole dans les Cantons-de-l'Est, particulièrement à Sherbrooke. Plusieurs écoles ont été fermées par précaution, et les hôpitaux peinent à accueillir tous les malades. Le docteur Arthur Labrie recommande aux citoyens de respecter les mesures d'hygiène les plus strictes. Une campagne de vaccination d'urgence est à l'étude.",
-      "byline": "Par Marie-Ange Dupont, rédactrice en chef adjointe",
+      "title": "Une épidémie de grippe frapperait les quartiers ouvriers",
+      "content": "Les médecins de l'Hôpital Saint-Luc signalent une hausse inquiétante des cas de grippe dans les faubourgs de la ville. Les conditions de vie insalubres et le manque d'hygiène seraient en cause, selon le Dr Émile Charbonneau. Les autorités sanitaires recommandent aux citoyens de se laver les mains régulièrement et d'éviter les rassemblements. Aucune mesure de confinement n'a encore été ordonnée.",
+      "byline": "Par Marie-Anne Lefebvre, spécialiste des questions de santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le théâtre du Nouveau-Monde présente 'Les Faux Brillants' de Louis-Honoré Fréchette",
-      "content": "La troupe du Théâtre du Nouveau-Monde a offert hier soir une représentation mémorable des 'Faux Brillants', pièce phare de notre littérature nationale. Sous la direction de Georges Gouin, les comédiens ont captivé un public enthousiaste par leur interprétation des classiques personnages fréchettiens. La critique est unanime : cette production marque un tournant dans l'art dramatique québécois. Une deuxième série de représentations est déjà prévue.",
-      "byline": "Par Claire D'Amours, critique culturelle",
+      "title": "Le Théâtre du Nouveau-Monde présente sa saison hivernale",
+      "content": "La troupe du Théâtre du Nouveau-Monde a dévoilé hier une programmation audacieuse pour l'hiver 1912, incluant des pièces de Molière et de Victor Hugo. Le public pourra également assister à des opérettes et à des soirées musicales. Les billets, en vente dès demain, sont attendus avec impatience par les amateurs de culture. La salle a été rénovée pour l'occasion, offrant un confort accru.",
+      "byline": "Par Claire Durocher, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique au Jardin Victoria, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par un score de 6 à 1, s'adjugeant ainsi la prestigieuse Coupe Stanley. Les joueurs émérites, menés par leur capitaine Newsy Lalonde, ont offert une performance remarquable devant une foule en liesse. Cette victoire consacre la domination du club montrealais dans le monde du hockey sur glace. Une parade est prévue demain pour célébrer les champions.",
-      "byline": "Par Paul Émond, notre reporter sportif",
+      "title": "Les Canadiens de Montréal remportent un match spectaculaire",
+      "content": "Devant une assistance en liesse, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par la marque de 6 à 3 hier soir au Jardin des sports. Le joueur étoile Newsy Lalonde a marqué trois buts, confirmant sa réputation de meilleur marqueur de la ligue. Les partisans ont envahi la patinoire à la fin du match, forçant les autorités à intervenir pour rétablir l'ordre. La saison s'annonce prometteuse pour l'équipe locale.",
+      "byline": "Par Louis-Mathieu Beaudoin, envoyée spécial",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat houleux sur le rôle des femmes dans la société québécoise",
-      "content": "Lors d'une assemblée publique tenue hier à l'Université Laval, des militantes suffragettes ont vivement défendu le droit des femmes à voter et à accéder à l'enseignement supérieur. Leurs opposants, majoritairement des membres du clergé, ont invoqué les valeurs traditionnelles pour s'y opposer. Le débat a duré plusieurs heures, sans qu'aucun consensus ne soit trouvé. Ce sujet divise de plus en plus l'opinion publique.",
-      "byline": "Par Thérèse Leduc, correspondante sociale",
+      "title": "Les femmes réclament le droit de vote lors d'une manifestation",
+      "content": "Plus de deux cents femmes se sont rassemblées hier devant l'Hôtel de ville pour exiger le droit de voter aux élections municipales. Menée par la suffragette Idola Saint-Jean, la manifestation s'est déroulée dans le calme, malgré quelques huées de la part de passants. Les organisatrices ont remis une pétition signée par plus de 5 000 citoyennes au maire Gouin. Ce dernier n'a pas encore réagi officiellement.",
+      "byline": "Par Cécile Moreau, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "5",
-    "featured": "4",
-    "article-1": "lead",
-    "article-2": "featured",
-    "article-3": "2",
+    "lead": "4",
+    "featured": "5",
+    "article-1": "2",
+    "article-2": "lead",
+    "article-3": "3",
     "article-4": "1",
-    "article-5": "3"
+    "article-5": "featured"
   },
-  "generated_at": "2026-12-26 16:00:23"
+  "generated_at": "2026-12-27 16:47:19"
 }
