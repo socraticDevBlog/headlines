@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
-      "content": "Dans une allocution hier à l'Hôtel de ville, le maire Lomer Gouin a dévoilé un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées, on note la création d'un bureau des plaignants pour faciliter les démarches des citoyens. Les oppositionnels, cependant, critiquent déjà le manque de transparence entourant le financement de ces réformes. Les débats s'annoncent houleux lors de la prochaine séance du conseil.",
-      "byline": "Par Édouard Tremblay, notre correspondant politique",
+      "title": "Le nouveau maire de Montréal promet des réformes audacieuses",
+      "content": "M. Honoré Mercier, fraîchement élu à la tête de la métropole, a annoncé hier un plan ambitieux pour moderniser l'administration municipale. Parmi les mesures phares, on note la création d'un bureau dédié à la lutte contre la corruption, ainsi qu'un investissement massif dans les infrastructures routières. Les opposants, cependant, critiquent déjà l'absence de détails concrets. Les citoyens sont invités à participer à une consultation publique dès la semaine prochaine.",
+      "byline": "Par Édouard Laurent, notre envoyé spécial à l'Hôtel de Ville",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal connaît une hausse historique",
-      "content": "Les actions des grandes entreprises industrielles ont grimpé de près de 12 % cette semaine, une performance inédite depuis le krach de 1907. Les investisseurs attribuent cette embellie à l'augmentation des exportations de bois vers l'Europe. Les analystes, toutefois, mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à la prudence.",
-      "byline": "Par Jean-Baptiste Lavigne, rédacteur économique",
+      "title": "La Bourse de Montréal atteint des sommets historiques",
+      "content": "Les actions des grandes entreprises industrielles du Québec ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier local à un niveau inédit. Les analystes attribuent cette performance à l'essor des manufactures de textile et à l'exportation croissante vers l'Europe. Toutefois, certains économistes mettent en garde contre une possible bulle spéculative. Les petits investisseurs sont encouragés à la prudence.",
+      "byline": "Par Jean-Baptiste Moreau, chroniqueur économique",
       "theme": "Économie"
     },
     {
-      "id": "2",
-      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
-      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au parc La Fontaine, attirant une foule de curieux. Cette technologie, développée par les frères Marconi, permettrait d'envoyer des messages à plus de 100 milles sans fil. Les autorités envisagent déjà son déploiement pour les services de police et de pompiers. Certains craignent cependant des interférences avec les lignes téléphoniques existantes.",
-      "byline": "Par Henri Duquet, chroniqueur scientifique",
+      "id": "featured",
+      "title": "L'électricité domestique fait son entrée à Québec",
+      "content": "La Compagnie de lumière et de puissance du Québec a lancé hier son premier réseau électrique résidentiel dans le quartier Saint-Roch. Une vingtaine de foyers bénéficient désormais de l'éclairage électrique, une révolution technologique saluée par les habitants. Les autorités prévoient étendre ce service à l'ensemble de la ville d'ici deux ans. Les abonnements coûtent présentement 5 $ par mois.",
+      "byline": "Par Louis Tessier, rédacteur en chef adjoint",
       "theme": "Technologie"
     },
     {
-      "id": "featured",
-      "title": "Une épidémie de grippe frapperait les quartiers ouvriers",
-      "content": "Les médecins de l'Hôpital Saint-Luc signalent une hausse inquiétante des cas de grippe dans les faubourgs de la ville. Les conditions de vie insalubres et le manque d'hygiène seraient en cause, selon le Dr Émile Charbonneau. Les autorités sanitaires recommandent aux citoyens de se laver les mains régulièrement et d'éviter les rassemblements. Aucune mesure de confinement n'a encore été ordonnée.",
-      "byline": "Par Marie-Anne Lefebvre, spécialiste des questions de santé",
+      "id": "2",
+      "title": "Une épidémie de grippe frappe le Bas-Saint-Laurent",
+      "content": "Les médecins de la région signalent une recrue alarmante des cas de grippe saisonnière, avec plus de deux cents malades recensés en une semaine. Les hôpitaux de Rimouski et Rivière-du-Loup sont saturés, et les autorités sanitaires appellent à la vigilance. Une campagne de vaccination d'urgence est en cours de préparation. Les écoles ont été fermées par précaution dans plusieurs municipalités.",
+      "byline": "Par Marie-Anne Dubois, correspondante médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente sa saison hivernale",
-      "content": "La troupe du Théâtre du Nouveau-Monde a dévoilé hier une programmation audacieuse pour l'hiver 1912, incluant des pièces de Molière et de Victor Hugo. Le public pourra également assister à des opérettes et à des soirées musicales. Les billets, en vente dès demain, sont attendus avec impatience par les amateurs de culture. La salle a été rénovée pour l'occasion, offrant un confort accru.",
-      "byline": "Par Claire Durocher, critique culturelle",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce controversée",
+      "content": "La pièce *Les Déracinés*, écrite par l'auteur montrealais Henri Chassé, a suscité un vif débat lors de sa première hier soir. L'œuvre, qui aborde les tensions entre les communautés anglophones et francophones, a été qualifiée de « provocatrice » par certains critiques. Le public, quant à lui, a réservé un accueil mitigé, entre ovations et sifflets. La représentation est maintenue jusqu'à la fin du mois.",
+      "byline": "Par Claire Belleau, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent un match spectaculaire",
-      "content": "Devant une assistance en liesse, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par la marque de 6 à 3 hier soir au Jardin des sports. Le joueur étoile Newsy Lalonde a marqué trois buts, confirmant sa réputation de meilleur marqueur de la ligue. Les partisans ont envahi la patinoire à la fin du match, forçant les autorités à intervenir pour rétablir l'ordre. La saison s'annonce prometteuse pour l'équipe locale.",
-      "byline": "Par Louis-Mathieu Beaudoin, envoyée spécial",
+      "title": "Les Canadiens de Montréal triomphent lors du match d'ouverture",
+      "content": "L'équipe de hockey des Canadiens a entamé sa saison en grande pompe en écrasant les Sénateurs d'Ottawa par un score de 6 à 2. Le jeune joueur Joe Malone, recruté cet été, a marqué trois buts, confirmant les espoirs placés en lui. Les partisans ont envahi la patinoire à la fin de la rencontre pour féliciter leurs héros. Le prochain match aura lieu samedi contre les Wanderers.",
+      "byline": "Par Georges Lavoie, notre reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Les femmes réclament le droit de vote lors d'une manifestation",
-      "content": "Plus de deux cents femmes se sont rassemblées hier devant l'Hôtel de ville pour exiger le droit de voter aux élections municipales. Menée par la suffragette Idola Saint-Jean, la manifestation s'est déroulée dans le calme, malgré quelques huées de la part de passants. Les organisatrices ont remis une pétition signée par plus de 5 000 citoyennes au maire Gouin. Ce dernier n'a pas encore réagi officiellement.",
-      "byline": "Par Cécile Moreau, correspondante sociale",
+      "title": "Les suffragettes organisent une marche historique à Montréal",
+      "content": "Plus de cinq cents femmes ont défilé hier dans les rues de Montréal pour réclamer le droit de vote, dans ce qui est qualifié de plus grande manifestation féministe de l'histoire du Québec. Portant des banderoles aux slogans percutants, elles ont été rejointes par des sympathisants masculins. La police a maintenu l'ordre sans incident, mais les organisatrices dénoncent le peu de couverture médiatique. Une pétition sera remise au gouvernement provincial la semaine prochaine.",
+      "byline": "Par Sophie Tremblay, collaboratrice spéciale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
-    "featured": "5",
-    "article-1": "2",
-    "article-2": "lead",
-    "article-3": "3",
-    "article-4": "1",
-    "article-5": "featured"
+    "lead": "lead",
+    "featured": "4",
+    "article-1": "3",
+    "article-2": "1",
+    "article-3": "featured",
+    "article-4": "5",
+    "article-5": "2"
   },
-  "generated_at": "2026-12-27 16:47:19"
+  "generated_at": "2026-12-28 20:37:38"
 }
