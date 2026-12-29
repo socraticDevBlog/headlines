@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le nouveau maire de Montréal promet des réformes audacieuses",
-      "content": "M. Honoré Mercier, fraîchement élu à la tête de la métropole, a annoncé hier un plan ambitieux pour moderniser l'administration municipale. Parmi les mesures phares, on note la création d'un bureau dédié à la lutte contre la corruption, ainsi qu'un investissement massif dans les infrastructures routières. Les opposants, cependant, critiquent déjà l'absence de détails concrets. Les citoyens sont invités à participer à une consultation publique dès la semaine prochaine.",
-      "byline": "Par Édouard Laurent, notre envoyé spécial à l'Hôtel de Ville",
+      "title": "Le maire Leduc annonce de nouvelles réformes municipales",
+      "content": "Hier, lors d'une assemblée publique à l'Hôtel de Ville, le maire Honoré Leduc a dévoilé un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées, on note la création d'un bureau dédié à la gestion des déchets et l'instauration d'un système de permis plus rigoureux pour les commerçants. Les citoyens présents ont accueilli ces annonces avec un mélange d'enthousiasme et de scepticisme, certains craignant une hausse des taxes. Le conseil municipal votera sur ces propositions dès la semaine prochaine.",
+      "byline": "Par Édouard Tremblay, notre envoyé spécial",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Les actions des grandes entreprises industrielles du Québec ont connu une hausse spectaculaire cette semaine, propulsant l'indice boursier local à un niveau inédit. Les analystes attribuent cette performance à l'essor des manufactures de textile et à l'exportation croissante vers l'Europe. Toutefois, certains économistes mettent en garde contre une possible bulle spéculative. Les petits investisseurs sont encouragés à la prudence.",
-      "byline": "Par Jean-Baptiste Moreau, chroniqueur économique",
+      "title": "La Bourse de Montréal atteint des sommets inédits",
+      "content": "Les actions des grandes entreprises industrielles ont connu une hausse spectaculaire cette semaine à la Bourse de Montréal, propulsant l'indice général à un niveau jamais atteint depuis sa création. Les analystes attribuent cette embellie à l'augmentation des exportations de bois et de textiles vers l'Europe. Cependant, certains investisseurs prudents mettent en garde contre une possible bulle spéculative. Les petits épargnants sont invités à consulter leur banquier avant de s'engager.",
+      "byline": "Par Jean-Baptiste Moreau, chroniqueur financier",
       "theme": "Économie"
     },
     {
-      "id": "featured",
-      "title": "L'électricité domestique fait son entrée à Québec",
-      "content": "La Compagnie de lumière et de puissance du Québec a lancé hier son premier réseau électrique résidentiel dans le quartier Saint-Roch. Une vingtaine de foyers bénéficient désormais de l'éclairage électrique, une révolution technologique saluée par les habitants. Les autorités prévoient étendre ce service à l'ensemble de la ville d'ici deux ans. Les abonnements coûtent présentement 5 $ par mois.",
-      "byline": "Par Louis Tessier, rédacteur en chef adjoint",
+      "id": "2",
+      "title": "L'électricité arrive enfin dans les campagnes de Charlevoix",
+      "content": "Grâce aux efforts conjoints de la Compagnie d'Électricité de Québec et des autorités locales, les premiers poteaux électriques ont été érigés dans plusieurs villages de Charlevoix. Cette avancée technologique permettra aux habitants de bénéficier d'un éclairage moderne et de faire fonctionner des appareils ménagers révolutionnaires. Les travaux, commencés l'an dernier, devraient s'achever d'ici la fin de l'été. Les agriculteurs voient déjà en cette innovation un moyen d'accroître leur productivité.",
+      "byline": "Par Henri Dubuc, correspondant régional",
       "theme": "Technologie"
     },
     {
-      "id": "2",
-      "title": "Une épidémie de grippe frappe le Bas-Saint-Laurent",
-      "content": "Les médecins de la région signalent une recrue alarmante des cas de grippe saisonnière, avec plus de deux cents malades recensés en une semaine. Les hôpitaux de Rimouski et Rivière-du-Loup sont saturés, et les autorités sanitaires appellent à la vigilance. Une campagne de vaccination d'urgence est en cours de préparation. Les écoles ont été fermées par précaution dans plusieurs municipalités.",
-      "byline": "Par Marie-Anne Dubois, correspondante médicale",
+      "id": "featured",
+      "title": "Une épidémie de grippe frappe Montréal",
+      "content": "Les hôpitaux de la métropole sont submergés par l'afflux de patients atteints d'une souche particulièrement virulente de grippe. Le docteur Marcel Laurent, de l'Hôpital Saint-Luc, a déclaré que cette épidémie pourrait être la pire depuis celle de 1910. Les autorités sanitaires recommandent à la population de rester chez soi en cas de symptômes et d'éviter les rassemblements publics. Des distributions de masques et de médicaments sont prévues dans les quartiers les plus touchés.",
+      "byline": "Par Marie-Claire Lalonde, rédactrice en chef adjointe",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre du Nouveau-Monde présente une pièce controversée",
-      "content": "La pièce *Les Déracinés*, écrite par l'auteur montrealais Henri Chassé, a suscité un vif débat lors de sa première hier soir. L'œuvre, qui aborde les tensions entre les communautés anglophones et francophones, a été qualifiée de « provocatrice » par certains critiques. Le public, quant à lui, a réservé un accueil mitigé, entre ovations et sifflets. La représentation est maintenue jusqu'à la fin du mois.",
-      "byline": "Par Claire Belleau, critique dramatique",
+      "title": "Le Théâtre du Nouveau-Monde présente une pièce audacieuse",
+      "content": "La troupe du Théâtre du Nouveau-Monde a créé l'événement hier soir avec la première de « Les Ombres de la Ville », une pièce de l'auteur montréalais Paul Delorme. Cette œuvre, qui explore les tensions entre les classes sociales dans une métropole en pleine mutation, a été saluée par la critique pour son réalisme et la qualité de ses dialogues. Le public, composé en grande partie d'intellectuels et d'artistes, a réservé une standing ovation aux comédiens. Les représentations se poursuivront jusqu'à la fin du mois.",
+      "byline": "Par Gabrielle Roy, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal triomphent lors du match d'ouverture",
-      "content": "L'équipe de hockey des Canadiens a entamé sa saison en grande pompe en écrasant les Sénateurs d'Ottawa par un score de 6 à 2. Le jeune joueur Joe Malone, recruté cet été, a marqué trois buts, confirmant les espoirs placés en lui. Les partisans ont envahi la patinoire à la fin de la rencontre pour féliciter leurs héros. Le prochain match aura lieu samedi contre les Wanderers.",
-      "byline": "Par Georges Lavoie, notre reporter sportif",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
+      "content": "Dans un match historique joué devant une foule en délire au Forum de Montréal, les Canadiens ont vaincu les Sénateurs d'Ottawa par la marque de 4 à 2, s'adjugeant ainsi la prestigieuse Coupe Stanley. Le capitaine Maurice Richard, auteur de deux buts décisifs, a été porté en triomphe par ses coéquipiers. Les célébrations se sont poursuivies tard dans la nuit dans les rues de la ville, où des milliers de partisans ont défilé aux cris de « Vive les Habs ! ». Cette victoire marque la troisième coupe remportée par l'équipe en cinq ans.",
+      "byline": "Par Georges Vezina, reporter sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Les suffragettes organisent une marche historique à Montréal",
-      "content": "Plus de cinq cents femmes ont défilé hier dans les rues de Montréal pour réclamer le droit de vote, dans ce qui est qualifié de plus grande manifestation féministe de l'histoire du Québec. Portant des banderoles aux slogans percutants, elles ont été rejointes par des sympathisants masculins. La police a maintenu l'ordre sans incident, mais les organisatrices dénoncent le peu de couverture médiatique. Une pétition sera remise au gouvernement provincial la semaine prochaine.",
-      "byline": "Par Sophie Tremblay, collaboratrice spéciale",
+      "title": "Les femmes réclament le droit de vote au Québec",
+      "content": "Un groupe de suffragettes, menées par la militante Thérèse Casgrain, a organisé hier une marche pacifique devant le Parlement de Québec pour exiger l'égalité des droits politiques. Portant des banderoles sur lesquelles on pouvait lire « Le vote pour toutes ! », ces femmes ont interpellé les passants et distribué des tracts expliquant leur cause. Bien que les autorités aient maintenu l'ordre, plusieurs observateurs notent que le mouvement gagne en popularité, notamment parmi les jeunes générations. Le premier ministre a refusé de commenter la situation.",
+      "byline": "Par Claudette Bissonnette, correspondante sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "lead",
-    "featured": "4",
-    "article-1": "3",
-    "article-2": "1",
-    "article-3": "featured",
-    "article-4": "5",
+    "lead": "3",
+    "featured": "lead",
+    "article-1": "featured",
+    "article-2": "5",
+    "article-3": "1",
+    "article-4": "4",
     "article-5": "2"
   },
-  "generated_at": "2026-12-28 20:37:38"
+  "generated_at": "2026-12-29 17:42:13"
 }
