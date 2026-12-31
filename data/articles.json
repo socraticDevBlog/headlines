@@ -3,61 +3,61 @@
     {
       "id": "lead",
       "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
-      "content": "Le maire de la Métropole, M. Lomer Gouin, a dévoilé hier un plan audacieux visant à moderniser l'administration municipale. Parmi les mesures proposées, on note la création d'un bureau de la voirie dédié aux quartiers ouvriers ainsi qu'une réforme du système de taxation foncière. Ces initiatives, selon le maire, devraient améliorer la qualité de vie des citoyens tout en stimulant le développement urbain. Les opposants, cependant, critiquent déjà le manque de consultations préalables.",
-      "byline": "Par Édouard Tremblay, rédacteur en chef",
+      "content": "Lors d'une allocution tenue hier à l'hôtel de ville, le maire Lomer Gouin a dévoilé un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées figurent la création d'un bureau dédié à la gestion des déchets et l'instauration d'un système de taxation plus équitable pour les commerçants. Ces réformes, selon M. Gouin, permettront d'améliorer la qualité des services offerts aux citoyens tout en stimulant le développement économique de la métropole. Les conseillers municipaux devront se prononcer sur ces propositions lors de la prochaine séance du conseil.",
+      "byline": "Par Edmond Laflamme, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
       "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Les actions des manufactures textiles et des scieries ont connu une hausse spectaculaire cette semaine, portées par la demande croissante en produits locaux. Les experts attribuent cette tendance à l'essor des exportations vers les États-Unis et à l'arrivée de nouveaux investisseurs européens. Toutefois, certains économistes mettent en garde contre une possible bulle spéculative, rappelant les crises passées. Les petits épargnants sont invités à la prudence.",
-      "byline": "Par Jean-Baptiste Laflamme, correspondant économique",
+      "content": "Les actions des grandes entreprises manufacturières ont connu une hausse spectaculaire cette semaine, propulsant l'indice général de la Bourse de Montréal à un niveau sans précédent. Les analystes attribuent cette performance exceptionnelle à l'augmentation des exportations vers l'Europe et à la demande croissante pour les produits locaux. Les investisseurs, tant nationaux qu'internationaux, manifestent un intérêt marqué pour les titres québécois, ce qui laisse présager une année prospère pour l'économie régionale.",
+      "byline": "Par Jean-Baptiste Tremblay, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'électricité arrive dans les foyers de l'est de la ville",
-      "content": "La Compagnie d'Électricité de la Métropole a enfin achevé l'installation de lignes électriques dans les quartiers est, permettant à des centaines de familles d'accéder à ce service moderne. Les habitants, jusqu'ici dépendants des lampes à pétrole, se réjouissent de cette avancée, bien que les coûts d'abonnement restent élevés. Les ingénieurs promettent une expansion continue du réseau d'ici la fin de l'année.",
-      "byline": "Par Henri Duquet, journaliste scientifique",
+      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
+      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au parc La Fontaine, attirant une foule nombreuse et enthousiaste. Ce dispositif, mis au point par des ingénieurs locaux en collaboration avec des experts européens, permet désormais d'envoyer des messages à grande distance sans recourir aux câbles traditionnels. Les autorités prévoient son déploiement progressif dans les principaux bureaux de poste de la province d'ici la fin de l'année.",
+      "byline": "Par Henri Duquet, chroniqueur technologique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Épidémie de grippe espagnole : la Métropole en alerte",
-      "content": "Les autorités sanitaires ont confirmé une recrudescence des cas de grippe espagnole dans les quartiers densément peuplés. Les hôpitaux de la ville sont submergés, et les médecins appellent à l'isolement des malades pour éviter une propagation plus large. Des soupes populaires ont été organisées pour soutenir les familles touchées par la maladie. Le maire a ordonné la désinfection des écoles et des lieux publics.",
-      "byline": "Par Marie-Claire Dubois, spécialiste des questions de santé",
+      "title": "Une épidémie de grippe frappe les quartiers ouvriers",
+      "content": "Les médecins de la ville sonnent l'alarme alors que les cas de grippe se multiplient dans les districts les plus densément peuplés. Les conditions de vie précaires et le manque d'hygiène dans certains logements sont pointés du doigt comme facteurs aggravants. Les autorités sanitaires ont ouvert des cliniques temporaires pour venir en aide aux familles touchées et recommandent vivement à la population de se laver les mains régulièrement et d'éviter les rassemblements.",
+      "byline": "Par Marie-Ange Leblanc, spécialiste des questions de santé",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Grand succès pour la nouvelle pièce de théâtre au Monument-National",
-      "content": "La pièce « Le Départ », écrite par le dramaturge local Louis-Honoré Fréchette, a connu un triomphe dès sa première représentation. La salle comble a salué la performance des acteurs, notamment celle de Mlle Antoinette Gagnon dans le rôle principal. Cette œuvre, qui aborde les thèmes de l'exode rural et de l'industrialisation, a suscité des débats passionnés parmi les critiques. Une deuxième série de représentations est déjà prévue pour le mois prochain.",
-      "byline": "Par Gabriel Lefebvre, critique culturel",
+      "title": "Le Théâtre Royal présente une nouvelle pièce de Gratien Gélinas",
+      "content": "La première de la pièce *Tit-Coq*, écrite par le dramaturge montrealais Gratien Gélinas, a été accueillie par une ovation debout hier soir. Cette œuvre, qui met en scène la vie d'un simple soldat québécois, a su toucher le public par son réalisme et son émotion. Les critiques soulignent la qualité du jeu des acteurs ainsi que la finesse du texte, qui capture avec justesse l'âme du peuple. Les représentations se poursuivent jusqu'à la fin du mois.",
+      "byline": "Par Claire Saint-Laurent, critique culturelle",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la coupe Stanley",
-      "content": "Dans un match historique tenu devant une foule en liesse, les Canadiens de Montréal ont vaincu les Wanderers de Winnipeg par un score de 6 à 2. Le capitaine Newsy Lalonde a marqué trois buts, consolidant sa réputation de légende du hockey. Les célébrations ont duré toute la nuit dans les rues de la ville, où les supporters ont défilé avec des drapeaux et des fanfares. Cette victoire marque la deuxième coupe Stanley pour l'équipe locale.",
-      "byline": "Par Pierre-Yves Morel, chronateur sportif",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
+      "content": "Dans un match historique tenu au Jardin Victoria, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par la marque de 5 à 2, s'adjugeant ainsi la prestigieuse Coupe Stanley. Les partisans, massés devant les écrans géants installés dans les rues, ont célébré cette victoire avec fierté et enthousiasme. Le capitaine de l'équipe, Newsy Lalonde, a été salué pour son leadership exceptionnel, tandis que le gardien Georges Vézina a réalisé plusieurs arrêts spectaculaires.",
+      "byline": "Par Paul Morin, journaliste sportif",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat houleux sur le droit de vote des femmes",
-      "content": "Une assemblée publique organisée par la Ligue des droits de la femme a rassemblé hier plus de deux cents personnes pour discuter de l'extension du suffrage universel. Les oratrices, dont Mmes Thérèse Casgrain et Idola Saint-Jean, ont plaidé avec éloquence en faveur de l'égalité des droits. Cependant, plusieurs hommes présents ont exprimé leur opposition, arguant que la politique devait rester une affaire masculine. Le débat a duré jusqu'aux petites heures du matin sans qu'aucun consensus ne soit atteint.",
-      "byline": "Par Claire Martin, journaliste sociale",
+      "title": "Débat houleux sur l'immigration à l'Assemblée législative",
+      "content": "Une propositions visant à limiter l'arrivée des immigrants en provenance d'Europe de l'Est a suscité un vif débat à l'Assemblée législative hier. Les partisans de la mesure invoquent la nécessité de préserver les emplois pour les travailleurs locaux, tandis que les opposants y voient une atteinte aux valeurs d'ouverture et de tolérance. Des manifestations ont eu lieu devant le Parlement, réunissant des citoyens de toutes origines pour dénoncer ce qu'ils qualifient de mesure discriminatoire.",
+      "byline": "Par Louis-Philippe Beaudoin, reporter parlementaire",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "4",
+    "lead": "5",
     "featured": "lead",
-    "article-1": "3",
-    "article-2": "1",
-    "article-3": "featured",
-    "article-4": "5",
-    "article-5": "2"
+    "article-1": "4",
+    "article-2": "featured",
+    "article-3": "3",
+    "article-4": "2",
+    "article-5": "1"
   },
-  "generated_at": "2026-12-30 20:45:37"
+  "generated_at": "2026-12-31 17:41:37"
 }
