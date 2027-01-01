@@ -2,62 +2,62 @@
   "articles": [
     {
       "id": "lead",
-      "title": "Le maire Lomer Gouin annonce de nouvelles réformes municipales",
-      "content": "Lors d'une allocution tenue hier à l'hôtel de ville, le maire Lomer Gouin a dévoilé un plan ambitieux visant à moderniser l'administration municipale. Parmi les mesures proposées figurent la création d'un bureau dédié à la gestion des déchets et l'instauration d'un système de taxation plus équitable pour les commerçants. Ces réformes, selon M. Gouin, permettront d'améliorer la qualité des services offerts aux citoyens tout en stimulant le développement économique de la métropole. Les conseillers municipaux devront se prononcer sur ces propositions lors de la prochaine séance du conseil.",
-      "byline": "Par Edmond Laflamme, rédacteur en chef",
+      "title": "Le maire Laliberté annonce un nouveau plan pour moderniser les infrastructures urbaines",
+      "content": "Hier, devant une foule assemblée à l’hôtel de ville, le maire Honoré Laliberté a dévoilé un ambitieux projet de rénovation des rues et des égouts de la métropole. Ce plan, évalué à plus de deux millions de dollars, vise à améliorer la circulation et l’hygiène dans les quartiers centraux. Les travaux devraient commencer dès le printemps prochain, sous la supervision des ingénieurs municipaux. Plusieurs conseillers ont déjà exprimé leur soutien, bien que certains citoyens s’inquiètent des perturbations à venir.",
+      "byline": "Par Édouard Tremblay, rédacteur en chef",
       "theme": "Politique"
     },
     {
       "id": "1",
-      "title": "La Bourse de Montréal atteint des sommets historiques",
-      "content": "Les actions des grandes entreprises manufacturières ont connu une hausse spectaculaire cette semaine, propulsant l'indice général de la Bourse de Montréal à un niveau sans précédent. Les analystes attribuent cette performance exceptionnelle à l'augmentation des exportations vers l'Europe et à la demande croissante pour les produits locaux. Les investisseurs, tant nationaux qu'internationaux, manifestent un intérêt marqué pour les titres québécois, ce qui laisse présager une année prospère pour l'économie régionale.",
-      "byline": "Par Jean-Baptiste Tremblay, correspondant économique",
+      "title": "La Bourse de Montréal connaît une hausse historique grâce aux investissements étrangers",
+      "content": "Les actions des grandes entreprises locales ont atteint des sommets cette semaine, propulsées par un afflux massif de capitaux européens. Les secteurs de l’acier et du textile sont particulièrement en vogue, avec des rendements dépassant les 15 % pour certains titres. Les experts attribuent cette croissance à la stabilité récente du dollar canadien et à la demande accrue en matières premières. Les petits épargnants sont encouragés à consulter leur courtier pour profiter de cette conjoncture favorable.",
+      "byline": "Par Jean-Baptiste Moreau, correspondant économique",
       "theme": "Économie"
     },
     {
       "id": "2",
-      "title": "L'arrivée du télégraphe sans fil révolutionne les communications",
-      "content": "Une démonstration publique du nouveau système de télégraphie sans fil a eu lieu hier au parc La Fontaine, attirant une foule nombreuse et enthousiaste. Ce dispositif, mis au point par des ingénieurs locaux en collaboration avec des experts européens, permet désormais d'envoyer des messages à grande distance sans recourir aux câbles traditionnels. Les autorités prévoient son déploiement progressif dans les principaux bureaux de poste de la province d'ici la fin de l'année.",
-      "byline": "Par Henri Duquet, chroniqueur technologique",
+      "title": "L’électricité domestique : une révolution en marche avec les nouvelles dynamos",
+      "content": "Les foyers de la métropole pourraient bientôt dire adieu aux lampes à pétrole, grâce aux progrès rapides des génératrices électriques compactes. Une entreprise locale, les Ateliers Laurentien, vient de breveter un modèle capable d’alimenter une maison entière pendant plusieurs heures. Les démonstrations publiques, organisées place Jacques-Cartier, ont attiré des centaines de curieux, émerveillés par cette innovation. Les premiers appareils devraient être commercialisés d’ici la fin de l’année.",
+      "byline": "Par Gustave Lemoine, chroniqueur scientifique",
       "theme": "Technologie"
     },
     {
       "id": "featured",
-      "title": "Une épidémie de grippe frappe les quartiers ouvriers",
-      "content": "Les médecins de la ville sonnent l'alarme alors que les cas de grippe se multiplient dans les districts les plus densément peuplés. Les conditions de vie précaires et le manque d'hygiène dans certains logements sont pointés du doigt comme facteurs aggravants. Les autorités sanitaires ont ouvert des cliniques temporaires pour venir en aide aux familles touchées et recommandent vivement à la population de se laver les mains régulièrement et d'éviter les rassemblements.",
-      "byline": "Par Marie-Ange Leblanc, spécialiste des questions de santé",
+      "title": "Une épidémie de grippe frappe les quartiers ouvriers de la ville",
+      "content": "Les hôpitaux de la métropole sont submergés par une vague de cas de grippe particulièrement virulente, touchant surtout les familles modestes des faubourgs. Les médecins recommandent vivement l’isolement des malades et l’aération régulière des logements pour limiter la propagation. La Croix-Rouge a ouvert des soupes populaires pour soutenir les plus démunis, tandis que les pharmacies peinent à répondre à la demande en médicaments. Les autorités sanitaires appellent à la vigilance.",
+      "byline": "Par Marie-Ange Dubois, journaliste médicale",
       "theme": "Santé"
     },
     {
       "id": "3",
-      "title": "Le Théâtre Royal présente une nouvelle pièce de Gratien Gélinas",
-      "content": "La première de la pièce *Tit-Coq*, écrite par le dramaturge montrealais Gratien Gélinas, a été accueillie par une ovation debout hier soir. Cette œuvre, qui met en scène la vie d'un simple soldat québécois, a su toucher le public par son réalisme et son émotion. Les critiques soulignent la qualité du jeu des acteurs ainsi que la finesse du texte, qui capture avec justesse l'âme du peuple. Les représentations se poursuivent jusqu'à la fin du mois.",
-      "byline": "Par Claire Saint-Laurent, critique culturelle",
+      "title": "Le Théâtre Royal présente « Les Belles-Sœurs » de Michel Tremblay, une première audacieuse",
+      "content": "La scène montréalaise vibre depuis l’avant-première de la nouvelle pièce de Michel Tremblay, jouée en joual pour la première fois devant un public choqué mais captivé. Les critiques louent la justesse des dialogues et la performance des comédiennes, qui incarnent avec brio la vie des femmes de la classe ouvrière. Certains puristes décrient cependant l’usage du langage populaire sur les planches, mais le succès populaire est déjà au rendez-vous. Les représentations afficheront complet jusqu’à la fin du mois.",
+      "byline": "Par Claire Saint-Pierre, critique dramatique",
       "theme": "Culture"
     },
     {
       "id": "4",
-      "title": "Les Canadiens de Montréal remportent la Coupe Stanley",
-      "content": "Dans un match historique tenu au Jardin Victoria, les Canadiens de Montréal ont vaincu les Sénateurs d'Ottawa par la marque de 5 à 2, s'adjugeant ainsi la prestigieuse Coupe Stanley. Les partisans, massés devant les écrans géants installés dans les rues, ont célébré cette victoire avec fierté et enthousiasme. Le capitaine de l'équipe, Newsy Lalonde, a été salué pour son leadership exceptionnel, tandis que le gardien Georges Vézina a réalisé plusieurs arrêts spectaculaires.",
-      "byline": "Par Paul Morin, journaliste sportif",
+      "title": "Les Canadiens de Montréal remportent la Coupe Stanley après une saison historique",
+      "content": "Dans un match épique disputé devant plus de dix mille spectateurs, les glorieux Canadiens ont vaincu les Sénateurs d’Ottawa par la marque de 3 à 1, s’adjugeant ainsi la prestigieuse Coupe Stanley. Le gardien Georges Vézina, héros de la rencontre, a réalisé pas moins de 35 arrêts, tandis que Newsy Lalonde a inscrit le but décisif en troisième période. Les célébrations ont duré toute la nuit dans les rues de la métropole, où les partisans, fiers et joyeux, ont acclamé leurs idoles.",
+      "byline": "Par Henri Lavigne, envoyée spécial",
       "theme": "Sports"
     },
     {
       "id": "5",
-      "title": "Débat houleux sur l'immigration à l'Assemblée législative",
-      "content": "Une propositions visant à limiter l'arrivée des immigrants en provenance d'Europe de l'Est a suscité un vif débat à l'Assemblée législative hier. Les partisans de la mesure invoquent la nécessité de préserver les emplois pour les travailleurs locaux, tandis que les opposants y voient une atteinte aux valeurs d'ouverture et de tolérance. Des manifestations ont eu lieu devant le Parlement, réunissant des citoyens de toutes origines pour dénoncer ce qu'ils qualifient de mesure discriminatoire.",
-      "byline": "Par Louis-Philippe Beaudoin, reporter parlementaire",
+      "title": "Le débat sur le suffrage féminin s’intensifie à l’approche des élections provinciales",
+      "content": "Les cercles féministes de la métropole multiplient les rassemblements pour réclamer le droit de vote aux femmes, une revendication jugée encore trop radicale par plusieurs hommes politiques. Une pétition, signée par plus de cinq mille citoyennes, a été remise hier à l’Assemblée législative, exigeant une réforme immédiate. Les opposants, menés par certains membres du clergé, invoquent la tradition et l’ordre social pour justifier leur refus. Le sujet divise profondément l’opinion publique.",
+      "byline": "Par Cécile Beauchemin, reporter sociale",
       "theme": "Société"
     }
   ],
   "layout": {
-    "lead": "5",
+    "lead": "1",
     "featured": "lead",
-    "article-1": "4",
-    "article-2": "featured",
-    "article-3": "3",
-    "article-4": "2",
-    "article-5": "1"
+    "article-1": "2",
+    "article-2": "3",
+    "article-3": "featured",
+    "article-4": "5",
+    "article-5": "4"
   },
-  "generated_at": "2026-12-31 17:41:37"
+  "generated_at": "2027-01-01 17:55:49"
 }
